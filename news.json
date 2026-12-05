@@ -1,89 +1,125 @@
 {
-  "generatedAt": "2026-12-04T18:07:17.009162Z",
+  "generatedAt": "2026-12-05T02:55:42.718105Z",
   "categories": [
     {
       "id": "world",
       "name": "世界ニュース",
       "items": [
         {
-          "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-          "source": "NPR World",
-          "publishedAt": "2026-12-04T17:45:22Z",
-          "excerpt": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban Pres...",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Israeli army kills at least four people near southern Syria buffer zone",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-04T17:37:57Z",
-          "excerpt": "Syrian news agency reports that the government is investigating armed group suspected of trying to enter zone.",
-          "link": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
           "source": "BBC News",
-          "publishedAt": "2026-12-04T17:30:48Z",
-          "excerpt": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-          "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-05T02:34:15Z",
+          "excerpt": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "translationStatus": "translated",
+          "titleJa": "トランプ氏、エヌビディアCEOを擁護、議会聴聞の翌日に",
+          "summaryJa": [
+            "トランプ米大統領がエヌビディアのジェンスン・ファンCEOを擁護する発言を行った。",
+            "半導体を「世界で最も強力な武器」と表現した。",
+            "ファン氏は保護されなければならないと述べた。"
+          ]
         },
         {
-          "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
+          "title": "ICC hears testimony linking ex-Philippines president to death squads",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-04T17:14:47Z",
-          "excerpt": "President Miguel Diaz-Canal decried the incident as 'escalating aggression against Cuba'.",
-          "link": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
+          "publishedAt": "2026-12-05T02:27:54Z",
+          "excerpt": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "title": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-05T02:14:48Z",
+          "excerpt": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+          "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "ホルムズ海峡付近で米軍F16戦闘機が墜落、トランプ氏はパイロットが無事と表明",
+          "summaryJa": [
+            "ホルムズ海峡付近で米国のF16ジェット機が墜落した。",
+            "トランプ大統領はパイロットが良好な状態であると述べた。",
+            "敵の攻撃か技術的故障かについて調査が進行中である。"
+          ]
+        },
+        {
+          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
           "source": "BBC News",
-          "publishedAt": "2026-12-04T17:01:21Z",
-          "excerpt": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-          "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-05T02:00:24Z",
+          "excerpt": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-mi...",
+          "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "translationStatus": "translated",
+          "titleJa": "米最高裁、フォート・フッド銃撃犯の死刑執行を阻止せず",
+          "summaryJa": [
+            "2009年にテキサス州の基地で13人の非武装兵士を殺害したニダル・ハサン受刑者の死刑が予定されている。",
+            "米最高裁は死刑執行を止める決定を下さなかった。",
+            "土曜日に銃殺刑に直面する見通しとなっている。"
+          ]
         },
         {
-          "title": "Beirut protests intensify as Hezbollah weapons case referred to court",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-04T16:59:17Z",
-          "excerpt": "Beirut protests intensify as Hezbollah weapons case referred to court",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+          "title": "Second US judge blocks Trump's plan to build giant arch",
           "source": "BBC News",
-          "publishedAt": "2026-12-04T16:52:39Z",
-          "excerpt": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
-          "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-05T01:32:05Z",
+          "excerpt": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+          "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+          "translationStatus": "translated",
+          "titleJa": "2人目の米連邦地裁判事、トランプ氏の巨大凱旋門建設計画を差し止め",
+          "summaryJa": [
+            "裁判所の命令により建設に対する一時的な禁止措置が導入された。",
+            "別の裁判所ですでに下されている禁止措置に上乗せされる形となる。",
+            "トランプ氏の巨大アーチ建設計画にさらなる歯止めがかかった。"
+          ]
         },
         {
-          "title": "NSA releases unprecedented alert about cyber security",
+          "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-04T16:44:09Z",
-          "excerpt": "The US NSA has issued a rare warning to national security-linked companies to upgrade their encryption systems NOW.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
+          "publishedAt": "2026-12-05T01:21:19Z",
+          "excerpt": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
+          "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-          "source": "NPR World",
-          "publishedAt": "2026-12-04T16:21:45Z",
-          "excerpt": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle o...",
-          "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-04T16:16:53Z",
-          "excerpt": "Haunted by October 7, the Gaza war and domestic division, Israel's longest-serving leader faces his toughest reckoning.",
-          "link": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
+          "publishedAt": "2026-12-05T00:00:00Z",
+          "excerpt": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "イラン関連紛争速報：ホルムズ海峡付近で米空軍のF16が墜落",
+          "summaryJa": [
+            "ホルムズ海峡付近で米国のF16戦闘機が墜落した。",
+            "パイロットは救助されたと報じられている。",
+            "事故の原因については現在調査が進められている。"
+          ]
+        },
+        {
+          "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-04T23:47:16Z",
+          "excerpt": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+          "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
           "translationStatus": "failed"
+        },
+        {
+          "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-04T23:45:38Z",
+          "excerpt": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-04T23:02:12Z",
+          "excerpt": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+          "link": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "チュニジア沖でボート沈没、子供4人を含む移民23人の遺体発見",
+          "summaryJa": [
+            "地中海を渡ろうとした移民のボートが沈没する事故が発生した。",
+            "子供4人を含む23人の遺体が発見された。",
+            "地中海での危険な移動に伴う最新の死亡事故となった。"
+          ]
         }
       ]
     },
@@ -92,143 +128,137 @@
       "name": "日本ニュース",
       "items": [
         {
-          "title": "内水氾濫、適切な避難を提示へ 被害抑制に向け政府対応案(共同通信)",
+          "title": "「何度、奄美から消えろと言われたか」相次ぐ希少な動植物の盗掘・密猟、クロウサギの交通事故は過去最多に…世界遺産登録の陰で失われゆく命を前に72歳の“森の番人”がぼやく(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-04T17:00:00Z",
-          "excerpt": "8月の千葉豪雨や9月の東海地方の大雨を踏まえ、政府が検討している内水氾濫の被害抑制に向けた総合的な対応案が4日、判明した。住民らの居場所や浸水状況に応じた適切な避難方法を2027年度中に自治体へ提示し",
-          "link": "https://news.yahoo.co.jp/articles/87b0f84b6dae5b15e2a7d5a0af9d4f3270e3d65d?source=rss",
+          "publishedAt": "2026-12-05T02:51:17Z",
+          "excerpt": "世界自然遺産の奄美大島の森に45年間通いつめる写真家・常田守さん（72）。奄美固有の生き物の生態に詳しく、自然保護に携わる人たちからも一目置かれる存在だ。【映像】奄美大島の森で暮らす希少な動植物たち（",
+          "link": "https://news.yahoo.co.jp/articles/e69d60bc1b35cb3279cf40491412336a914a651e?source=rss",
           "translationStatus": "translated",
-          "titleJa": "内水氾濫の被害抑制へ、適切な避難方法を提示する政府の対応案判明",
+          "titleJa": "世界自然遺産の奄美大島で続く動植物の密猟と交通事故の現状",
           "summaryJa": [
-            "政府は内水氾濫の被害を抑制するための総合的な対応案を検討している。",
-            "8月の千葉豪雨や9月の東海地方の大雨を踏まえたもの。",
-            "住民らの居場所や浸水状況に応じた避難方法を2027年度中に自治体へ提示する方針。"
+            "世界自然遺産の奄美大島の森に通い続ける72歳の写真家が、動植物の盗掘や密猟の実態を語っている。",
+            "島では希少な生き物の命が失われており、クロウサギの交通事故も過去最多となっている。",
+            "自然保護の陰で失われゆく命を前に、長年森を見守ってきた関係者から悲しみの声が上がっている。"
           ]
         },
         {
-          "title": "事務局が関与認める 高額な海外視察費を隠すため“公文書偽造”か 福岡県議会(テレビ朝日系（ANN）)",
+          "title": "隠れる気ゼロで丸見え!? 先回りして待ち伏せするも後輩猫に“一切驚かれない”先輩猫に「笑ってしまった」の声(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-04T16:15:35Z",
-          "excerpt": "福岡県議会の事務局が緊急会見を開く事態となりました。議員の海外視察をめぐり、虚偽の公文書を作成していた疑いが浮上したためです。1泊10万円以上するハワイのホテル代などを隠すためだったとみられています。",
-          "link": "https://news.yahoo.co.jp/articles/e5dc96b9c0ff5ffed9b55312bd2cc41fc479ec43?source=rss",
+          "publishedAt": "2026-12-05T02:45:30Z",
+          "excerpt": "後輩猫を待ち伏せするも、隠れきれずにバレバレな先輩猫の姿が、SNSで話題となっている。【映像】“丸見え”で待機→飛びかかる瞬間 温厚でちょっぴりドジっ子のマメくんは、おうちの警備担当。日夜、後輩猫の佐",
+          "link": "https://news.yahoo.co.jp/articles/28d3ee9e5f5d0b612eea2ee2c816fc461290d73a?source=rss",
           "translationStatus": "translated",
-          "titleJa": "高額な海外視察費を隠すため公文書偽造か、福岡県議会事務局が関与認める",
+          "titleJa": "隠れる気ゼロ？後輩猫を待ち伏せる先輩猫の姿がSNSで話題に",
           "summaryJa": [
-            "福岡県議会の議員による海外視察をめぐり、虚偽の公文書を作成した疑いが浮上した。",
-            "事務局が緊急会見を開き、関与を認める事態となった。",
-            "1泊10万円以上するハワイのホテル代などを隠す目的だったとみられている。"
+            "後輩猫を待ち伏せしようとする先輩猫の微笑ましい様子がSNSで注目を集めている。",
+            "先輩猫は隠れきれずに丸見えの状態で待ち構えていたが、後輩猫に全く驚かれなかった。",
+            "温厚で少しドジな性格の先輩猫は、日夜おうちの警備担当として過ごしているという。"
           ]
         },
         {
-          "title": "妻の財布や鍵が隠された状態で見つかる 夫を死体遺棄容疑で逮捕・送検 三重・いなべ市(CBCテレビ)",
+          "title": "【JR馬喰町駅突き落とし事件】「自分が痛いのは嫌だった」「母親に会えると思った」…中国社会が抱える〈巨大な赤ん坊〉問題とは？(ダイヤモンド・オンライン)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-04T16:03:16Z",
-          "excerpt": "三重県いなべ市で妻の遺体をセメント製造工場に遺棄したとして男（55）が逮捕された事件で、妻の財布などが隠された状態で見つかっていたことが新たに分かりました。【写真を見る】妻の財布や鍵が隠された状態で見",
-          "link": "https://news.yahoo.co.jp/articles/98ab25b69d49f530a030483c7dfccc853723191c?source=rss",
+          "publishedAt": "2026-12-05T02:42:16Z",
+          "excerpt": "JR馬喰町駅で19歳の女性が命を奪われた事件は、中国社会にも大きな衝撃を与えている。日本では「反日教育」の影響を指摘する声もあるが、中国のSNSでは容疑者の供述を受け、中国社会が抱える〈巨大な赤ん坊〉",
+          "link": "https://news.yahoo.co.jp/articles/91bb397ea4a33399e73ba22836d381517eb0b145?source=rss",
           "translationStatus": "translated",
-          "titleJa": "妻の遺体遺棄容疑で逮捕の夫、財布や鍵が隠された状態で見つかる 三重・いなべ市",
+          "titleJa": "JR馬喰町駅の事件と中国社会が抱える問題",
           "summaryJa": [
-            "三重県いなべ市で妻の遺体をセメント製造工場に遺棄した疑いで男が逮捕された。",
-            "事件をめぐり、被害者である妻の財布や鍵が隠された状態で見つかっていたことが判明した。",
-            "警察は事件の詳しい経緯について調べを進めている。"
+            "JR馬喰町駅で発生した19歳女性が命を奪われた事件は、中国社会にも大きな衝撃を与えている。",
+            "日本では反日教育の影響を指摘する声がある一方、中国SNSでは容疑者の供述が話題となった。",
+            "事件をきっかけに、中国社会が抱える「巨大な赤ん坊」問題への議論が巻き起こっている。"
           ]
         },
         {
-          "title": "線状降水帯の的中率が目標下回り発表基準見直しも(テレビ朝日系（ANN）)",
+          "title": "年の瀬の「あっという間の一年だった」という感覚は、なぜ年齢を重ねるほど早まるのか？ 脳研究「忘却」の不思議(AERA DIGITAL)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-04T14:50:22Z",
-          "excerpt": "大雨をもたらす線状降水帯の発生を見込んだ際に気象庁が半日前に発表する予測の的中率は12％ほどで、3年連続で目標を下回ったことが分かりました。 気象庁は線状降水帯の発生予測について、今年は先月27日まで",
-          "link": "https://news.yahoo.co.jp/articles/19ad20d6d21b2ee4118656153a70f911804f680e?source=rss",
+          "publishedAt": "2026-12-05T02:30:37Z",
+          "excerpt": "「あっという間の一年だった」。年末になると、そんな言葉が口をつく。しかし、本当に時間は矢のように過ぎ去ったのだろうか。実は、さまざまな出来事を経験したにもかかわらず、それを忘れているだけなのかもしれな",
+          "link": "https://news.yahoo.co.jp/articles/f82b6a2ffee4f811bc3303d99cdc75c11207ad19?source=rss",
           "translationStatus": "translated",
-          "titleJa": "線状降水帯の的中率が目標下回る、気象庁が発表基準の見直しも視野",
+          "titleJa": "年齢とともに一年が早く感じる理由とは？脳の忘却メカニズム",
           "summaryJa": [
-            "気象庁が半日前に発表する線状降水帯の予測的中率が約12%にとどまった。",
-            "3年連続で目標を下回る結果となっている。",
-            "こうした状況を受け、発生予測の発表基準の見直しなども検討されている。"
+            "年末に「あっという間の一年だった」と感じる現象について、脳の研究からその理由が解説されている。",
+            "時間は実際に速く過ぎているわけではなく、さまざまな出来事を経験しながらも忘れている可能性がある。",
+            "記憶の忘却の仕組みが、年の瀬に感じる時間の経過の速さに影響を与えているとみられている。"
           ]
         },
         {
-          "title": "ロシア艦艇が尖閣付近航行 ヘリ離陸も、防衛省公表(共同通信)",
+          "title": "岩屋氏、中国の高市首相冷遇に「大国らしからぬ」 習近平氏の理念「ごもっともだが…」(産経新聞)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-04T14:47:21Z",
-          "excerpt": "防衛省統合幕僚監部は4日、ロシア海軍のフリゲート艦1隻が同日午前、沖縄県・尖閣諸島の久場島と大正島の間の接続水域を航行したのを確認したと発表した。同艦から離陸したヘリコプターの飛行も確認した。航空自衛",
-          "link": "https://news.yahoo.co.jp/articles/7aac3ae4a96e1610b7cec782e3ce074d74d45fd4?source=rss",
+          "publishedAt": "2026-12-05T02:29:54Z",
+          "excerpt": "自民党の岩屋毅前外相は4日、東京都内で講演し、中国・深圳で開かれたアジア太平洋経済協力会議（APEC）首脳会議での高市早苗首相に対する中国側の冷遇について、「大国らしからぬ振る舞いだと思う。決して尊敬",
+          "link": "https://news.yahoo.co.jp/articles/ba483ce0e9863fde41c9adfcea83ee77169e47cf?source=rss",
           "translationStatus": "translated",
-          "titleJa": "ロシア艦艇が尖閣周辺を航行、ヘリ離陸も確認と防衛省公表",
+          "titleJa": "岩屋氏、中国の高市首相冷遇を批判「大国らしからぬ振る舞い」",
           "summaryJa": [
-            "防衛省統合幕僚監部は、ロシア海軍のフリゲート艦1隻を確認したと発表した。",
-            "同日午前、沖縄県の尖閣諸島にある久場島と大正島の間の接続水域を航行した。",
-            "艦艇から離陸したヘリコプターの飛行も確認され、航空自衛隊などが対応にあたった。"
+            "自民党の岩屋毅前外相が東京都内で講演を行い、中国での高市早苗首相に対する中国側の冷遇に言及した。",
+            "アジア太平洋経済協力会議（APEC）首脳会議の場での対応について「大国らしからぬ振る舞い」と述べた。",
+            "中国側の対応は決して尊敬されるものではないとの認識を示している。"
           ]
         },
         {
-          "title": "東京ドームシティ女性死亡事故 容疑者不詳のまま業務上過失致死の疑い 書類送検(テレビ朝日系（ANN）)",
+          "title": "女子高生の彼氏は35歳の塾講師…｢君はもう大人だよ｣と刷り込み､10代を搾取する\"ヤバい大人\"たちの正体(プレジデントオンライン)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-04T14:46:23Z",
-          "excerpt": "東京・文京区の「東京ドームシティ」でアトラクションの点検作業を行っていた女性社員が体を挟まれて死亡した事故で、警視庁は容疑者不詳のまま業務上過失致死の疑いで書類送検しました。 今年4月、「東京ドームシ",
-          "link": "https://news.yahoo.co.jp/articles/71d4145a64e7206871a2ee79a8af1d0252675eb9?source=rss",
+          "publishedAt": "2026-12-05T02:15:44Z",
+          "excerpt": "10代と交際しようとする大人には、どんな心理が働いているのか。日々、中学生や高校生と接しているソーシャルワーカーの鴻巣麻里香さんは「未成年の子どもと恋愛関係になれる大人は、例外なく『搾取』をしようとし",
+          "link": "https://news.yahoo.co.jp/articles/d0745ee12589e37a8e96db6f65c888eade7c0333?source=rss",
           "translationStatus": "translated",
-          "titleJa": "東京ドームシティ女性死亡事故、容疑者不詳のまま業務上過失致死疑いで書類送検",
+          "titleJa": "10代と交際する大人の心理、ソーシャルワーカーが指摘する搾取の実態",
           "summaryJa": [
-            "東京ドームシティでアトラクションの点検作業中の女性社員が死亡する事故があった。",
-            "女性が体を挟まれて死亡した事案について、警視庁は書類送検を行った。",
-            "容疑者は不詳のまま、業務上過失致死の疑いでの送検となっている。"
+            "女子高校生と35歳の塾講師の交際など、10代と交際しようとする大人の心理が問題視されている。",
+            "未成年の子どもと恋愛関係になる大人は、例外なく搾取をしようとする傾向があると指摘されている。",
+            "「君はもう大人だよ」などと言葉を刷り込み、10代を搾取する大人たちの実態に警鐘が鳴らされている。"
           ]
         },
         {
-          "title": "男性はねて死亡させ逃走、容疑でトラック運転手を逮捕 「何かに乗り上げた」と自ら通報(産経新聞)",
+          "title": "料理人に下積みは必要？寿司3カ月、ラーメン10日の短期育成も…ひろゆき氏「掃除も料理人の技術」(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-04T14:42:13Z",
-          "excerpt": "東京都江戸川区の環七通りの交差点を自転車で横断中の男性がはねられて死亡した事故で、警視庁小松川署は4日、自動車運転処罰法違反（過失運転致死）と道路交通法違反（ひき逃げ）の疑いで、千葉県鎌ケ谷市東道野辺",
-          "link": "https://news.yahoo.co.jp/articles/637e2e2bf4e061153fc7e3c776d68acdc9169026?source=rss",
+          "publishedAt": "2026-12-05T02:15:34Z",
+          "excerpt": "8月、東京・麻布十番の夏祭りで大規模な食中毒が発生した。提供されたラーメンを食べた後に吐き気や発熱などの体調不良を訴える人が続出し、78人の患者が認定。店は閉店に追い込まれる事態となった。この件をめぐ",
+          "link": "https://news.yahoo.co.jp/articles/bf97a0cc0d442d6bb9fddcb74157522f1ee2c0a8?source=rss",
           "translationStatus": "translated",
-          "titleJa": "自転車の男性をはねて死亡させ逃走、容疑のトラック運転手を逮捕",
+          "titleJa": "料理人の下積み論争、短期育成の是非と食中毒事件を巡る議論",
           "summaryJa": [
-            "東京都江戸川区の交差点で、自転車を横断中の男性がトラックにはねられて死亡した。",
-            "現場から逃走したとして、警察は運転手の男を逮捕した。",
-            "容疑者は「何かに乗り上げた」と自ら警察に通報していた。"
+            "東京の飲食店で発生した大規模な食中毒事件を背景に、料理人の下積みの必要性が議論されている。",
+            "寿司やラーメンなどの短期間での育成プランが存在する一方で、安全管理や技術の重要性が問われている。",
+            "ひろゆき氏は掃除も含めて料理人の技術であるとの見解を示している。"
           ]
         },
         {
-          "title": "隠されていた？被害者の所持品 借金で給料差し押さえ…妻の遺体遺棄容疑で逮捕(テレビ朝日系（ANN）)",
+          "title": "8日(火)ごろにかけて季節外れの大雨災害に警戒 九州北部は12月として記録的な雨量となるおそれ(ウェザーマップ)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-04T14:33:16Z",
-          "excerpt": "三重県いなべ市で、妻の貴子さん（当時51）の遺体を遺棄したとして逮捕された片山明宏容疑者（55）は、4日、送検されました。【画像】隠されていた?被害者の所持品 借金で給料差し押さえ…妻の遺体遺棄容疑で",
-          "link": "https://news.yahoo.co.jp/articles/23b3a40569c03ce8bb9d11b2ef2df7466773b314?source=rss",
+          "publishedAt": "2026-12-05T02:12:00Z",
+          "excerpt": "きょう5日(土)夕方以降、西日本や東日本の日本海側から雨のエリアが広がるでしょう。あす6日(日)は北陸、中国地方、四国、九州北部で警報級の大雨となるおそれがあります。週明け7日(月)以降もまるで梅雨の",
+          "link": "https://news.yahoo.co.jp/articles/841a6900d9f6be6cb60fd517dd4c04bca28a3264?source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Japan scrambles fighter jets after Russian military helicopter flight near Senkakus",
+          "source": "The Japan Times",
+          "publishedAt": "2026-12-05T02:07:00Z",
+          "excerpt": "The incident involving a chopper that took off from a Russian warship was the first such flight in more than 10 years.",
+          "link": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-russia-helicopter-senkaku/",
           "translationStatus": "translated",
-          "titleJa": "借金で給料差し押さえも、妻の遺体遺棄容疑で逮捕された男を送検",
+          "titleJa": "ロシア軍ヘリが尖閣諸島付近を飛行、自衛隊機が緊急発進",
           "summaryJa": [
-            "三重県いなべ市で妻の遺体を遺棄したとして逮捕された男が送検された。",
-            "被害者である妻の所持品が隠されていた疑いが持たれている。",
-            "男をめぐっては、借金による給料差し押さえなどの状況も報じられている。"
+            "ロシア軍の軍艦から飛び立ったヘリコプターが尖閣諸島付近で飛行した。",
+            "この事態を受けて、航空自衛隊の戦闘機が緊急発進（スクランブル）を行った。",
+            "ロシア軍機による同海域での飛行は10年以上ぶりのこととなる。"
           ]
         },
         {
-          "title": "免許証流用広島県警も、住所変更時にコピー(共同通信)",
+          "title": "24歳で第3子なら1000万円？→SNSで批判殺到「なぜ10代から妊娠する前提？」「女子は大学で勉強する権利すらない」“人口減少対策案”に識者「一体第1子を何歳に産まなきゃいけないのか」(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-04T14:25:40Z",
-          "excerpt": "各地の警察で失効した旧運転免許証が不正流用されていた問題で、広島県警でも免許証の住所変更時に取得したコピーを不適切に流用していた可能性があることが4日、県警関係者への取材で分かった。",
-          "link": "https://news.yahoo.co.jp/articles/d386810b17e7235af627f7df7b9d9b699a75848a?source=rss",
+          "publishedAt": "2026-12-05T02:00:38Z",
+          "excerpt": "12月1日、自由民主党の人口戦略本部（本部長・下村博文元文科大臣）は高市早苗総理に少子化対策などの提言を申し入れた。この提言には、働き方や学び直しによる経済の活力維持、社会保障の見直しなども盛り込まれ",
+          "link": "https://news.yahoo.co.jp/articles/d22d8921d35c1f306e9cc0ae557f777d6dfa5917?source=rss",
           "translationStatus": "translated",
-          "titleJa": "広島県警でも旧運転免許証のコピー流用か、住所変更時に取得",
+          "titleJa": "自民党の少子化対策提言に批判噴出、「第1子は何歳に産むのか」",
           "summaryJa": [
-            "各地の警察で失効した旧運転免許証が不正流用されていた問題が起きている。",
-            "広島県警においても同様の問題があることが取材で分かった。",
-            "免許証の住所変更時に取得したコピーを不適切に流用していた疑いがある。"
-          ]
-        },
-        {
-          "title": "ロシア艦艇が尖閣諸島周辺に、ヘリ飛行も(共同通信)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-04T14:24:37Z",
-          "excerpt": "防衛省は4日、ロシア海軍の艦艇1隻が同日午前、沖縄県・尖閣諸島周辺の接続水域を航行したのを確認したと発表した。同艦から離陸したヘリコプターの飛行も確認した。航空自衛隊の戦闘機がスクランブルして対応した",
-          "link": "https://news.yahoo.co.jp/articles/f0dd525c137d9070eb49aa6a5b1451aa985c6d3e?source=rss",
-          "translationStatus": "translated",
-          "titleJa": "ロシア艦艇が尖閣諸島周辺の接続水域を航行、ヘリの飛行も確認",
-          "summaryJa": [
-            "防衛省は、ロシア海軍の艦艇1隻が尖閣諸島周辺の接続水域を航行したと発表した。",
-            "同日午前に確認され、搭載艦艇からのヘリコプターの離陸と飛行も確認された。",
-            "これに対し、航空自衛隊の戦闘機がスクランブル発進して対応を行った。"
+            "自民党の人口戦略本部が高市早苗総理に少子化対策などの提言を申し入れた。",
+            "提言に盛り込まれた「24歳で第3子なら1000万円」などの案に対し、SNSで批判が相次いでいる。",
+            "10代からの妊娠を前提としている点や、女性の学ぶ権利への影響を懸念する声が上がっている。"
           ]
         }
       ]
@@ -238,108 +268,144 @@
       "name": "投資ニュース",
       "items": [
         {
-          "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+          "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-04T18:00:00Z",
-          "excerpt": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-          "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-05T02:02:00Z",
+          "excerpt": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+          "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
           "translationStatus": "translated",
-          "titleJa": "マイルを使った航空券は「タダの金」か？パートナー間の意見対立",
+          "titleJa": "株式市場でほぼ終日の取引が可能に、新制度「23/5取引」の概要",
           "summaryJa": [
-            "航空券の購入にエアマイルを使用したところ、パートナーから「本当のお金を使っていないから旅行費用の残りは折半にすべきだ」と主張された。",
-            "実質的な現金支出がなかった場合の旅費分担を巡る意見の食い違いについて、専門家が回答している。",
-            "どちらの言い分が正しいのか、ファイナンシャル・アドバイスの観点から議論されている。"
+            "ナスダックやNYSEアーカが夜間セッションの追加を予定している。",
+            "この変更により、株式の取引時間が23時間に拡大されることとなる。",
+            "投資家はより長時間の市場参加が可能になる。"
           ]
         },
         {
-          "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-04T17:53:58Z",
-          "excerpt": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in lo...",
-          "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-          "translationStatus": "translated",
-          "titleJa": "ビットコイン、過去最大の投げ売りを経て5万ドル目前に迫る",
-          "summaryJa": [
-            "木曜日にビットコインは過去最大規模の投げ売りを記録した。",
-            "データプラットフォームのグラスノードによると、保有者が確定させた損失は40億ドルに達した。",
-            "市場の急変動を経ながらも、ビットコインは5万ドルの節目を窺う動きを見せている。"
-          ]
-        },
-        {
-          "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-04T17:53:54Z",
-          "excerpt": "Wealthy investors have rushed into tax-aware long short portfolios. Competition for assets among rival brokers follows Schwab and Fidelity...",
-          "link": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "This hedge-fund manager says these two stocks could be the real AI play",
+          "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-04T17:49:00Z",
-          "excerpt": "AI will decimate jobs. But these two stocks could capitalize on a field that will grow thanks to the AI trade.",
-          "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-05T01:45:00Z",
+          "excerpt": "“I’ve read that this strategy is not always as successful as it sounds.”",
+          "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
           "translationStatus": "translated",
-          "titleJa": "ヘッジファンドマネージャーが指摘する、真のAI関連銘柄となる2つの株式",
+          "titleJa": "70万ドルの投資口座と税金ロス・ハーベストの是非をめぐる疑問",
           "summaryJa": [
-            "AIの台頭は多くの雇用の減少をもたらすと指摘されている。",
-            "その一方で、AI関連の活況に伴って成長が期待される分野で収益化できる2つの銘柄が存在するという。",
-            "ヘッジファンドマネージャーが注目する具体的な投資対象について言及されている。"
+            "ある投資家が、アドバイザーから投資信託の売却と税金ロス・ハーベストを提案された。",
+            "口座残高は70万ドルにのぼる。",
+            "この戦略が常に期待通りの成果を上げるわけではないという指摘もある。"
           ]
         },
         {
-          "title": "How cryptography guards what matters most: Visualization",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-04T17:38:35Z",
-          "excerpt": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
-          "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
-          "translationStatus": "failed"
+          "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-05T01:27:00Z",
+          "excerpt": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+          "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "エヌビディアのファンCEOが下院証言で「記憶にない」と100回以上発言、そのほかの注目点",
+          "summaryJa": [
+            "非公開の聴聞会におけるトランスクリプトが公開された。",
+            "ジェンスン・ファンCEOは証言の中で「記憶にない」と100回以上繰り返した。",
+            "これはエヌビディアが主要な報告書の提出遅延を認めた直後の動きである。"
+          ]
+        },
+        {
+          "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-04T23:38:00Z",
+          "excerpt": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+          "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "S&P 500が銘柄入れ替えを実施、エネルギーおよびヘルスケアから新採用",
+          "summaryJa": [
+            "S&P 500指数に新たな銘柄が追加されることになった。",
+            "追加されるのはシェニール・エナジーとロイバント・サイエンシズの2社である。",
+            "これらの銘柄は12月21日付で指数に組み込まれる。"
+          ]
         },
         {
           "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-04T17:36:40Z",
+          "publishedAt": "2026-12-04T23:34:48Z",
           "excerpt": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liqu...",
           "link": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-04T17:33:51Z",
-          "excerpt": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potent...",
-          "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-04T17:20:07Z",
-          "excerpt": "Elon Musk donated roughly $515 million trying to keep Republicans in power in 2026. Now, even the billionaire is questioning whether it was...",
-          "link": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
           "translationStatus": "translated",
-          "titleJa": "イーロン・マスク氏の2026年選挙献金が5億ドル突破、「愚かだった」と振り返る",
+          "titleJa": "バンガードが401(k)向けにプライベート資産を含むターゲット・デート・ファンドを開発",
           "summaryJa": [
-            "選挙運動の支出に関する連邦選挙委員会の公開資料から、マスク氏の寄付金が明らかになった。",
-            "共和党の政権維持を目指し、同氏は約5億1500万ドルを寄付していた。",
-            "現在では、巨額の資金を投じたその判断について自身でも疑問視している。"
+            "バンガードがブラックストーンと共にプライベート資産を活用した投資商品を開発している。",
+            "対象は401(k)の積立投資家向けとなっている。",
+            "この動きにより、手数料や運用パフォーマンス、流動性に関する疑問が生じている。"
           ]
         },
         {
-          "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-04T17:09:23Z",
-          "excerpt": "Prosecutors are seeking a prison term of five years for Bolton, who also served as U.S. ambassador to the United Nations.",
-          "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-          "translationStatus": "failed"
+          "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-04T23:30:00Z",
+          "excerpt": "“She had unmonitored access to their entire estate but denied taking anything.”",
+          "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "「8年間の苦しみ」親の180万ドルの遺産を姉に簡単に使い果たされたという訴え",
+          "summaryJa": [
+            "ある人物が親の180万ドルの遺産を巡るトラブルについて語った。",
+            "姉が遺産の全額に対して監視のない状態でアクセスできたという。",
+            "姉は持ち出しを否定しているものの、簡単に資産が扱われてしまったことが問題視されている。"
+          ]
         },
         {
-          "title": "S&P 500 changes are coming. These companies are top picks to join the index.",
+          "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-04T17:01:00Z",
-          "excerpt": "Cheniere Energy, Astera Labs and Atlassian are among the large eligible contenders.",
-          "link": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-04T23:08:00Z",
+          "excerpt": "The company says senior leaders “failed to set an appropriate tone.”",
+          "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "エヌビディアの株価がさらに下落、プロトコルに「重要な弱点」があり10-Q提出が遅延",
+          "summaryJa": [
+            "エヌビディアの株価がさらに下落する展開となっている。",
+            "社内プロトコルにおける重要な弱点が原因で、四半期報告書（10-Q）の提出が遅れている。",
+            "経営陣が適切な方針を示せなかったと会社側は説明している。"
+          ]
+        },
+        {
+          "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-04T23:07:00Z",
+          "excerpt": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+          "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "伝説的投資家ウォーレン・バフェットの逝去後、バークシャー・ハサウェイの行く末",
+          "summaryJa": [
+            "伝説的投資家でありマーケットウォッチのファンでもあったバフェット氏の逝去後の展望について。",
+            "週末のリーディング記事では今後のエヌビディアの動向も取り上げられている。",
+            "サイバーセキュリティの動向やマネーイストからのアドバイスなども含まれている。"
+          ]
+        },
+        {
+          "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-04T23:01:00Z",
+          "excerpt": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+          "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "「夫がゴルフをしたいと言い出した」海辺での隠居の約束を破られた妻の悩み",
+          "summaryJa": [
+            "夫が海辺での隠居という以前の約束を反故にしたという相談。",
+            "夫側は10年前の会話を契約のように扱われていると主張している。",
+            "妻はこの問題について議論すべきか悩んでいる。"
+          ]
+        },
+        {
+          "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-04T23:00:00Z",
+          "excerpt": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+          "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "「愕然とした」資産500ドルの66歳看護師に向けられた冷たい視線の背景",
+          "summaryJa": [
+            "手元に500ドルしか残されていない66歳の女性看護師に関する話題。",
+            "周囲の人々がなぜ彼女に対して厳しかったのかという疑問が呈されている。",
+            "個人の詳細な情報が乏しいため、軽々に判断を下すことはできないとされている。"
+          ]
         }
       ]
     },
@@ -348,12 +414,124 @@
       "name": "AIニュース",
       "items": [
         {
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-05T01:29:08Z",
+          "excerpt": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+          "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "translationStatus": "translated",
+          "titleJa": "エヌビディア、SEC提出書類で経営陣の姿勢に言及 黄氏の調査が継続する中",
+          "summaryJa": [
+            "エヌビディアが四半期報告書の遅延について説明した。",
+            "その中で経営トップの姿勢に問題があったと指摘している。",
+            "同社の黄CEOに対する調査が継続している。"
+          ]
+        },
+        {
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-05T00:14:47Z",
+          "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad...",
+          "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "translationStatus": "translated",
+          "titleJa": "オープンAIの年間換算売上高、約500億ドルとの報道",
+          "summaryJa": [
+            "オープンAIの四半期売上高は横ばいだったと報じられた。",
+            "新たなフロンティアモデルの請求に関する問題もあったとされる。",
+            "現在の年間換算売上高は500億ドル付近にあると言われている。"
+          ]
+        },
+        {
+          "title": "Rumors of the encryption AI apocalypse keep coming",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-04T22:09:09Z",
+          "excerpt": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's pro...",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+          "translationStatus": "translated",
+          "titleJa": "暗号化とAIをめぐる警告が相次ぐ、危機感を募らせる業界",
+          "summaryJa": [
+            "暗号化AIに関する深刻な警告が続けられている。",
+            "クラウドフレアのCEOがSNSで警戒を促す投稿を行った。",
+            "過小評価しないよう強い言葉で注意喚起がなされている。"
+          ]
+        },
+        {
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-04T22:07:35Z",
+          "excerpt": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+          "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "translationStatus": "translated",
+          "titleJa": "TSMC、アリゾナ工場に1000億ドルを追加投資へ",
+          "summaryJa": [
+            "半導体需要の急増を受けてTSMCが巨額の投資を決めた。",
+            "アリゾナ州の新工場に対してさらに1000億ドルを投じる。",
+            "世界的な半導体不足と高い需要に応えるための措置である。"
+          ]
+        },
+        {
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-04T21:02:42Z",
+          "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+          "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "translationStatus": "translated",
+          "titleJa": "オープンAI、外部評価者への制限を強化か アポロ・リサーチ幹部が指摘",
+          "summaryJa": [
+            "オープンAIによる外部評価者の受け入れ体制に問題が生じている。",
+            "独立した評価者を研究室に招くパイロットプログラムに不満が出ている。",
+            "評価者に対する制限が行われていると関係者が指摘した。"
+          ]
+        },
+        {
+          "title": "Silicon Valley, is this your king?",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-04T19:15:02Z",
+          "excerpt": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - coul...",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+          "translationStatus": "translated",
+          "titleJa": "シリコンバレーの王か？エヌビディアと黄氏の存在感を問う声",
+          "summaryJa": [
+            "AI推進派からジェンセン・黄氏への絶大な支持が語られてきた。",
+            "エヌビディアやAI業界全体にとって不可欠な存在とされてきた。",
+            "その影響力や評価について改めて議論がなされている。"
+          ]
+        },
+        {
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-04T18:52:15Z",
+          "excerpt": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+          "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-04T18:45:03Z",
+          "excerpt": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before th...",
+          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+          "translationStatus": "translated",
+          "titleJa": "トランプ大統領、エヌビディアの黄CEOへの姿勢が揺れ動く",
+          "summaryJa": [
+            "トランプ大統領は今のところ黄CEOを支持し続ける姿勢を見せている。",
+            "金曜日の朝、黄氏の議会での2日間の聴取が行われた。",
+            "トランプ氏の対応や発言の動向が注目されている。"
+          ]
+        },
+        {
           "title": "OpenAI slapped with a human rights complaint over its climate pollution",
           "source": "The Verge AI",
           "publishedAt": "2026-12-04T17:44:43Z",
           "excerpt": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new compl...",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "オープンAI、気候変動への影響巡り人権侵害の申し立てを受ける",
+          "summaryJa": [
+            "オープンAIが人権侵害の申し立てを受けた。",
+            "エネルギーを大量に消費するAIデータセンターが気候変動に影響を与えているとされる。",
+            "環境負荷による人権への悪影響を防ぎきれていないとの指摘がある。"
+          ]
         },
         {
           "title": "DoorDash systems were hacked using ‘automated AI tools’",
@@ -361,71 +539,13 @@
           "publishedAt": "2026-12-04T17:11:26Z",
           "excerpt": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in Novem...",
           "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-          "source": "The Verge AI",
-          "publishedAt": "2026-12-04T13:20:48Z",
-          "excerpt": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presen...",
-          "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "The biggest obstacle to runaway AI is paying for compute",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-04T13:00:00Z",
-          "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to...",
-          "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-04T00:35:52Z",
-          "excerpt": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with...",
-          "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-04T00:14:12Z",
-          "excerpt": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possibl...",
-          "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Silicon Valley, is this your king?",
-          "source": "The Verge AI",
-          "publishedAt": "2026-12-03T23:34:16Z",
-          "excerpt": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - coul...",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Rumors of the encryption AI apocalypse keep coming",
-          "source": "The Verge AI",
-          "publishedAt": "2026-12-03T23:24:01Z",
-          "excerpt": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's pro...",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-03T22:22:38Z",
-          "excerpt": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract cu...",
-          "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-          "source": "The Verge AI",
-          "publishedAt": "2026-12-03T21:08:06Z",
-          "excerpt": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blo...",
-          "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "ドアダッシュ、自動AIツールを用いたサイバー攻撃でデータ流出",
+          "summaryJa": [
+            "ドアダッシュがサイバー攻撃によるデータ侵害を明らかにした。",
+            "11月に発生した攻撃によりユーザーの住所や連絡先が露出した。",
+            "攻撃には自動化されたAIツールが使用されたという。"
+          ]
         }
       ]
     },
@@ -434,11 +554,43 @@
       "name": "教育ニュース",
       "items": [
         {
+          "title": "Chicago Public Schools lays off 283 people to close midyear budget gap",
+          "source": "Chalkbeat",
+          "publishedAt": "2026-12-04T22:36:32Z",
+          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
+          "link": "https://www.chalkbeat.org/chicago/2026/12/04/cps-lays-off-283-employees-to-close-midyear-budget-deficit/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Acero is changing its approach to bilingual education. Teachers say kids have lost support.",
+          "source": "Chalkbeat",
+          "publishedAt": "2026-12-04T22:35:15Z",
+          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
+          "link": "https://www.chalkbeat.org/chicago/2026/12/04/cps-charter-bilingual-layoffs-raise-compliance-concerns/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Missouri Moves Ahead With A-F School Grades Despite Educator Pushback",
+          "source": "The 74",
+          "publishedAt": "2026-12-04T19:30:00Z",
+          "excerpt": "Public school report cards with A-F grades will be released by the end of the year after tweaks to the scoring system by the Missouri Depar...",
+          "link": "https://www.the74million.org/article/missouri-moves-ahead-with-a-f-school-grades-despite-pushback/",
+          "translationStatus": "failed"
+        },
+        {
           "title": "Opinion: College Is Still the Best Bet for Return on Investment, Salary & Quality of Life",
           "source": "The 74",
           "publishedAt": "2026-12-04T17:30:00Z",
           "excerpt": "As prospective college students, both high schoolers and adults, weigh whether higher education justifies the cost, understanding its retur...",
           "link": "https://www.the74million.org/article/college-is-still-the-best-bet-for-return-on-investment-salary-quality-of-life/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "NIH Plans to Require Grantees to Publish Preprints of Findings",
+          "source": "Inside Higher Ed",
+          "publishedAt": "2026-12-04T16:15:00Z",
+          "excerpt": "NIH Plans to Require Grantees to Publish Preprints of Findings Ryan Quinn Fri, 12/04/2026 - 11:15 AM Byline(s) Ryan Quinn",
+          "link": "https://www.insidehighered.com/news/quick-takes/2026/12/04/nih-require-grantees-publish-preprints-findings",
           "translationStatus": "failed"
         },
         {
@@ -466,51 +618,19 @@
           "translationStatus": "failed"
         },
         {
+          "title": "Black Student Priority Removed From Breonna Taylor Scholarships",
+          "source": "Inside Higher Ed",
+          "publishedAt": "2026-12-04T11:16:00Z",
+          "excerpt": "Black Student Priority Removed From Breonna Taylor Scholarships Ryan Quinn Fri, 12/04/2026 - 06:16 AM An artist funded the awards by sellin...",
+          "link": "https://www.insidehighered.com/news/diversity/race-ethnicity/2026/12/04/black-student-priority-removed-taylor-scholarships",
+          "translationStatus": "failed"
+        },
+        {
           "title": "HUD Probes 28 Colleges for Alleged Racial Housing Discrimination",
           "source": "Inside Higher Ed",
           "publishedAt": "2026-12-04T08:00:00Z",
           "excerpt": "HUD Probes 28 Colleges for Alleged Racial Housing Discrimination jessica.blake@… Fri, 12/04/2026 - 03:00 AM Byline(s) Jessica Blake",
           "link": "https://www.insidehighered.com/news/quick-takes/2026/12/04/hud-probes-28-colleges-racial-housing-discrimination",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "How States Can Advance College Student Success",
-          "source": "Inside Higher Ed",
-          "publishedAt": "2026-12-04T08:00:00Z",
-          "excerpt": "How States Can Advance College Student Success Joshua.Bay Fri, 12/04/2026 - 03:00 AM At ExcelinEd’s National Summit on Education, speakers...",
-          "link": "https://www.insidehighered.com/news/student-success/life-after-college/2026/12/04/how-states-can-advance-college-student-success",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Austin Peay State University Apologizes for ‘Insensitive’ Response to Noose",
-          "source": "Inside Higher Ed",
-          "publishedAt": "2026-12-04T08:00:00Z",
-          "excerpt": "Austin Peay State University Apologizes for ‘Insensitive’ Response to Noose Olivia.sanchez Fri, 12/04/2026 - 03:00 AM University leaders sa...",
-          "link": "https://www.insidehighered.com/news/diversity/race-ethnicity/2026/12/04/austin-peay-state-apologizes-response-noose",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "ED Rescinds ‘Outdated’ Guidance Docs",
-          "source": "Inside Higher Ed",
-          "publishedAt": "2026-12-04T08:00:00Z",
-          "excerpt": "ED Rescinds ‘Outdated’ Guidance Docs Katherine Knott Fri, 12/04/2026 - 03:00 AM Byline(s) Katherine Knott",
-          "link": "https://www.insidehighered.com/news/quick-takes/2026/12/04/ed-rescinds-outdated-guidance-docs",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Universities Urged to Upgrade Cybersecurity in Face of AI Threat",
-          "source": "Inside Higher Ed",
-          "publishedAt": "2026-12-04T08:00:00Z",
-          "excerpt": "Universities Urged to Upgrade Cybersecurity in Face of AI Threat sara.custer@in… Fri, 12/04/2026 - 03:00 AM Education and research institut...",
-          "link": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/04/universities-urged-upgrade-cybersecurity",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "AAMG Condemns ‘Irreversible Harm’ of Campus Museum Closures",
-          "source": "Inside Higher Ed",
-          "publishedAt": "2026-12-04T08:00:00Z",
-          "excerpt": "AAMG Condemns ‘Irreversible Harm’ of Campus Museum Closures kathryn.palmer… Fri, 12/04/2026 - 03:00 AM Byline(s) Kathryn Palmer",
-          "link": "https://www.insidehighered.com/news/quick-takes/2026/12/04/aamg-condemns-irreversible-harm-campus-museum-closures",
           "translationStatus": "failed"
         }
       ]
@@ -536,20 +656,7 @@
     "enabled": true,
     "limitPerCategory": 10,
     "delaySeconds": 70,
-    "translatedItems": 14,
-    "failedBatches": [
-      {
-        "category": "世界ニュース",
-        "start": 0,
-        "count": 10,
-        "error": "Expecting ',' delimiter: line 64 column 8 (char 1822)"
-      },
-      {
-        "category": "教育ニュース",
-        "start": 0,
-        "count": 10,
-        "error": "HTTP Error 503: Service Unavailable"
-      }
-    ]
+    "translatedItems": 34,
+    "failedBatches": []
   }
 }
