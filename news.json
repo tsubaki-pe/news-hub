@@ -1,89 +1,107 @@
 {
-  "generatedAt": "2026-12-05T18:09:09.711899Z",
+  "generatedAt": "2026-12-06T02:22:30.625165Z",
   "categories": [
     {
       "id": "world",
       "name": "世界ニュース",
       "items": [
         {
+          "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-06T02:02:16Z",
+          "excerpt": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
+          "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "ウビラ近郊で戦闘激化、コンゴ民主共和国で再び反乱軍制圧の懸念",
+          "summaryJa": [
+            "コンゴ民主共和国で戦闘が激化し、住民が自宅からの避難を余儀なくされています。",
+            "多くの人々が隣国ブルンジへと逃れています。",
+            "新たな反乱軍による制圧への懸念が高まっています。"
+          ]
+        },
+        {
+          "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-06T02:00:38Z",
+          "excerpt": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "France to slash Russian tourist visas by half in 2027",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-06T01:31:54Z",
+          "excerpt": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
+          "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-06T01:04:55Z",
+          "excerpt": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
+          "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Cars swept away as floods devastate Portugal’s Azores",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-06T00:21:19Z",
+          "excerpt": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-06T00:00:00Z",
+          "excerpt": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country's highest court.",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "イラン関連情勢：革命防衛隊がタンカー5隻の火災を発表、ベイルートでヒズボラが抗議",
+          "summaryJa": [
+            "イラン革命防衛隊は、5隻のタンカーが炎上していると発表しました。",
+            "一方、ベイルートではヒズボラ支持者らが抗議活動を行っています。",
+            "支持者らは武器に関する事件を最高裁判所に送る決定への反対を続けています。"
+          ]
+        },
+        {
+          "title": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-05T23:47:47Z",
+          "excerpt": "A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Bethlehem Christmas tree lights up during troubled times",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-05T23:39:45Z",
+          "excerpt": "Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-05T23:34:18Z",
+          "excerpt": "IRGC's naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes'.",
+          "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
           "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
           "source": "BBC News",
-          "publishedAt": "2026-12-05T18:08:07Z",
+          "publishedAt": "2026-12-05T23:09:51Z",
           "excerpt": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
           "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-05T17:15:37Z",
-          "excerpt": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
-          "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Polls close in The Gambia as Adama Barrow seeks third term",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-05T17:04:52Z",
-          "excerpt": "Economic hardship and stalled democratic reforms weigh on voters.",
-          "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-05T17:00:39Z",
-          "excerpt": "The incident marks the first reported threat against the country's opposition since Machado's return in October.",
-          "link": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Trump renames California forest after film star John Wayne",
-          "source": "BBC News",
-          "publishedAt": "2026-12-05T16:59:38Z",
-          "excerpt": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
-          "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Armed men kill at least 30 in village attacks in central Nigeria",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-05T16:51:11Z",
-          "excerpt": "Thousands reportedly flee their homes as renewed violence in Plateau State raises security concerns ahead of elections.",
-          "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Rare white lion cubs delight visitors at Pakistan zoo",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-05T16:35:31Z",
-          "excerpt": "Two rare two-month-old white lion cubs are captivating visitors at Peshawar Zoo in north-western Pakistan",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "ICE officers shoot and critically injure Texas man",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-05T16:22:01Z",
-          "excerpt": "ICE officers shoot and critically injure Texas man",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-          "source": "BBC News",
-          "publishedAt": "2026-12-05T15:55:50Z",
-          "excerpt": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-          "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-05T15:33:49Z",
-          "excerpt": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "パキスタンの鉱山で武装勢力の襲撃、外国人3人を含む8人が死亡",
+          "summaryJa": [
+            "パキスタンのバルチスタン州にあるレコ・ディク鉱山開発プロジェクトが武装勢力に襲撃されました。",
+            "この事件で外国人3人を含む8人が死亡しました。",
+            "さらに数十人が一時人質として拘束されました。"
+          ]
         }
       ]
     },
@@ -92,137 +110,143 @@
       "name": "日本ニュース",
       "items": [
         {
-          "title": "心肺停止の0歳児を救急搬送中の救急車が三重・松阪市で事故 病院到着に4分の遅れ(メ〜テレ（名古屋テレビ）)",
+          "title": "九州で記録的な大雨 活発な雨雲が停滞 午後も厳重警戒(ウェザーマップ)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-05T16:31:01Z",
-          "excerpt": "心肺停止状態の0歳児を救急搬送していた救急車が事故を起こし、病院への到着が4分遅れる事案が5日、三重県松阪市であったことがわかりました。0歳児は病院で死亡が確認されましたが、消防は搬送の遅れと死因に因",
-          "link": "https://news.yahoo.co.jp/articles/49fc5a2d540c2adcedc59d7e2bad51fb7265a4d9?source=rss",
+          "publishedAt": "2026-12-06T02:19:09Z",
+          "excerpt": "西日本では12月として記録的な大雨となっている所があります。活動が活発な前線が本州付近にのび、局地的に雷を伴って非常に激しい雨が降っています。きょう6日(日)の午後も大気の非常に不安定な状態が続く見込",
+          "link": "https://news.yahoo.co.jp/articles/8d19bd0ebe570e5612cd1141255820a6e2277fbe?source=rss",
           "translationStatus": "translated",
-          "titleJa": "心肺停止の0歳児を搬送中の救急車が事故、病院到着が4分遅れ 三重・松阪市",
+          "titleJa": "九州で記録的な大雨、活発な雨雲停滞で午後も厳重警戒",
           "summaryJa": [
-            "三重県松阪市で5日、心肺停止状態の0歳児を搬送していた救急車が事故を起こしました。",
-            "この事故の影響で、病院への到着が4分遅れる事案が発生しました。",
-            "0歳児は病院で死亡が確認されましたが、消防は搬送の遅れと死因の因果関係について調査しています。"
+            "西日本では12月として記録的な大雨となっている所があります。",
+            "本州付近に活発な前線がのび、局地的に雷を伴う非常に激しい雨が降っています。",
+            "6日午後の段階でも、大気の非常に不安定な状態が続く見込みです。"
           ]
         },
         {
-          "title": "【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手(テレビ朝日系（ANN）)",
+          "title": "「ATMみたいな扱い」と小池都知事が猛反発…東京と地方の税収格差、国の制度に問題がある？(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-05T15:57:14Z",
-          "excerpt": "各地で住宅火災が相次いでいます。4日、大阪府藤井寺市の住宅密集地では、大規模な火災が発生しました。番組では、発生直後の映像を独自に入手。炎は、どのように広がったのでしょうか。（12月5日OA「サタデー",
-          "link": "https://news.yahoo.co.jp/articles/ebed451b8b2f3938058f75d4e3d79e00a8a66b8f?source=rss",
+          "publishedAt": "2026-12-06T02:12:16Z",
+          "excerpt": "全国知事会において、大都市部に集中する税源の偏在是正を求める46道府県側と、これに反対する東京都・小池百合子知事の意見が激しく対立した。小池知事は知事会終了後、「ATMみたいな扱い」と反発した。【映像",
+          "link": "https://news.yahoo.co.jp/articles/4ac10f4e3239a5e2f3579ce15c195d814b0e00e4?source=rss",
           "translationStatus": "translated",
-          "titleJa": "大阪・藤井寺市で大規模火災が発生、長屋が全焼 発生直後の映像を入手",
+          "titleJa": "税収格差巡り小池都知事が猛反発、「ATMみたいな扱い」",
           "summaryJa": [
-            "大阪府藤井寺市の住宅密集地で、大規模な火災が発生しました。",
-            "長屋が全焼する被害が出ており、各地で住宅火災が相次いでいます。",
-            "番組では発生直後の映像を入手し、炎がどのように広がったのかを伝えています。"
+            "全国知事会において大都市部の税源偏在是正を巡り議論が行われました。",
+            "46道府県側が是正を求める一方、東京都の小池知事は強く反対しました。",
+            "小池知事は知事会終了後に「ATMみたいな扱い」と不満を露わにしました。"
           ]
         },
         {
-          "title": "両面テープでさい銭泥棒か 住職が男を常人逮捕 岐阜・関市の寺院(メ〜テレ（名古屋テレビ）)",
+          "title": "著名歌人が“27歳下”教授夫人と不倫「気の弱い彼女の完全な敗北」元夫は怒りの証言…「老いらくの恋」を生んだ騒動の真相（昭和23年の事件）(文春オンライン)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-05T15:50:02Z",
-          "excerpt": "両面テープを使ってさい銭箱の小銭を盗んだとして、無職の男が岐阜県関市の寺の住職に現行犯逮捕(常人逮捕)されました。 窃盗の疑いで現行犯逮捕されたのは関市富本町の無職の男（69）です。 警察によりますと",
-          "link": "https://news.yahoo.co.jp/articles/019ec411fbf9ce1b2fc341d921c252ea566c27ca?source=rss",
+          "publishedAt": "2026-12-06T02:12:16Z",
+          "excerpt": "1948（昭和23）年12月。著名な男性歌人（当時66）が、弟子である27歳下の教授夫人と不倫の恋に落ち、自殺未遂をするという「事件」が「スクープ」された。男性が思いをつづった詩にあった「老いらくの恋",
+          "link": "https://news.yahoo.co.jp/articles/71d25e42bc75f1735bc06f51c6607666aa83e016?source=rss",
           "translationStatus": "translated",
-          "titleJa": "両面テープでさい銭泥棒か、住職が男を常人逮捕 岐阜・関市の寺院",
+          "titleJa": "昭和23年の著名歌人不倫事件、元夫の証言と「老いらくの恋」",
           "summaryJa": [
-            "岐阜県関市の寺で、さい銭箱から現金を盗んだとして男が現行犯逮捕されました。",
-            "逮捕したのは寺の住職で、いわゆる常人逮捕となりました。",
-            "容疑者の男は両面テープを使って小銭を盗んだとみられています。"
+            "1948年12月に著名な男性歌人が教授夫人と不倫の恋に落ちた事件が報じられました。",
+            "男性歌人は当時66歳、お相手の女性は27歳年下で弟子でした。",
+            "当時自殺未遂や詩の表現などを巡って大きな騒動となりました。"
           ]
         },
         {
-          "title": "“異常に高い海面水温” あの大衆魚も激減 食卓に影響する海の異変を追跡(テレビ朝日系（ANN）)",
+          "title": "婚活は「マチアプ→相談所」へ、若者のニーズに動き 書類提出が防ぐ独身偽装や年収詐称、短期集中なら「最善の選択肢」(中国新聞デジタル)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-05T15:48:15Z",
-          "excerpt": "5日は各地で12月とは思えない季節外れの暖かさとなりました。この暖かさをもたらしている要因のひとつが高い海面水温。私たちに身近な“あの大衆魚”も激減するなど、食卓を直撃する異変を追いました。（12月5",
-          "link": "https://news.yahoo.co.jp/articles/e02401d9f960eeaccd80ea046dae6a0f64f75343?source=rss",
+          "publishedAt": "2026-12-06T02:01:04Z",
+          "excerpt": "マッチングアプリによる婚活が浸透する中、結婚相談所やリアルの支援者を頼る若者が増えている。中国地方でも結婚相談所の利用者数が伸びており、自治体が手がける婚活支援事業も好評だ。アプリは手軽な半面、自己流",
+          "link": "https://news.yahoo.co.jp/articles/d6bb585b36ea617739b16a9c8325b628cac6afe8?source=rss",
           "translationStatus": "translated",
-          "titleJa": "異常な高水温で大衆魚が激減、食卓を直撃する海の異変を追跡",
+          "titleJa": "若者の婚活トレンドが変化、マッチングアプリから結婚相談所へ",
           "summaryJa": [
-            "各地で12月とは思えない季節外れの暖かさとなり、高い海面水温が続いています。",
-            "この海洋の異変により、身近な大衆魚が激減する事態となっています。",
-            "気候の変化が私たちの食卓にも深刻な影響を与えています。"
+            "マッチングアプリが普及する一方で、結婚相談所やリアルの支援者を頼る若者が増えています。",
+            "中国地方でも結婚相談所の利用者数が増加傾向にあります。",
+            "書類提出が独身偽装や年収詐称を防ぎ、短期集中型の選択肢として選ばれています。"
           ]
         },
         {
-          "title": "12月上旬は「10年に1度レベル」の暖かさ? 【関東甲信・東海・近畿・北陸・中国・四国・九州・沖縄】では高温の可能性 21日までの全国各地域の最高・最低予想気温は(RSK山陽放送)",
+          "title": "高市政権が急ぐ「スパイ防止法」でLINEも令状なし盗聴か…弁護士が警鐘を鳴らす市民監視の現実(FRIDAY)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-05T15:00:36Z",
-          "excerpt": "■10年に1度レベルの暖かさ?気象庁は12月3日、低温と高温に関する早期天候情報を発表しました。それによりますと12月9日頃から、北海道の一部地域で平年に比べ気温がかなり低くなる可能性。一方、関東甲信",
-          "link": "https://news.yahoo.co.jp/articles/07f47854a7e11ba9a767d799833bd3a86eeb88fe?source=rss",
+          "publishedAt": "2026-12-06T02:00:42Z",
+          "excerpt": "〈知らない間にメールもLINEもDM(ダイレクトメッセージ)も、さらには位置情報まで公安警察に監視される……。そんな国家による市民監視の合法化が現実味を帯びている。スパイ防止法制定に向けた議論が本格化",
+          "link": "https://news.yahoo.co.jp/articles/70f3ab10f296afb51257e7dbf30ed775d8fe6677?source=rss",
           "translationStatus": "translated",
-          "titleJa": "12月上旬は10年に1度レベルの暖かさに？ 気象庁が早期天候情報を発表",
+          "titleJa": "高市政権が急ぐスパイ防止法、市民監視の現実味に弁護士が警鐘",
           "summaryJa": [
-            "気象庁は低温と高温に関する早期天候情報を発表しました。",
-            "12月9日頃から、北海道の一部地域で平年に比べかなり気温が低くなる可能性があります。",
-            "一方、関東甲信や東海、近畿などでは高温となる予報が出ています。"
+            "スパイ防止法の制定に向けた議論が本格化しています。",
+            "メールやLINEなどの通信や位置情報が公安警察に監視される懸念が指摘されています。",
+            "国家による市民監視の合法化が進むことに対して弁護士が警鐘を鳴らしています。"
           ]
         },
         {
-          "title": "宮崎、鳥インフルの殺処分完了(共同通信)",
+          "title": "若者を中心に広がる“16タイプ性格診断”「人間関係の取扱説明書が欲しかった」136人に診断を依頼した女性も…専門家は“レッテル貼り”を懸念「排除につながる」(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-05T14:57:55Z",
-          "excerpt": "宮崎県は5日、高病原性鳥インフルエンザの陽性が確認された都城市の農場で、鶏の殺処分を完了したと発表した。",
-          "link": "https://news.yahoo.co.jp/articles/3a044470c78d5a60f14ad339bc14f6541efc063e?source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "気球から男性スタッフが転落し死亡 神奈川・清川村(テレビ朝日系（ANN）)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-05T14:55:30Z",
-          "excerpt": "神奈川県清川村でイベント中にスタッフの男性が気球から転落する事故がありました。男性は搬送後、死亡が確認されました。 警察や村などによりますと、5日午後8時半ごろ、清川村宮ケ瀬で50代とみられる男性が気",
-          "link": "https://news.yahoo.co.jp/articles/fe582f39fcfaef06561e3daf249b8e0eb6322622?source=rss",
+          "publishedAt": "2026-12-06T02:00:38Z",
+          "excerpt": "上司や部下との折り合いが悪い、相手が何を考えているか分からない——そんな職場の人間関係に悩む人は多い。関西在住の会社員・みちこさんは、“16タイプ性格診断”を活用することでその悩みを解決したと語る。職",
+          "link": "https://news.yahoo.co.jp/articles/0ce060aa418bf9888d39850437eef09ca52a98aa?source=rss",
           "translationStatus": "translated",
-          "titleJa": "神奈川・清川村のイベント中、気球から男性スタッフが転落し死亡",
+          "titleJa": "若者で広がる16タイプ性格診断、人間関係の悩み解決の一方で懸念も",
           "summaryJa": [
-            "神奈川県清川村宮ケ瀬のイベント会場で、気球から男性スタッフが転落する事故がありました。",
-            "転落したのは50代とみられる男性で、病院に搬送されましたが死亡が確認されました。",
-            "警察や村などが当時の詳しい状況を調べています。"
+            "職場の人間関係の悩みを解決する手段として16タイプ性格診断が活用されています。",
+            "自分の取扱説明書や他者理解のツールとして若者を中心に広がっています。",
+            "専門家からはレッテル貼りや排除につながるのではないかと懸念する声も上がっています。"
           ]
         },
         {
-          "title": "パーキング・チケット駐車枠 二輪車の利用促進へ ピクトグラム導入 全国初(テレビ朝日系（ANN）)",
+          "title": "「子どもの障害をネタに金を稼いでる」と批判も…「娘をかわいいと思えない時期もあった」５歳で歩けなくなった娘の動画を母がSNSで発信し続ける理由(集英社オンライン)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-05T14:52:28Z",
-          "excerpt": "オートバイなど二輪車の駐車場所が不足しているなか、警視庁は路上の駐車枠に二輪車も駐車できることを示すピクトグラムを表示する全国初の取り組みを始めました。 5日、東京・江東区で開かれたイベントではお笑い",
-          "link": "https://news.yahoo.co.jp/articles/c1d4747efcea9f8215fe49c800135ab226f2ad22?source=rss",
+          "publishedAt": "2026-12-06T02:00:38Z",
+          "excerpt": "大人顔負けの鋭いツッコミで、パパとの掛け合いが人気を呼ぶ、登録者数約166万人（2026年12月時点）のYouTubeチャンネル「ちいりおちゃんねる」。同チャンネルに出演する小学4年生のりおなちゃん（",
+          "link": "https://news.yahoo.co.jp/articles/f85044cec26e575bdb94c892ef0086d97c5a5b5b?source=rss",
           "translationStatus": "translated",
-          "titleJa": "二輪車の利用促進へ、パーキング・チケット駐車枠にピクトグラム導入 全国初",
+          "titleJa": "5歳で歩けなくなった娘の動画発信、母親が批判を乗り越える理由",
           "summaryJa": [
-            "オートバイなどの駐車場所が不足する中、警視庁が新たな取り組みを開始しました。",
-            "路上の駐車枠に二輪車も利用できることを示すピクトグラムを表示する、全国初の試みです。",
-            "東京都内のイベントなどで利用促進に向けた呼びかけが行われました。"
+            "人気YouTubeチャンネル「ちいりおちゃんねる」に出演する小学4年生のりおなちゃんが注目を集めています。",
+            "娘の障害をネタに稼いでいるといった批判の声も寄せられています。",
+            "母親はかわいいと思えない時期もあった中、現在も動画を発信し続けています。"
           ]
         },
         {
-          "title": "【大雨情報】雨の日続く 季節外れの大雨に警戒【3時間ごと雨シミュレーション11日（金）まで/全国の週間予報】気象庁「解説情報」(MBC南日本放送)",
+          "title": "紫外線で光る北海道石からハート形水晶まで 鉱物の不思議な世界に迫る(テレビ朝日系（ANN）)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-05T14:45:30Z",
-          "excerpt": "■【停滞する前線】12月に異例の長雨前線が華北付近から対馬近海にのびており、前線上の黄海には低気圧があって東へ進んでいます。この前線は東へのびて、6日（日）は低気圧が山陰沖から北陸付近に進む見込みです",
-          "link": "https://news.yahoo.co.jp/articles/b3ac1461956015827dc1f4dd2cc6bccfce5b7977?source=rss",
+          "publishedAt": "2026-12-06T02:00:37Z",
+          "excerpt": "今年9月に発売された「すごすぎる鉱物の図鑑」の著者で、相模中央化学研究所主任研究員の田中陵二さんが、鉱物の奥深い世界を教えてくれます。【画像】NASAから送られてきた有機鉱物",
+          "link": "https://news.yahoo.co.jp/articles/c4235321cc26df61161c17b9b68c010728bade69?source=rss",
           "translationStatus": "translated",
-          "titleJa": "12月に異例の長雨、停滞する前線による大雨に気象庁が警戒を呼びかけ",
+          "titleJa": "紫外線で光る北海道石や水晶、鉱物の不思議な世界を紹介",
           "summaryJa": [
-            "12月としては異例の長雨をもたらす前線が華北付近から対馬近海にのびています。",
-            "前線上の低気圧が東へ進んでおり、各地で雨の日が続いています。",
-            "気象庁などは季節外れの大雨に対する警戒を呼びかけています。"
+            "専門家を招き、奥深く不思議な鉱物の世界が紹介されています。",
+            "紫外線で光る特性を持つ北海道石などの事例が取り上げられています。",
+            "自然が作り出す美しい結晶や鉱物の魅力に迫っています。"
           ]
         },
         {
-          "title": "冬の植物園で木の実のクラフト体験 富山中央植物園(テレビ朝日系（ANN）)",
+          "title": "【密着】命の危機を乗り越え一大決心 “光の島”の写真家になった友へ届ける親友たちの想い(読売テレビ)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-05T14:17:29Z",
-          "excerpt": "冬の植物園を楽しむイベントが富山市で開催されています。 富山県中央植物園では緑が少なくなるこの時期に、植物園内で集めた木の実などでクラフト体験ができるウインターフェスを開いています。 特に人気を集めた",
-          "link": "https://news.yahoo.co.jp/articles/7821cf333edbfb09690a1b14b667695efb67f1d2?source=rss",
+          "publishedAt": "2026-12-06T02:00:02Z",
+          "excerpt": "“ぐっさん”こと山口智充が自ら届け物を携え、インド洋に浮かぶ島国・スリランカを訪ねる『グッと！地球便スペシャルinスリランカ』。3週にわたって、ぐっさんが現地で奮闘する人たちに大切な人の想いを届ける。",
+          "link": "https://news.yahoo.co.jp/articles/48ab171021f2c2aa9a330647a04698543c249545?source=rss",
           "translationStatus": "translated",
-          "titleJa": "冬の植物園で木の実のクラフト体験、富山中央植物園でウインターフェス",
+          "titleJa": "命の危機を乗り越えスリランカで写真家に、親友たちの想いを届ける",
           "summaryJa": [
-            "富山市の富山県中央植物園で、冬の植物園を楽しむイベントが開催されています。",
-            "緑が少なくなるこの時期に合わせて、園内で集めた木の実などを使ったクラフト体験が行われています。",
-            "訪れた人々による手作り体験は、特に人気を集めています。"
+            "山口智充がインド洋の島国スリランカを訪れるテレビ番組の特別企画です。",
+            "命の危機を乗り越えて現地の写真家となった人物に密着しています。",
+            "親友たちの大切な想いを届ける様子が描かれています。"
+          ]
+        },
+        {
+          "title": "【速報】マクドナルドの店舗で火事 1階部分から火 消火活動中 JR亀有駅前(テレビ朝日系（ANN）)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2026-12-06T01:47:12Z",
+          "excerpt": "東京・葛飾区のマクドナルドの店舗で火事がありました。現在も消火活動が続けられています。【動画】現場の様子6日午前10時すぎ、葛飾区亀有のJR亀有駅前にある「マクドナルド亀有南口店」で火事がありました。",
+          "link": "https://news.yahoo.co.jp/articles/9690bdc28b2de75f5a97251128829a58d014ecfe?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "JR亀有駅前のマクドナルド店舗で火事、1階部分から出火し消火活動中",
+          "summaryJa": [
+            "東京・葛飾区のJR亀有駅前にある店舗で火災が発生しました。",
+            "火元はマクドナルド亀有南口店の1階部分とみられています。",
+            "午前10時すぎの通報を受け、現在も消火活動が続けられています。"
           ]
         }
       ]
@@ -234,9 +258,41 @@
         {
           "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-05T18:01:00Z",
+          "publishedAt": "2026-12-05T22:00:00Z",
           "excerpt": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
           "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-05T21:33:46Z",
+          "excerpt": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay...",
+          "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-05T20:00:00Z",
+          "excerpt": "“I’ve read that this strategy is not always as successful as it sounds.”",
+          "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-05T19:16:29Z",
+          "excerpt": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+          "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-05T19:00:00Z",
+          "excerpt": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+          "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
           "translationStatus": "failed"
         },
         {
@@ -278,38 +334,6 @@
           "excerpt": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
           "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
           "translationStatus": "failed"
-        },
-        {
-          "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-05T16:01:00Z",
-          "excerpt": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-          "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-05T15:23:35Z",
-          "excerpt": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting...",
-          "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Trump names Michael Waltz as White House press secretary",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-05T15:01:02Z",
-          "excerpt": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-          "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-05T15:00:01Z",
-          "excerpt": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
-          "link": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
-          "translationStatus": "failed"
         }
       ]
     },
@@ -317,6 +341,38 @@
       "id": "ai",
       "name": "AIニュース",
       "items": [
+        {
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-05T22:49:05Z",
+          "excerpt": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Pal...",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-05T20:22:40Z",
+          "excerpt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-05T19:52:40Z",
+          "excerpt": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies interne...",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-05T18:51:03Z",
+          "excerpt": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+          "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "translationStatus": "failed"
+        },
         {
           "title": "Jensen Huang does not recall",
           "source": "TechCrunch AI",
@@ -363,38 +419,6 @@
           "publishedAt": "2026-12-04T22:07:35Z",
           "excerpt": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
           "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-04T21:02:42Z",
-          "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-          "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Silicon Valley, is this your king?",
-          "source": "The Verge AI",
-          "publishedAt": "2026-12-04T19:15:02Z",
-          "excerpt": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - coul...",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-04T18:52:15Z",
-          "excerpt": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-          "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-          "source": "The Verge AI",
-          "publishedAt": "2026-12-04T18:45:03Z",
-          "excerpt": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before th...",
-          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
           "translationStatus": "failed"
         }
       ]
@@ -506,7 +530,14 @@
     "enabled": true,
     "limitPerCategory": 10,
     "delaySeconds": 70,
-    "translatedItems": 9,
-    "failedBatches": []
+    "translatedItems": 13,
+    "failedBatches": [
+      {
+        "category": "教育ニュース",
+        "start": 0,
+        "count": 10,
+        "error": "Expecting ':' delimiter: line 1 column 717 (char 716)"
+      }
+    ]
   }
 }
