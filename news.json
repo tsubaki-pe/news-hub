@@ -1,149 +1,89 @@
 {
-  "generatedAt": "2026-12-06T17:59:08.049602Z",
+  "generatedAt": "2026-12-07T02:35:41.264590Z",
   "categories": [
     {
       "id": "world",
       "name": "世界ニュース",
       "items": [
         {
-          "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+          "title": "Eisenkot says he's ready to form Israeli government",
           "source": "BBC News",
-          "publishedAt": "2026-12-06T17:18:09Z",
-          "excerpt": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
-          "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "translated",
-          "titleJa": "フランスの極右指導者ルペン氏、イタリアのメローニ氏主催の右派イベントに参加",
-          "summaryJa": [
-            "フランスの極右指導者マリーヌ・ルペン氏がイタリアの政治イベントに参加した。",
-            "イタリアの指導者が会場でルペン氏を紹介した。",
-            "両者はかつて同盟関係にあった。"
-          ]
+          "publishedAt": "2026-12-07T01:32:32Z",
+          "excerpt": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+          "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "translationStatus": "failed"
         },
         {
-          "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+          "title": "Eisenkot wants to be different from Netanyahu",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-07T01:24:56Z",
+          "excerpt": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Context as Eisenkot says he has formed a new government in Israel",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-07T01:22:26Z",
+          "excerpt": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu's rule.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Israeli opposition leader Eisenkot forms a government. What’s next?",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-07T01:14:39Z",
+          "excerpt": "The Knesset meets this week to vote on Eisenkot's government, which could mark the end of Netanyahu's political career.",
+          "link": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
           "source": "BBC News",
-          "publishedAt": "2026-12-06T17:18:08Z",
-          "excerpt": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-          "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "translated",
-          "titleJa": "ナイジェリア高原地帯での襲撃で多数が死亡、地元団体が発表",
-          "summaryJa": [
-            "ナイジェリアの高原地帯で暴力行為が発生し多数が死亡した。",
-            "少なくとも11の村に暴力が広がり家屋が破壊された。",
-            "住民が自宅からの避難を余儀なくされている。"
-          ]
+          "publishedAt": "2026-12-07T00:45:21Z",
+          "excerpt": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+          "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "translationStatus": "failed"
         },
         {
-          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "source": "NPR World",
-          "publishedAt": "2026-12-06T17:13:38Z",
-          "excerpt": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack...",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-          "translationStatus": "translated",
-          "titleJa": "サウジアラビアの首都で高層ビルが攻撃を受ける、イラン支援のフーシ派が犯行声明",
-          "summaryJa": [
-            "サウジアラビアの首都にある高層ビルが日曜日に攻撃を受けた。",
-            "隣国イエメンに拠点を置くイラン支援のフーシ派が犯行を主張している。",
-            "高名な標的に対する最近の攻撃の一つとなった。"
-          ]
-        },
-        {
-          "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
+          "title": "US military launches another boat strike in Caribbean Sea, killing two",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-06T16:49:47Z",
-          "excerpt": "The Democrat from New York was elected majority leader last week, despite a challenge from the progressive wing.",
-          "link": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
-          "translationStatus": "translated",
-          "titleJa": "米上院議員のチャック・シューマー氏、2028年の選挙後に引退を表明",
-          "summaryJa": [
-            "ニューヨーク州選出の民主党議員チャック・シューマー氏が引退を表明した。",
-            "2028年の選挙後の引退となる。",
-            "同氏は先週、党内進歩派からの挑戦を退けて多数派院内総務に選出されていた。"
-          ]
+          "publishedAt": "2026-12-07T00:40:11Z",
+          "excerpt": "The death toll from Donald Trump's boat-strike campaign has risen to more than 250 since its launch in September 2025.",
+          "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+          "translationStatus": "failed"
         },
         {
-          "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+          "title": "Will more budget airlines go bankrupt and ticket prices go up?",
           "source": "BBC News",
-          "publishedAt": "2026-12-06T16:45:42Z",
-          "excerpt": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-          "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "translated",
-          "titleJa": "イラン、女性のオートバイ運転を許可 ヒジャブ着用が条件",
-          "summaryJa": [
-            "イランの首都テヘランで女性がオートバイの免許を取得できるプログラムが開始された。",
-            "警察が定めた条件を満たすことが必要となる。",
-            "条件の一つとしてヒジャブの着用が含まれている。"
-          ]
+          "publishedAt": "2026-12-07T00:05:38Z",
+          "excerpt": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+          "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+          "translationStatus": "failed"
         },
         {
-          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-          "source": "BBC News",
-          "publishedAt": "2026-12-06T16:45:33Z",
-          "excerpt": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-          "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "translated",
-          "titleJa": "地下鉄で殺害された移民シェフを追悼し、ニューヨーク市民がデモ行進",
-          "summaryJa": [
-            "ニューヨークで地下鉄の車内にて中国人移民のシェフが襲撃され死亡した。",
-            "犠牲となったのは42歳のシェフ、リャン・ジエ・カイ氏である。",
-            "カイ氏は11月に仕事帰りの列車内で3人の十代の若者に襲撃された。"
-          ]
-        },
-        {
-          "title": "Commission says Manchester City officials misled inquiry into club finances",
+          "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-06T16:43:23Z",
-          "excerpt": "Premier League releases commission's full decision weeks after club found guilty of 114 breaches of financial rules.",
-          "link": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
-          "translationStatus": "translated",
-          "titleJa": "マンチェスター・シティの関係者が財政調査で虚偽説明を行ったと委員会が発表",
-          "summaryJa": [
-            "プレミアリーグが委員会の全決定内容を公開した。",
-            "マンチェスター・シティの関係者がクラブの財政に関する調査で誤解を招く説明をしたとされた。",
-            "これは同クラブが財政規則違反114件で有罪判決を受けてから数週間後の発表となる。"
-          ]
+          "publishedAt": "2026-12-07T00:04:59Z",
+          "excerpt": "Mobile courtrooms bring justice closer to Zimbabwe’s underserved communities.",
+          "link": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
+          "translationStatus": "failed"
         },
         {
-          "title": "Iran’s ski resort where you can hit the slopes before work",
+          "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-06T16:40:45Z",
-          "excerpt": "Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
-          "translationStatus": "translated",
-          "titleJa": "出勤前にスキーを楽しめるイランのスキーリゾート",
-          "summaryJa": [
-            "テヘランからケーブルカーでわずか40分の場所に位置するスキー場が紹介されている。",
-            "標高約4,000メートルのゲレンデでスキーヤーが滑走を楽しんでいる。",
-            "仕事の前にスキーを滑ることができる環境にある。"
-          ]
+          "publishedAt": "2026-12-07T00:00:00Z",
+          "excerpt": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft.",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+          "translationStatus": "failed"
         },
         {
-          "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+          "title": "Traveller returning from DRC tested for possible Ebola in Australia",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-06T16:35:09Z",
-          "excerpt": "Qatar’s Prime Minister and Foreign Minister said that “having a partnership” with the US can’t justify Iranian attacks.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-          "translationStatus": "translated",
-          "titleJa": "米国とのパートナーシップはイランによる攻撃を正当化しない、カタール首相が発言",
-          "summaryJa": [
-            "カタールの首相兼外相が米国との関係について言及した。",
-            "米国とのパートナーシップが存在することはイランによる攻撃を正当化する理由にはならないと述べた。",
-            "中東地域の安全保障に関する発言となっている。"
-          ]
-        },
-        {
-          "title": "One killed, 28 wounded in Somalia clashes",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-06T16:31:45Z",
-          "excerpt": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
-          "link": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
-          "translationStatus": "translated",
-          "titleJa": "ソマリアでの衝突により1人死亡、28人が負傷",
-          "summaryJa": [
-            "ソマリアで政府支援軍と戦闘員の間で衝突が発生した。",
-            "戦闘員は元州大統領のアブディアジズ・ハサン・モハメド・ラフタガレーン氏に忠実な勢力である。",
-            "この衝突で1人が死亡し28人が負傷した。"
-          ]
+          "publishedAt": "2026-12-06T23:48:53Z",
+          "excerpt": "New South Wales health authorities say the person has 'non-specific symptoms of an infection' similar to those of Ebola.",
+          "link": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
+          "translationStatus": "failed"
         }
       ]
     },
@@ -152,84 +92,144 @@
       "name": "日本ニュース",
       "items": [
         {
-          "title": "”高すぎる海外視察”実態を現地取材 高級ランチも「食事代出したことない」県議告白(テレビ朝日系（ANN）)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-06T16:30:39Z",
-          "excerpt": "福岡県議会の高額な海外視察の宿泊費などを隠すために、公文書が書き換えられていた問題。【画像】高級ランチ…福岡県議会の報告書ほか情報公開請求で入手した海外視察の資料を番組で分析したところ、業者への委託費",
-          "link": "https://news.yahoo.co.jp/articles/6d39cf275b8ed04acb95d4f59a30157e8ad0ea89?source=rss",
-          "translationStatus": "failed"
+          "title": "Ukraine is trying to counter Russia’s influence in Africa",
+          "source": "The Japan Times",
+          "publishedAt": "2026-12-07T02:35:00Z",
+          "excerpt": "Since the start of its war with Ukraine, the Kremlin has turned to the continent to garner support at the United Nations.",
+          "link": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/ukraine-russia-influence-africa/",
+          "translationStatus": "translated",
+          "titleJa": "ウクライナ、アフリカにおけるロシアの影響力に対抗へ",
+          "summaryJa": [
+            "ウクライナとの戦争開始以来、ロシアは国連での支持を集めるためアフリカ大陸への働きかけを強めている。",
+            "ウクライナ側は、これに対抗する形でアフリカでの影響力低下を防ぐための取り組みを行っている。",
+            "国際社会における外交戦の一環として、両国のアフリカを巡る動きが注目されている。"
+          ]
         },
         {
-          "title": "しまむら 安八店に強盗 男が刃物のようなものを持ったまま逃走 現金約18万円を奪う 従業員と客にけがはなし 岐阜･安八町(CBCテレビ)",
+          "title": "女1人男32人のサバイバル生活、大谷翔平「二刀流」への道のり、米史上最大のアート詐欺…12月の注目新刊ノンフィクション(SlowNews／スローニュース)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-06T16:08:13Z",
-          "excerpt": "岐阜県安八町の衣料品販売店に男が押し入り、現金約18万円を奪って逃げました。警察によりますと、6日午後6時ごろ安八町氷取の「しまむら安八店」に男が押し入り、レジにいた53歳の女性店員に、刃物のようなも",
-          "link": "https://news.yahoo.co.jp/articles/0b9dc738620a9786282a690fbc1ba5e6510dde6e?source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-07T02:31:13Z",
+          "excerpt": "この間まで夏が続いていたかと思ったら、一気に冬がやってきました。紅葉と雪景色のコントラストを見ながら、ここ何年かの気候の変化について考えています。【写真】12月の新刊ノンフィクションを一気に紹介！そん",
+          "link": "https://news.yahoo.co.jp/articles/ea09e3f1a342c2d2668c89de237135a18a6e2a6e?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "12月の注目新刊ノンフィクション紹介",
+          "summaryJa": [
+            "季節が急激に冬へと変わり、気候の変化を感じさせる時期となった。",
+            "12月の注目新刊ノンフィクションとして、さまざまな話題作が一挙に紹介されている。",
+            "サバイバル生活やスポーツ選手の歩みなど、多彩なテーマの書籍が取り上げられている。"
+          ]
         },
         {
-          "title": "クマ”脱走”の瞬間画像 用水路泳ぐ姿も…男女2人襲う「なぜきょう外に？」(テレビ朝日系（ANN）)",
+          "title": "「〇〇女子」ってどうなの？“港区女子”や “フラッペ女子”に込められた揶揄のニュアンス… 識者「流行に流されたり、主体性ない女性の言動を揶揄」「2000年頃の『大人女子』は自立の意味」(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-06T15:48:15Z",
-          "excerpt": "群馬県前橋市で約2週間、地下の水路に身を隠していたクマに新たな動きがありました。今朝、クマが水路を塞いでいた木の板を突き破り、逃走する瞬間の画像です。クマはその後、男女2人を次々と襲ってけがをさせ、再",
-          "link": "https://news.yahoo.co.jp/articles/e54fac792909067cef7ce6038860dfbcfebce096?source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-07T02:30:36Z",
+          "excerpt": "世の中には女性を特定の属性や傾向で一括りにする「〇〇女子」という表現が数多く存在する。かつては女性の自立や前向きな生き方を象徴していた「女子」という言葉だが、近年では揶揄やからかいのレッテルとして機能",
+          "link": "https://news.yahoo.co.jp/articles/5f64092b79874eaaf3bddec1fbfd4a8ffb67a622?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "「〇〇女子」という表現に込められたニュアンスと識者の見解",
+          "summaryJa": [
+            "世間には女性を特定の属性で一括りにする「〇〇女子」という表現が多数存在する。",
+            "かつては女性の自立を象徴していた言葉だが、近年では揶揄やからかいのレッテルとして使われることが多い。",
+            "識者は、流行に流されたり主体性がない女性の言動を揶揄するニュアンスが含まれていると指摘している。"
+          ]
         },
         {
-          "title": "中央線(快速)で人身事故 運転再開(レスキューナウニュース)",
+          "title": "父親に有害物質飲ませ殺人未遂疑い、娘逮捕(共同通信)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-06T15:05:00Z",
-          "excerpt": "八王子～西八王子駅間で発生した人身事故の影響で、中央線(快速)は運転を見合わせていましたが、23:58頃、運転を再開しました。なお、ダイヤが乱れています。",
-          "link": "https://news.yahoo.co.jp/articles/8b93386e510ac71ed1388894b75eca9f1a5dcb0b?source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-07T02:30:06Z",
+          "excerpt": "70代の父親に有害物質「エチレングリコール」を飲ませて殺害しようとしたとして、警視庁は7日、殺人未遂の疑いで娘（40）を逮捕した。捜査関係者への取材で分かった。",
+          "link": "https://news.yahoo.co.jp/articles/47ab4a68c186e5ed030597c78835ab20b27cb559?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "父親に有害物質飲ませた疑い、40歳の娘を逮捕",
+          "summaryJa": [
+            "警視庁は7日、70代の父親に有害物質を飲ませて殺害しようとした疑いで娘を逮捕した。",
+            "使用された疑いのある有害物質は「エチレングリコール」であることが分かっている。",
+            "捜査関係者への取材により、殺人未遂の疑いでの逮捕が明らかにされた。"
+          ]
         },
         {
-          "title": "世田谷一家殺害の懸賞延長 未解決4事件、警察庁(共同通信)",
+          "title": "強盗殺人容疑で男再逮捕 福岡刺殺事件、凶器はさみ(共同通信)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-06T15:01:36Z",
-          "excerpt": "警察庁は7日、2000年の大みそかに東京都世田谷区の住宅で宮沢みきおさん＝当時（44）＝一家4人が殺害されているのが見つかった事件など未解決4事件について、公的懸賞金（捜査特別報奨金）の受付期間の1年",
-          "link": "https://news.yahoo.co.jp/articles/35d5322d205ac734f6e2730c95de29d57243ebf6?source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-07T02:29:21Z",
+          "excerpt": "福岡市西区の駅近くの駐輪場で、勤務中の石川嘉章さん（70）が刺殺された事件で、福岡県警は7日、強盗殺人の疑いで、福岡市東区、無職川谷典雄容疑者（49）＝別の暴行容疑で逮捕＝を再逮捕した。凶器ははさみだ",
+          "link": "https://news.yahoo.co.jp/articles/0466aa7a498086fdfdd4c8a68f06863c9e5411b8?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "福岡刺殺事件、男を強盗殺人容疑で再逮捕 凶器ははさみ",
+          "summaryJa": [
+            "福岡市西区の駅近くの駐輪場で、勤務中の男性が刺殺された事件が発生した。",
+            "福岡県警は7日、別の暴行容疑で逮捕されていた男を強盗殺人の疑いで再逮捕した。",
+            "捜査の結果、事件で使用された凶器ははさみであったことが判明している。"
+          ]
         },
         {
-          "title": "“わなを突破”したクマに襲われ2人けが 前橋市長が陳謝(テレビ朝日系（ANN）)",
+          "title": "関文科相「補助金の話は出ず」 官僚パーティー巡り(共同通信)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-06T14:50:55Z",
-          "excerpt": "前橋市で地下水路から逃げ出したクマに襲われて2人がけがをしたことについて、小川市長は6日午後の会見で「当初予定していたわなで捕獲できていれば、きょうの被害は発生しなかった。けがをされた方には申し訳ない",
-          "link": "https://news.yahoo.co.jp/articles/bc836844c69c091099abf7726580fae565bf066e?source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-07T02:26:38Z",
+          "excerpt": "関芳弘文部科学相は7日の参院特別委員会で、自身の政治資金パーティーに官僚を呼んでいた問題に関し、会合の中で「民間企業が受ける国の補助金については一切出ていない」と述べた。自身や事務所が働きかけを行った",
+          "link": "https://news.yahoo.co.jp/articles/a541b4ae3fed9889ac0c77d4357c754c2478c7c0?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "官僚パーティー巡り、関文科相「補助金の話は出ず」",
+          "summaryJa": [
+            "関芳弘文部科学相は7日の参院特別委員会で自身の政治資金パーティーに官僚を呼んでいた問題を巡り答弁を行った。",
+            "会合の中で民間企業が受ける国の補助金に関する話は一切出ていないと述べた。",
+            "自身や事務所による働きかけは行っていないとの認識を示している。"
+          ]
         },
         {
-          "title": "異例“冬の大雨”「梅雨でもこんな降らん」マラソン中止も…夏日も続出 都心20℃超(テレビ朝日系（ANN）)",
+          "title": "小泉進次郎防衛大臣にも接触 滝川クリステルさんが衝突事故(テレビ朝日系（ANN）)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-06T14:30:54Z",
-          "excerpt": "12月としては異例の大雨と落雷が九州北部などを襲いました。福岡・朝倉市や佐賀・嬉野市と鳥栖市、大分県日田市で24時間雨量が200mm超え。各地で道路の冠水が相次ぎ、佐賀・小城市では工事中の川から水があ",
-          "link": "https://news.yahoo.co.jp/articles/50d1c32795a4324ce3825bf5c794180e18b90c04?source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-07T02:25:23Z",
+          "excerpt": "フリーアナウンサーの滝川クリステルさんが都内のスーパーの駐車場で息子と男性警備員に車で衝突した事故で、夫の小泉進次郎防衛大臣にも接触していたことがわかりました。",
+          "link": "https://news.yahoo.co.jp/articles/aeaa2ac7c9e9d73770007d91e57ac5e57f5e8a95?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "滝川クリステルさんの衝突事故、夫の小泉防衛大臣にも接触",
+          "summaryJa": [
+            "フリーアナウンサーの滝川クリステルさんが都内のスーパーの駐車場で事故を起こした。",
+            "車で息子と男性警備員に衝突する事故となったことが報じられている。",
+            "事故に関連して、夫である小泉進次郎防衛大臣にも接触があったことが分かっている。"
+          ]
         },
         {
-          "title": "滝川クリステルさん車で警備員と息子に衝突 泣き叫ぶ息子励ます小泉防衛大臣の姿も(テレビ朝日系（ANN）)",
+          "title": "“丁寧に育てた”色鮮やかコチョウラン 贈答用に出荷最盛期(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-06T14:30:50Z",
-          "excerpt": "滝川クリステルさんが、スーパーの駐車場で事故を起こしました。息子が軽いけが、男性警備員が骨盤骨折の大けがです。【全文】滝川クリステルさん、所属事務所が謝罪■滝川クリステルさん駐車場で事故（事故直後かけ",
-          "link": "https://news.yahoo.co.jp/articles/4161976074c88763e39b20ca8119f196b4876bdf?source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-07T02:15:34Z",
+          "excerpt": "宇都宮市の生産農家では、贈答用のコチョウランの出荷が最盛期を迎えています。花言葉は「幸福が飛んでくる」。【映像】出荷が最盛期の色鮮やかなコチョウラン（複数カット） 白や青、紫色など色鮮やかなコチョウラ",
+          "link": "https://news.yahoo.co.jp/articles/c0dc35dd7f379bd6634ce54be66d737aae036840?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "宇都宮市で贈答用コチョウランの出荷が最盛期",
+          "summaryJa": [
+            "宇都宮市の生産農家で、贈答用のコチョウランの出荷が最盛期を迎えている。",
+            "コチョウランの花言葉は「幸福が飛んでくる」とされている。",
+            "白や青、紫色など、丁寧に育てられた色鮮やかな花々が準備されている。"
+          ]
         },
         {
-          "title": "大混雑“壁スマホ”でイルミ踊り女子＆令和8年の“推しと共にイルミ”(テレビ朝日系（ANN）)",
+          "title": "漫画『チ。』魚豊氏「絶対、世界が変わる」連載デビューの夜、待ち受けていた現実…ヒット後も「1日の大半、B4用紙の中にいる」(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-06T14:30:29Z",
-          "excerpt": "12月最初の週末、東京・六本木は冬の風物詩「けやき坂イルミネーション」を楽しむ多くの人で大混雑となりました。青と白の幻想的な光や東京タワーとの絶景に歓声が上がる一方、現場では”壁にスマホ”でイルミネー",
-          "link": "https://news.yahoo.co.jp/articles/b711543168e7a7072b411fcc93a3c78b1a74a09f?source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-07T02:15:34Z",
+          "excerpt": "シリーズ累計570万部を突破し、テレビアニメ化もされた漫画『チ。―地球の運動について―』の作者・魚豊氏。自身の作品や読者との関係をどう捉えているのか。『ふたりぼっちのアベプラ』でテレビ朝日・平石直之ア",
+          "link": "https://news.yahoo.co.jp/articles/b8752a6d2f37c86e481bf2e7db3af883f9d53a73?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "漫画『チ。』作者・魚豊氏が語るヒット後の現実と創作活動",
+          "summaryJa": [
+            "シリーズ累計570万部を突破しアニメ化もされた漫画『チ。―地球の運動について―』の作者である魚豊氏がインタビューに応じた。",
+            "連載デビューの夜に待ち受けていた現実や、自身の作品に対する思いを語っている。",
+            "ヒット後も1日の大半を机の上で過ごし、創作に向き合い続けている姿勢を示した。"
+          ]
         },
         {
-          "title": "贈答用のコチョウラン 色鮮やかに 出荷が最盛期 花言葉「幸福が飛んでくる」(テレビ朝日系（ANN）)",
+          "title": "滝川クリステルの事故に衝撃…危険な「駐車場事故」が相次ぐ背景(ダイヤモンド・オンライン)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-06T14:14:39Z",
-          "excerpt": "宇都宮市の生産農家では、贈答用のコチョウランの出荷が最盛期を迎えています。 花言葉は「幸福（しあわせ）が飛んでくる」。 白や青、紫色など色鮮やかなコチョウランは、贈り物などに大変人気があります。 今年",
-          "link": "https://news.yahoo.co.jp/articles/6fe051d7c2f1531be8c259eaed24a39d27d18b37?source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-07T02:15:30Z",
+          "excerpt": "フリーアナウンサーの滝川クリステルさんが12月6日、スーパーマーケットの駐車場で自身の長男と男性警備員を車ではねる事故を起こした。2026年も全国各地の商業施設の駐車場で死傷事故が相次いでいる。年末年",
+          "link": "https://news.yahoo.co.jp/articles/6e585777cda2500d414d23329cdb66ba6d108ecd?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "滝川クリステルさんの事故を受け、危険な「駐車場事故」の背景に注目",
+          "summaryJa": [
+            "フリーアナウンサーがスーパーの駐車場で長男と警備員をはねる事故を起こした。",
+            "この事故は大きな衝撃を与え、全国各地の商業施設の駐車場における事故が改めて注目されている。",
+            "年末年始などにも危険な駐車場事故が相次いで発生している背景に関心が集まっている。"
+          ]
         }
       ]
     },
@@ -238,83 +238,83 @@
       "name": "投資ニュース",
       "items": [
         {
-          "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-06T17:32:00Z",
-          "excerpt": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
-          "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+          "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-07T02:30:31Z",
+          "excerpt": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
+          "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-07T02:20:00Z",
+          "excerpt": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+          "link": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-07T00:52:54Z",
+          "excerpt": "Modern China's first generation of entrepreneurs face a business transition test.",
+          "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
           "translationStatus": "failed"
         },
         {
           "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-06T17:30:00Z",
+          "publishedAt": "2026-12-06T23:30:00Z",
           "excerpt": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
           "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
           "translationStatus": "failed"
         },
         {
-          "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-06T17:21:36Z",
-          "excerpt": "Schumer's retirement will set off a rare open primary to replace him in New York.",
-          "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-06T16:45:00Z",
-          "excerpt": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-          "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-          "translationStatus": "failed"
-        },
-        {
           "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-06T16:30:00Z",
+          "publishedAt": "2026-12-06T23:15:00Z",
           "excerpt": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
           "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
           "translationStatus": "failed"
         },
         {
-          "title": "5 big things we're watching in the stock market in the week ahead",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-06T16:09:14Z",
-          "excerpt": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
-          "link": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+          "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-06T23:00:00Z",
+          "excerpt": "“I’ve read that this strategy is not always as successful as it sounds.”",
+          "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
           "translationStatus": "failed"
         },
         {
           "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-06T16:00:00Z",
+          "publishedAt": "2026-12-06T22:46:00Z",
           "excerpt": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
           "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
           "translationStatus": "failed"
         },
         {
-          "title": "AI is changing the labor market — even if it’s not killing jobs",
+          "title": "I’ve studied over 200 kids—these 6 parenting habits add to school stress: 'Good intentions can turn into pressure'",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-06T15:06:45Z",
-          "excerpt": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-          "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-06T14:59:59Z",
+          "publishedAt": "2026-12-06T21:51:06Z",
           "excerpt": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
           "link": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
           "translationStatus": "failed"
         },
         {
-          "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+          "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-06T14:55:04Z",
-          "excerpt": "Max Verstappen told CNBC how he balances data, experience and instinct as Formula 1 teams process ever growing amounts of information.",
-          "link": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
+          "publishedAt": "2026-12-06T20:36:32Z",
+          "excerpt": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
+          "link": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-06T20:23:06Z",
+          "excerpt": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+          "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
           "translationStatus": "failed"
         }
       ]
@@ -323,6 +323,38 @@
       "id": "ai",
       "name": "AIニュース",
       "items": [
+        {
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-06T21:42:49Z",
+          "excerpt": "Anything is recommending that its app-building customers migrate to rival Replit.",
+          "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-06T21:03:40Z",
+          "excerpt": "This was probably inevitable.",
+          "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-06T20:29:22Z",
+          "excerpt": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+          "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Apple could build an App Store for AI agents",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-06T19:11:59Z",
+          "excerpt": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had be...",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "translationStatus": "failed"
+        },
         {
           "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
           "source": "TechCrunch AI",
@@ -370,38 +402,6 @@
           "excerpt": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
           "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
           "translationStatus": "failed"
-        },
-        {
-          "title": "Jensen Huang does not recall",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-05T16:45:11Z",
-          "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-          "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-          "source": "The Verge AI",
-          "publishedAt": "2026-12-05T14:09:12Z",
-          "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey,...",
-          "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-05T01:29:08Z",
-          "excerpt": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-          "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-05T00:14:47Z",
-          "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad...",
-          "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-          "translationStatus": "failed"
         }
       ]
     },
@@ -416,11 +416,11 @@
           "excerpt": "Soon after Alena Zachery-Ross took on the superintendent’s role in Ypsilanti Community Schools, she learned that some were quietly referrin...",
           "link": "https://www.the74million.org/article/some-called-her-a-short-timer-ypsilantis-superintendent-proved-them-wrong/",
           "translationStatus": "translated",
-          "titleJa": "短期で辞めると言われたイプシランティの教育長、周囲の予想を覆す",
+          "titleJa": "「短命に終わる」という声を覆したイプシランティの教育長",
           "summaryJa": [
-            "イプシランティ・コミュニティ・スクールの新教育長に就任したアレーナ・ザチェリー＝ロスについて伝えている。",
-            "就任直後、彼女は周囲の一部からひそかに「短期間で辞めるだろう」と言われていた。",
-            "彼女はその前評判を覆し、実際の成果によって周囲の懸念を払拭した。"
+            "アレーナ・ザケリー＝ロスがイプシランティ・コミュニティ・スクールの教育長に就任した。",
+            "就任直後、彼女は周囲から密かに短命に終わると見られていたことを知った。",
+            "しかし彼女はその予想が間違いであることを証明した。"
           ]
         },
         {
@@ -430,11 +430,11 @@
           "excerpt": "An estimated 86,000 infants and toddlers in California experienced homelessness in 2023-24, roughly 5% of young children in the state, acco...",
           "link": "https://www.the74million.org/zero2eight/nearly-86000-ca-infants-toddlers-estimated-to-be-experiencing-homelessness/",
           "translationStatus": "translated",
-          "titleJa": "カリフォルニア州で約8万6000人の乳幼児がホームレス状態にあると推定",
+          "titleJa": "カリフォルニア州で約8万6千人の乳幼児がホームレス状態か",
           "summaryJa": [
-            "2023年から2024年にかけ、カリフォルニア州で約8万6000人の乳幼児がホームレス状態を経験した。",
-            "これは同州の幼い子供たちの約5パーセントに相当すると推計されている。",
-            "データを通じて、深刻な住宅問題や貧困が幼い世代に影響を与えている実態が示された。"
+            "2023から2024年にかけ、カリフォルニア州で推計8万6千人の乳幼児がホームレス状態を経験した。",
+            "これは同州の幼い子供のおよそ5パーセントに相当する。",
+            "この数字は公開されたデータに基づくものである。"
           ]
         },
         {
@@ -443,7 +443,13 @@
           "publishedAt": "2026-12-05T17:30:00Z",
           "excerpt": "A bill that would allow public schools and public universities to teach the positive impacts of Judeo-Christian religion on American histor...",
           "link": "https://www.the74million.org/article/ohio-lawmakers-pass-bill-that-would-allow-public-schools-to-display-10-commandments/",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "オハイオ州議会、公立学校での十戒掲示を許可する法案を可決",
+          "summaryJa": [
+            "オハイオ州の議員らは公立学校や大学での法案可決を進めた。",
+            "この法案はアメリカの歴史におけるユダヤ・キリスト教の肯定的影響を教えることを認めるものである。",
+            "学校側が十戒などを掲示することが可能になる。"
+          ]
         },
         {
           "title": "Brooklyn Librarians Train in Science of Reading to Support NYC Literacy Push",
@@ -452,11 +458,11 @@
           "excerpt": "To support New York City’s literacy instruction overhaul, it takes a village. The Brooklyn Public Library is joining the effort to support...",
           "link": "https://www.the74million.org/article/brooklyn-librarians-train-in-science-of-reading-to-support-nyc-literacy-push/",
           "translationStatus": "translated",
-          "titleJa": "ブルックリンの図書館員、NYCの読解力向上推進を支援するため「読書の科学」の研修を受講",
+          "titleJa": "ブルックリンの図書館員、NYCの読解力向上策を支援するため「読書の科学」の訓練を受ける",
           "summaryJa": [
-            "ニューヨーク市の読解指導の抜本的見直しを支援するため、地域社会全体で取り組みが進められている。",
-            "ブルックリン公共図書館もこの教育改革をサポートする活動に加わっている。",
-            "図書館員らが「読書の科学」に基づく研修を受け、子どものリテラシー向上を支援する体制を整えている。"
+            "ニューヨーク市の読解指導改革を支援するため、関係者が一丸となっている。",
+            "ブルックリン公共図書館もこの取り組みに参加している。",
+            "子どもたちのリテラシー向上をサポートする体制が強化されている。"
           ]
         },
         {
@@ -466,11 +472,11 @@
           "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
           "link": "https://www.chalkbeat.org/chicago/2026/12/04/cps-lays-off-283-employees-to-close-midyear-budget-deficit/",
           "translationStatus": "translated",
-          "titleJa": "シカゴ公立学校、年度半ばの予算不足を解消するため283人を解雇",
+          "titleJa": "シカゴ公立学校、年度途中の財政赤字を解消するため283人を解雇",
           "summaryJa": [
-            "シカゴ公立学校は、年度途中の予算のギャップを埋めるための措置を実施した。",
-            "この財政調整の一環として、合計283人の職員が解雇されることになった。",
-            "組織的な予算不足への対応として人員削減が行われた形となる。"
+            "シカゴ公立学校は年度途中の予算不足に対処するため人員削減を実施した。",
+            "合計283人が解雇されることとなった。",
+            "財政健全化に向けた厳しい措置が取られている。"
           ]
         },
         {
@@ -480,11 +486,11 @@
           "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
           "link": "https://www.chalkbeat.org/chicago/2026/12/04/cps-charter-bilingual-layoffs-raise-compliance-concerns/",
           "translationStatus": "translated",
-          "titleJa": "アセロがバイリンガル教育の方針を変更、教師からは支援が失われたとの声",
+          "titleJa": "アセロがバイリンガル教育の方針を変更、教師からは支援の喪失を懸念する声",
           "summaryJa": [
-            "アセロはバイリンガル教育に対するアプローチの変更を進めている。",
-            "しかし現場の教師からは、子どもたちへの支援が失われてしまったという懸念の声が上がっている。",
-            "教育方針の転換が現場の指導や生徒へのサポートに影響を与えている。"
+            "アセロはバイリンガル教育に対するアプローチの変更を行っている。",
+            "この変更により子どもたちが受けていた支援が失われたと教師らは指摘している。",
+            "教育現場で懸念の声が上がっている。"
           ]
         },
         {
@@ -494,11 +500,11 @@
           "excerpt": "Public school report cards with A-F grades will be released by the end of the year after tweaks to the scoring system by the Missouri Depar...",
           "link": "https://www.the74million.org/article/missouri-moves-ahead-with-a-f-school-grades-despite-pushback/",
           "translationStatus": "translated",
-          "titleJa": "ミズーリ州、教育関係者の反対を押し切りAからFの学校成績評価を導入へ",
+          "titleJa": "ミズーリ州、教育関係者の反発にもかかわらず学校評価のAからF評価制度を推進",
           "summaryJa": [
-            "ミズーリ州教育省による採点システムの微調整を経て、学校の成績表がAからFの評価で公表されることになった。",
-            "この制度導入に対しては教育関係者からの反発もあったが、州側は計画を前に進めている。",
-            "年末までに評価結果が公開される予定となっている。"
+            "ミズーリ州教育省による採点システムの微調整が行われた。",
+            "これを受け、AからFまでの評価による公立学校の通知表が年末までに発表される予定である。",
+            "教育関係者からの反発がある中で計画が進められている。"
           ]
         },
         {
@@ -508,11 +514,11 @@
           "excerpt": "As prospective college students, both high schoolers and adults, weigh whether higher education justifies the cost, understanding its retur...",
           "link": "https://www.the74million.org/article/college-is-still-the-best-bet-for-return-on-investment-salary-quality-of-life/",
           "translationStatus": "translated",
-          "titleJa": "寄稿：大学進学は依然として投資利益率、給与、生活の質の面で最善の選択肢",
+          "titleJa": "【オピニオン】大学教育は依然として投資収益率・給与・生活の質の面で最善の選択肢",
           "summaryJa": [
-            "高校生や成人の進学希望者が、高等教育の費用に見合う価値があるか検討している。",
-            "大学教育の費用対効果やリターンを正しく理解することが重要視されている。",
-            "記事では、大学進学が投資利益率や給与、生活の質の向上において依然として最良の選択であると主張している。"
+            "高校生や成人の進学希望者は高等教育の費用に見合う価値があるかを検討している。",
+            "大学進学がもたらす投資収益率を理解することが重要視されている。",
+            "給与や生活の質の向上において大学は依然として最善の選択肢であるという意見が示されている。"
           ]
         },
         {
@@ -522,11 +528,11 @@
           "excerpt": "NIH Plans to Require Grantees to Publish Preprints of Findings Ryan Quinn Fri, 12/04/2026 - 11:15 AM Byline(s) Ryan Quinn",
           "link": "https://www.insidehighered.com/news/quick-takes/2026/12/04/nih-require-grantees-publish-preprints-findings",
           "translationStatus": "translated",
-          "titleJa": "NIH、研究費受給者に研究結果のプレプリント公開を義務付ける計画を発表",
+          "titleJa": "NIH、研究資金受給者に対して研究成果のプレプリント公開を義務付ける方針",
           "summaryJa": [
-            "全米衛生研究所（NIH）は、研究費の助成を受けた者に対して新たな義務化を計画している。",
-            "具体的には、研究成果のプレプリント（査読前論文）の公開を求める方針である。",
-            "学術情報の早期共有に向けた取り組みの一環とみられる。"
+            "NIH（アメリカ国立衛生研究所）が新たな方針を計画している。",
+            "資金提供を受けた研究者に対し、発見のプレプリント（査読前論文）の公開を義務付けるものである。",
+            "研究結果の迅速な共有を目的としている。"
           ]
         },
         {
@@ -535,7 +541,13 @@
           "publishedAt": "2026-12-04T15:30:00Z",
           "excerpt": "Outgoing New Mexico Gov. Michelle Lujan Grisham on Tuesday released a “blueprint” for the state’s nascent universal childcare program inten...",
           "link": "https://www.the74million.org/zero2eight/new-mexico-gov-lujan-grisham-releases-universal-childcare-blueprint-for-other-states/",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "ニューメキシコ州知事、他州に向けた普遍的育児の「青写真」を発表",
+          "summaryJa": [
+            "任期満了を迎えるニューメキシコ州知事ミシェル・ルハン・グリシャムが火曜日に発表を行った。",
+            "州の初期段階にある普遍的育児プログラムの「青写真」が他州向けに公開された。",
+            "他地域での活用を意図した内容となっている。"
+          ]
         }
       ]
     }
@@ -560,13 +572,13 @@
     "enabled": true,
     "limitPerCategory": 10,
     "delaySeconds": 70,
-    "translatedItems": 18,
+    "translatedItems": 20,
     "failedBatches": [
       {
         "category": "投資ニュース",
         "start": 0,
         "count": 10,
-        "error": "Expecting ':' delimiter: line 1 column 957 (char 956)"
+        "error": "Expecting ',' delimiter: line 1 column 1770 (char 1769)"
       }
     ]
   }
