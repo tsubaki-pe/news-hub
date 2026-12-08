@@ -1,88 +1,100 @@
 {
-  "generatedAt": "2026-12-08T07:08:02.238720Z",
+  "generatedAt": "2026-12-08T21:27:05.523414Z",
   "categories": [
     {
       "id": "world",
       "name": "世界ニュース",
       "items": [
         {
-          "title": "Attacks on water systems are now a common feature of war",
+          "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+          "source": "NPR World",
+          "publishedAt": "2026-12-08T20:34:56Z",
+          "excerpt": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped...",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+          "translationStatus": "translated",
+          "titleJa": "イスラエル人映画監督、ガザでの民間人殺害の実態を告発",
+          "summaryJa": [
+            "映画「NAZA」の制作者がイスラエル軍によるガザでの民間人殺害を告発した。",
+            "タイトルはヘブライ語の副次損害を意味する言葉の頭字語である。",
+            "ユヴァル・アブラハムとレイチェル・スゾール両監督はこの概念が状況を助長したと指摘している。"
+          ]
+        },
+        {
+          "title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T06:46:53Z",
-          "excerpt": "Urgent action is needed to uphold international law and stop the targeting of water infrastructure in war.",
-          "link": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
+          "publishedAt": "2026-12-08T20:33:18Z",
+          "excerpt": "Canada's Sikh community condemns Modi's visit, calling Carney's diplomatic approach a betrayal of fundamental rights.",
+          "link": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+          "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T06:38:08Z",
-          "excerpt": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law.",
-          "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+          "publishedAt": "2026-12-08T20:32:03Z",
+          "excerpt": "After Iran's attack on Qatar’s LNG carrier, analyst Abdulla Al-Otaibi warns hardliners are gaining.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Australian man arrested on suspicion of spying for China",
+          "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T06:37:18Z",
-          "excerpt": "Australian police have arrested a 40-year-old man accused of spying for China’s Ministry of State Security.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+          "publishedAt": "2026-12-08T20:29:18Z",
+          "excerpt": "The group calls for protests on Wednesday after President Joseph Aoun says there is ‘no going back’ on court decision.",
+          "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Failed UN leadership is failing UN staff",
+          "title": "Jewish student disrupts AfD vote in German state parliament",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T06:35:48Z",
-          "excerpt": "The dismissal of 70 UNRWA staff is not meant to protect their colleagues. It is meant to appease the US and Israel.",
-          "link": "https://www.aljazeera.com/opinions/2026/12/8/failed-un-leadership-is-failing-un-staff?traffic_source=rss",
+          "publishedAt": "2026-12-08T20:20:39Z",
+          "excerpt": "The president of the Jewish Students' Union of Germany, disrupted the vote to elect the state premier of Saxony-Anhalt.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Messi to consider football future ‘year by year’ after difficult period",
+          "title": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T06:23:15Z",
-          "excerpt": "The star forward led Argentina to the World Cup final in July before losing his father, Jorge, the following month.",
-          "link": "https://www.aljazeera.com/sports/2026/12/8/lionel-messi-argentina-football-future-inter-miami-major-league-soccer-mls?traffic_source=rss",
+          "publishedAt": "2026-12-08T19:51:10Z",
+          "excerpt": "Mamdani proposes tax hikes on millionaires and businesses to fund universal childcare and free buses in New York City.",
+          "link": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "ニューヨーク市のゾフラン・マムダニ市長、公共事業費確保へ大胆な増税案を発表",
+          "summaryJa": [
+            "マムダニ市長が公共事業のための増税案を提案した。",
+            "富裕層や企業への課税強化が柱となっている。",
+            "集められた資金はユニバーサル保育や無料バスの運行に充てられる予定。"
+          ]
+        },
+        {
+          "title": "What are Trump’s third-country deportations, and are they legal?",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-08T19:39:18Z",
+          "excerpt": "In a class action lawsuit, the Supreme Court will hear arguments Wednesday on the process of third-country deportations.",
+          "link": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Trump demands ‘retribution’ over fatal subway attack",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T06:02:31Z",
-          "excerpt": "US President Donald Trump called a 13-year-old murder suspect an ‘animal’ in the fatal beating of a Chinese chef in NYC.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Two years after Assad, optimism gives way to realism in Syria",
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
           "source": "BBC News",
-          "publishedAt": "2026-12-08T05:53:15Z",
-          "excerpt": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-          "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-08T19:31:06Z",
+          "excerpt": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+          "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "ICE officer kicked in head as their suspect escapes",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T05:29:57Z",
-          "excerpt": "An ICE agent was kicked in the face by a bystander while pinning a man down during an arrest in Los Angeles.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/ice-officer-kicked-in-head-as-their-suspect-escapes?traffic_source=rss",
+          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "source": "BBC News",
+          "publishedAt": "2026-12-08T19:15:56Z",
+          "excerpt": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family...",
+          "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+          "title": "Syrians celebrate two years since ouster of Assad dynasty",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T04:43:57Z",
-          "excerpt": "Four other soldiers were wounded in the attack, Afghan government official tells Al Jazeera.",
-          "link": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Australia’s business conditions plummet amid recession fears, survey finds",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T04:32:37Z",
-          "excerpt": "Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.",
-          "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+          "publishedAt": "2026-12-08T19:08:48Z",
+          "excerpt": "Syrians face poverty as international promises of investment remain unfulfilled.",
+          "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
           "translationStatus": "failed"
         }
       ]
@@ -92,137 +104,143 @@
       "name": "日本ニュース",
       "items": [
         {
-          "title": "社説：ＡＩ兵器の規制 軍事利用に歯止めが急務だ(京都新聞)",
+          "title": "工事現場の責任者として業務中…国道を歩いて横断していた52歳作業員が大型トラックにはねられ死亡 現場付近で拡幅工事(東海テレビ)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-08T07:00:38Z",
-          "excerpt": "「殺人ロボット兵器」を野放しにすることは許されない。 人工知能（AI）で自動的に標的を識別、攻撃する自律型致死兵器システム（LAWS）の規制を巡り、特定通常兵器使用禁止制限条約（CCW）の再検討会議で",
-          "link": "https://news.yahoo.co.jp/articles/2b3a1b27aac08eeb1b9df73225e8ae6211837673?source=rss",
+          "publishedAt": "2026-12-08T21:19:01Z",
+          "excerpt": "8日午後、愛知県高浜市で国道を歩いて横断していた工事現場の作業員の男性が、大型トラックにはねられ死亡しました。 警察によりますと、8日午後1時半過ぎ、高浜市芳川町の国道419号で、車道を歩いていた碧南",
+          "link": "https://news.yahoo.co.jp/articles/f2902a9f2ce3fcaabb0b28e878e373dbecc1eb94?source=rss",
           "translationStatus": "translated",
-          "titleJa": "社説：AI兵器の規制、軍事利用に歯止めが急務だ",
+          "titleJa": "工事現場の責任者として業務中、国道を歩いて横断していた52歳作業員が大型トラックにはねられ死亡 愛知・高浜市",
           "summaryJa": [
-            "殺人ロボット兵器とも呼ばれる自律型致死兵器システム（LAWS）の規制を巡る議論が取り上げられています。",
-            "人工知能（AI）が自動的に標的を識別し攻撃する兵器を野放しにすることは許されないとしています。",
-            "特定通常兵器使用禁止制限条約（CCW）の再検討会議などで規制に向けた歯止めが急務と指摘されています。"
+            "8日午後、愛知県高浜市の国道で、歩いて道路を横断していた52歳の工事現場作業員の男性が大型トラックにはねられました。",
+            "男性は病院に搬送されましたが、死亡が確認されました。",
+            "現場付近では当時、拡幅工事が行われていました。"
           ]
         },
         {
-          "title": "12月の記録的大雨 原因は『ゴジラ・エルニーニョ』暖冬でもドカ雪リスク なぜ？(テレビ朝日系（ANN）)",
+          "title": "毎晩逢瀬を重ねたのに｢一番ブサイク｣と見下され…宇野千代の｢思わせぶり｣に身悶え続けた天才作家の哀れな最期(プレジデントオンライン)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-08T07:00:31Z",
-          "excerpt": "異例となる12月の長雨や暖冬は、ゴジラ級のエルニーニョ現象が原因だといいます。温暖化によって高まる豪雪のリスクについても見ていきます。【画像】この冬どうなる？天候の見通し異例の大雨で被害が出ています。",
-          "link": "https://news.yahoo.co.jp/articles/b524ede864c995f2309693e88b5205e0aed0e309?source=rss",
+          "publishedAt": "2026-12-08T21:15:39Z",
+          "excerpt": "NHK朝の連続テレビ小説「ブラッサム」では、宇野千代をモデルにした珠が若き無名作家・梶矢基一郎の小説に魅了される展開が描かれた。歴史評論家の香原斗志さんは「梶矢のモデルとなった作家・梶井基次郎は、史実",
+          "link": "https://news.yahoo.co.jp/articles/862ad600c04504f77ec0e1d633bbe4699cf12f74?source=rss",
           "translationStatus": "translated",
-          "titleJa": "12月の記録的大雨の原因は「ゴジラ・エルニーニョ」、暖冬でもドカ雪リスク",
+          "titleJa": "宇野千代の「思わせぶり」に身悶え続けた天才作家の哀れな最期",
           "summaryJa": [
-            "異例の12月の長雨や暖冬の原因として、ゴジラ級のエルニーニョ現象が挙げられています。",
-            "温暖化によって豪雪のリスクが高まる可能性についても言及されています。",
-            "この冬の天候の見通しや異例の大雨による被害について報じています。"
+            "NHK朝の連続テレビ小説「ブラッサム」で描かれた宇野千代をモデルにした展開が話題となっています。",
+            "歴史評論家が、作中のモデルとなった作家の史実について解説しています。",
+            "毎晩逢瀬を重ねたものの見下されていた天才作家の最期に注目が集まっています。"
           ]
         },
         {
-          "title": "安保3文書改定へ 防衛省vs財務省 防衛費予算巡り“綱引き”高市総理の判断は(テレビ朝日系（ANN）)",
+          "title": "《メディアが騒ぐから》JR馬喰町駅でまたも女性死亡の事故に「ホームドアない駅」報道の影響を危惧する声(週刊女性PRIME)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-08T07:00:15Z",
-          "excerpt": "安全保障関連3文書の改定に向け、2027年度からの防衛費をどこまで増やすのか、高市総理は、今週にも見解を示す方向で調整に入りました。防衛費の総額を巡って、防衛省と財務省の綱引きが激しさを増しています。",
-          "link": "https://news.yahoo.co.jp/articles/786b9a95b3b857d0f6c411e1910982942a7fd89b?source=rss",
+          "publishedAt": "2026-12-08T21:15:33Z",
+          "excerpt": "12月8日午前0時半ごろ、JR馬喰町駅で20代とされる女性が、総武快速線を走行していた最終電車と接触。病院に搬送されるも、死亡が確認される人身事故が発生した。この事故で“第三者”が関わった形跡はないと",
+          "link": "https://news.yahoo.co.jp/articles/fbf07d6b496cfb76a192d15b1a98441e541f1a07?source=rss",
           "translationStatus": "translated",
-          "titleJa": "安保3文書改定へ、防衛省と財務省が防衛費予算巡り綱引き、高市総理の判断は",
+          "titleJa": "JR馬喰町駅で女性が電車と接触し死亡、ホームドアのない駅の報道の影響を危惧する声も",
           "summaryJa": [
-            "安全保障関連3文書の改定に向けた防衛費の増額幅を巡る動きが伝えられています。",
-            "2027年度からの防衛費総額を巡り、防衛省と財務省の間で激しい綱引きが行われています。",
-            "高市総理が今週にも見解を示す方向で調整に入っており、その判断が注目されています。"
+            "8日午前0時半ごろ、JR馬喰町駅で20代とみられる女性が総武快速線の最終電車と接触し死亡しました。",
+            "第三者が関わった形跡はないと報じられています。",
+            "事故を受けて、ホームドアが設置されていない駅に関する報道の影響を危惧する声が上がっています。"
           ]
         },
         {
-          "title": "愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状(共同通信)",
+          "title": "《雅子さま、63歳のお誕生日》マーメイドコーデにメタリックセットアップ、着物から華麗なイブニングドレスまで…今年の皇后ファッションを振り返り(NEWSポストセブン)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-08T06:59:12Z",
-          "excerpt": "愛知県が常滑市の中部空港周辺への誘致を検討しているカジノを含む統合型リゾート施設（IR）に関し、反対する市民団体は8日、大村秀章知事宛ての公開質問状を提出した。住民投票で賛否を問うことなどを要求してお",
-          "link": "https://news.yahoo.co.jp/articles/52f9fba9772bc371798f8fe7637a39404c7d78c0?source=rss",
+          "publishedAt": "2026-12-08T21:15:00Z",
+          "excerpt": "12月9日に63歳の誕生日を迎えられた雅子さま。今年も陛下とともに、さまざまな公務に臨まれた。皇室担当記者は言う。【画像を見る】メタリックセットアップにマーメイドコーデ、華麗なお着物も…雅子さまの着こ",
+          "link": "https://news.yahoo.co.jp/articles/9010412512c0a83700daa964d67a9fe4256ec65c?source=rss",
           "translationStatus": "translated",
-          "titleJa": "愛知IR誘致の賛否めぐり住民投票を要請、市民団体が大村知事に質問状",
+          "titleJa": "雅子さまが63歳のお誕生日に、マーメイドコーデから華麗なイブニングドレスまで今年のファッションを振り返る",
           "summaryJa": [
-            "愛知県が検討している常滑市の中部空港周辺へのカジノを含む統合型リゾート施設（IR）誘致に関する話題です。",
-            "IR誘致に反対する市民団体が、大村秀章知事宛ての公開質問状を提出しました。",
-            "住民投票によって施設の賛否を問うことなどを求めていると伝えています。"
+            "雅子さまが12月9日に63歳の誕生日を迎えられました。",
+            "今年も天皇陛下とともに、さまざまな公務に臨まれています。",
+            "マーメイドコーデやメタリックセットアップ、お着物からドレスまで、今年の華麗な装いが振り返られています。"
           ]
         },
         {
-          "title": "富山交番襲撃 2人殺害 元自衛官の男に死刑判決(ABEMA TIMES)",
+          "title": "「地下鉄サリン事件で特別指名手配」「懸賞金1000万円」17年逃亡した元オウム信者の居場所を通報したのは…菊地直子が明かした“逮捕の瞬間”(文春オンライン)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-08T06:54:14Z",
-          "excerpt": "8年前に富山市の交番で警察官が刺殺され、奪われた拳銃で警備員が射殺された事件の差し戻し審で、富山地裁は8日、元自衛官の男に死刑判決を言い渡しました。【映像】富山交番襲撃 元自衛官の男に死刑判決 島津慧",
-          "link": "https://news.yahoo.co.jp/articles/22debfa61984a4133d7d4df8ecb428dcd6e0a65f?source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "婚活サービスで情報漏えい 氏名や学歴、新潟県が運営(共同通信)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-08T06:54:10Z",
-          "excerpt": "新潟県は8日、県が運営する婚活マッチングサービス「ハートマッチにいがた」が不正アクセスを受けたと発表した。退会者を含む会員6529人分の氏名や住所、身長、学歴、年収などの個人情報が漏えいした。 県によ",
-          "link": "https://news.yahoo.co.jp/articles/d5d7ef05f292f0742681a1d71200725312007328?source=rss",
+          "publishedAt": "2026-12-08T21:12:16Z",
+          "excerpt": "1995年5月、オウム真理教による地下鉄サリン事件の容疑で特別指名手配を受けた菊地直子さん。木村知恵子と名乗り、追われる身のまま息をひそめていたが、17年後の2012年6月3日、自宅の戸を叩く音が響く",
+          "link": "https://news.yahoo.co.jp/articles/b559cce57478551149717e6ce82bf67adabd30fa?source=rss",
           "translationStatus": "translated",
-          "titleJa": "婚活サービスで情報漏えい、氏名や学歴など新潟県が運営",
+          "titleJa": "地下鉄サリン事件で特別指名手配され17年逃亡した元オウム信者、菊地直子が語る逮捕の瞬間",
           "summaryJa": [
-            "新潟県が運営する婚活マッチングサービス「ハートマッチにいがた」が不正アクセスを受けたと発表されました。",
-            "退会者を含む会員6529人分の個人情報が漏えいしたとされています。",
-            "漏えいした情報には氏名、住所、身長、学歴、年収などが含まれているとのことです。"
+            "1995年5月に地下鉄サリン事件の容疑で特別指名手配された菊地直子さんが当時を振り返りました。",
+            "事件後、偽名を使って追われる身として息をひそめて生活していました。",
+            "17年後の2012年6月3日、自宅に捜査員が訪れた逮捕の瞬間の様子が明かされています。"
           ]
         },
         {
-          "title": "越境犯罪対策の連携議論 東京で入管当局国際会議(共同通信)",
+          "title": "全国屈指のマツタケ産地、今年は「豊作」 長野県の生産量は昨年の5倍以上(信濃毎日新聞デジタル)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-08T06:54:08Z",
-          "excerpt": "23カ国の入国管理当局や国際機関の担当者が意見交換する「第6回東京イミグレーション・フォーラム」が8日、東京都台東区のホテルで開かれた。国際刑事警察機構（ICPO）が初参加し、国境を越えた犯罪に対応す",
-          "link": "https://news.yahoo.co.jp/articles/6d49bd6629f082cede4482295d90eacef107c635?source=rss",
+          "publishedAt": "2026-12-08T21:10:01Z",
+          "excerpt": "長野県は、今年の県内のマツタケ生産量（速報値）は34・5トンで、平年値（23・7トン）の約1・5倍の豊作になる見通しと明らかにした。不作だった昨年の5倍以上。8月中旬以降、気温は平年並み、降水量は多め",
+          "link": "https://news.yahoo.co.jp/articles/09a06599720e13a595cec055e90e65511e17cd7e?source=rss",
           "translationStatus": "translated",
-          "titleJa": "越境犯罪対策の連携議論、東京で入管当局国際会議",
+          "titleJa": "全国屈指のマツタケ産地である長野県、今年の生産量は昨年の5倍以上となる豊作に",
           "summaryJa": [
-            "東京・台東区で第6回東京イミグレーション・フォーラムが開催されました。",
-            "23カ国の入国管理当局や国際機関の担当者が参加し、意見交換を行いました。",
-            "国際刑事警察機構（ICPO）が初参加し、国境を越えた犯罪への対応策などで連携を協議しました。"
+            "長野県は、今年の県内におけるマツタケの生産量（速報値）が34.5トンになると明らかにしました。",
+            "平年値の約1.5倍の豊作となる見通しで、不作だった昨年と比較すると5倍以上の水準です。",
+            "8月中旬以降の平年並みの気温と多めの降水量が影響したとみられています。"
           ]
         },
         {
-          "title": "公明・岡本氏「仲間を増やすのは政治の知恵」 連携には「基本政策5本柱の共有が必要」(産経新聞)",
+          "title": "63歳を迎えられた「雅子さま」 “好調”の背景に「上皇后さまからの解放」と天皇陛下(デイリー新潮)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-08T06:54:07Z",
-          "excerpt": "公明党の岡本三成代表は8日の記者会見で、他党との連携について「必要条件は、基本的な政策5本柱を共有していただくということだ」と強調しつつ、「仲間を増やすのは政治の知恵だ」と柔軟な姿勢も示した。立憲民主",
-          "link": "https://news.yahoo.co.jp/articles/d1876b7370d0c3241594a237a64ea1bb88efd2be?source=rss",
+          "publishedAt": "2026-12-08T21:01:47Z",
+          "excerpt": "12月9日、63歳の誕生日を迎えられた雅子さま。皇后として国民の敬愛を集めているお姿が常々報じられている。【写真】スーツをビシッときめて…。2年間の英国留学を終え、帰国した際の雅子さま（1990年、成",
+          "link": "https://news.yahoo.co.jp/articles/6dc79b0f03a6ec2bcce6cedbf9ed0fe77a56ac25?source=rss",
           "translationStatus": "translated",
-          "titleJa": "公明・岡本氏「仲間を増やすのは政治の知恵」、連携には基本政策5本柱の共有が必要",
+          "titleJa": "63歳を迎えられた雅子さま、好調の背景にある上皇后さまからの解放と天皇陛下",
           "summaryJa": [
-            "公明党の岡本三成代表が8日の記者会見で他党との連携について言及しました。",
-            "連携の必要条件として基本的な政策5本柱の共有を挙げています。",
-            "一方で「仲間を増やすのは政治の知恵だ」と述べ、柔軟な姿勢も示しています。"
+            "12月9日に63歳の誕生日を迎えられた雅子さまの皇后としての姿に注目が集まっています。",
+            "国民から広く敬愛を集める状態が定着していることが報じられています。",
+            "その好調の背景として、さまざまな要因や天皇陛下の存在が挙げられています。"
           ]
         },
         {
-          "title": "勤務時間外の活動、部隊で確認と陸自トップ(共同通信)",
+          "title": "紀子妃と評価が“逆転”した理由とは… 「雅子さま」63歳 復権を呼んだ3つの出来事 「国民に受け入れられている」と実感なさった瞬間(デイリー新潮)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-08T06:53:20Z",
-          "excerpt": "荒井正芳陸上幕僚長は記者会見で「一般論として、隊員の勤務時間外の私的な活動は、所属部隊において、必要に応じて確認をしている」と説明した。「OBの現役向けの活動は現在、事実関係を確認させている」と話した",
-          "link": "https://news.yahoo.co.jp/articles/a764c740a4390bd1ceb1ce824602018cb4ea79ea?source=rss",
+          "publishedAt": "2026-12-08T21:00:31Z",
+          "excerpt": "12月9日、皇后陛下が63歳の誕生日を迎えられた。即位から7年半余り。令和の世となって以後は、皇后として国民の敬愛を集めているお姿が常々報じられ、すっかりとその地位が定着。2004年に公表された「適応",
+          "link": "https://news.yahoo.co.jp/articles/ef0c3ea928ac312b9f8acdfbd11cc0423ce2fdf8?source=rss",
           "translationStatus": "translated",
-          "titleJa": "勤務時間外の活動、部隊で確認と陸自トップ",
+          "titleJa": "雅子さまが63歳を迎えられ復権を呼んだ3つの出来事、国民に受け入れられていると実感された瞬間",
           "summaryJa": [
-            "荒井正芳陸上幕僚長が記者会見で隊員の私的な活動について言及しました。",
-            "一般論として、隊員の勤務時間外の私的な活動は所属部隊で必要に応じて確認していると説明しています。",
-            "OBの現役向けの活動については現在事実関係を確認させていると述べています。"
+            "皇后陛下が12月9日に63歳の誕生日を迎えられ、即位から7年半余りが経過しました。",
+            "かつての状況から変化し、現在は皇后として国民の敬愛を集めてその地位が定着しています。",
+            "復権を呼んだとされる3つの出来事や、国民に受け入れられている実感を持たれた瞬間が伝えられています。"
           ]
         },
         {
-          "title": "明日9日～も曇りや雨の日が多く 10日は気温が急降下 来週にかけて寒暖差が大きい(日本気象協会tenki.jp)",
+          "title": "政府の人口対策議論迷走 「総合戦略」年内策定困難に 「第3子以降1千万円」に批判(北海道新聞)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-08T06:53:18Z",
-          "excerpt": "この先一週間は、前線や低気圧の影響で、全国的に曇りや雨、北日本では雪の日が多くなるでしょう。東日本や西日本では気温の変化が大きく、北海道では厳しい寒さが続く見込みです。日々の気温の変化に注意し、服装選",
-          "link": "https://news.yahoo.co.jp/articles/071facd0a2445b6d62c0294484fbb6325bf45317?source=rss",
+          "publishedAt": "2026-12-08T21:00:10Z",
+          "excerpt": "政府の人口減への対応策「人口総合戦略」の議論が迷走している。高市早苗首相（自民党総裁）の直属機関である自民党人口戦略本部が提言した第3子以降への1千万円規模の給付に対し批判が集中しているためだ。基礎デ",
+          "link": "https://news.yahoo.co.jp/articles/01864b97d4160e498629f2b7d9347e1eea9cecbb?source=rss",
           "translationStatus": "translated",
-          "titleJa": "明日9日以降も曇りや雨の日が多く、10日は気温急降下で来週にかけ寒暖差大",
+          "titleJa": "政府の人口対策議論が迷走、「総合戦略」の年内策定が困難に 第3子以降1千万円給付に批判集中",
           "summaryJa": [
-            "前線や低気圧の影響により、全国的に曇りや雨、北日本では雪の日が多い見込みです。",
-            "10日には気温が急降下し、東日本や西日本を中心に気温の変化が大きくなると予想されています。",
-            "北海道では厳しい寒さが続くため、日々の気温の変化や服装選びに注意が必要です。"
+            "政府が進める人口減少への対応策「人口総合戦略」の議論が迷走しています。",
+            "高市早苗首相の直属機関である自民党人口戦略本部が提言した、第3子以降への1千万円規模の給付案に批判が集中しています。",
+            "この影響により、年内の戦略策定が困難な状況となっています。"
+          ]
+        },
+        {
+          "title": "3COINSのコレを知って、旅行バッグの中身に革命が置きた。特に冬は手放せない(BUSINESS INSIDER JAPAN)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2026-12-08T21:00:03Z",
+          "excerpt": "旅行の荷造りで意外と困るのが、衣類がかさばる問題。特に冬場は厚手の服が増えるため、スーツケースのスペースを圧迫してしまう。お土産を入れたいのにスペースがないこともある。【全画像をみる】3COINSのコ",
+          "link": "https://news.yahoo.co.jp/articles/171f2914b3f7d47c07e631ab62f7430c1a565ee9?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "旅行バッグの中身に革命が起きる3COINSのアイテム、特に冬場は手放せない便利さ",
+          "summaryJa": [
+            "旅行の荷造りにおいて、衣類がかさばる問題は多くの人が直面する悩みです。",
+            "特に冬場は厚手の服が増え、スーツケースのスペースを大きく圧迫してしまいます。",
+            "3COINSの特定の商品を知ることで、旅行バッグの収納効率が大きく改善されると紹介されています。"
           ]
         }
       ]
@@ -232,138 +250,84 @@
       "name": "投資ニュース",
       "items": [
         {
-          "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+          "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-08T06:31:53Z",
-          "excerpt": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in th...",
-          "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-          "translationStatus": "translated",
-          "titleJa": "米海軍、イラン戦争開始以降に空母配属の兵士14人の自殺を報告",
-          "summaryJa": [
-            "米海軍は、イラン戦争の開始以降に空母へ配属された兵士の自殺者が14人に達したことを発表しました。",
-            "この死者数は、同期間中の敵の攻撃による戦死者数を上回る規模となっています。",
-            "海軍における兵士のメンタルヘルスや過酷な配属環境への懸念が高まっています。"
-          ]
-        },
-        {
-          "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-08T06:00:01Z",
-          "excerpt": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche...",
-          "link": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
-          "translationStatus": "translated",
-          "titleJa": "ビットコインの下落、「ティンカーベル効果」を試すとドイツ銀行が指摘",
-          "summaryJa": [
-            "ビットコインが約3年ぶりの安値水準まで下落し、市場でその存在意義が試されています。",
-            "AIの安全性に対する懸念が加わり、ETFからの記録的な資金流出や高い国債利回りが下落圧力となっています。",
-            "ドイツ銀行は今後の動向を注意深く見守るべきポイントとして挙げています。"
-          ]
-        },
-        {
-          "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-08T04:48:03Z",
-          "excerpt": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential i...",
-          "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
-          "translationStatus": "translated",
-          "titleJa": "インドの航空会社スパイスジェット、監査法人が辞任し便が運航停止に",
-          "summaryJa": [
-            "インドの航空会社スパイスジェットは、イラン戦争の影響を受けて運航停止に追い込まれました。",
-            "業績悪化の中で監査法人が辞任する事態となっています。",
-            "会社側は運航再開に向けて約550億ルピーの資金調達を計画し、投資家と協議を進めています。"
-          ]
-        },
-        {
-          "title": "China’s November import growth hit five-year high, outpacing exports for second month",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-08T04:22:53Z",
-          "excerpt": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
-          "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-          "translationStatus": "translated",
-          "titleJa": "中国の11月輸入伸び率が5年ぶり高水準、2カ月連続で輸出を上回る",
-          "summaryJa": [
-            "中国の11月の輸出伸び率は予想以上に減速した一方、輸入は2021年5月以来の速いペースで増加しました。",
-            "輸入の伸びが輸出を上回る状況は2カ月連続となっています。",
-            "貿易統計における内需と外需の動向が注目されています。"
-          ]
-        },
-        {
-          "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-08T04:08:35Z",
-          "excerpt": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a s...",
-          "link": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+          "publishedAt": "2026-12-08T21:17:10Z",
+          "excerpt": "S&P is reviewing Nvidia’s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
+          "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
           "translationStatus": "failed"
         },
         {
-          "title": "Australia charges man who allegedly hired private investigator to spy for China",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-08T04:02:20Z",
-          "excerpt": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
-          "link": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-          "translationStatus": "translated",
-          "titleJa": "オーストラリア、中国のために私立探偵を雇った疑いの男を起訴",
-          "summaryJa": [
-            "オーストラリア当局は、中国の国家安全省のために情報を収集した疑いで40歳の男を起訴しました。",
-            "男は私立探偵を雇ってスパイ活動を行っていたとされています。",
-            "国家安全保障に関する捜査の一環として法的な手続きが進められています。"
-          ]
+          "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-08T21:15:00Z",
+          "excerpt": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+          "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+          "translationStatus": "failed"
         },
         {
-          "title": "U.S. State Department payment system hacked, shut down: NBC",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-08T02:33:29Z",
-          "excerpt": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
-          "link": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-          "translationStatus": "translated",
-          "titleJa": "米務省の支払いシステムがサイバー攻撃を受け閉鎖、NBC報道",
-          "summaryJa": [
-            "NBCの報道によると、米国の外交官向け海外支払いを処理する国務省のシステムがサイバー攻撃を受けました。",
-            "攻撃を受けて該当するシステムは閉鎖されました。",
-            "政府機関のセキュリティ対策やインフラに対する脅威が改めて浮き彫りになっています。"
-          ]
+          "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-08T20:40:00Z",
+          "excerpt": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
+          "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+          "translationStatus": "failed"
         },
         {
-          "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+          "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-08T02:14:58Z",
-          "excerpt": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
-          "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
-          "translationStatus": "translated",
-          "titleJa": "バイナンスが150億ドルのビットコインを移動、量子コンピュータの懸念で初期のマイナーも資金動向",
-          "summaryJa": [
-            "量子コンピュータへの懸念が高まる中、バイナンスは150億ドル相当のビットコインを新しいウォレットに移動しました。",
-            "古いビットコインアドレスに対する安全性への懸念が強まっています。",
-            "初期のマイナーも7億1400万ドル規模の資金を動かすなど市場の警戒感が広がっています。"
-          ]
+          "publishedAt": "2026-12-08T20:29:54Z",
+          "excerpt": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
+          "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+          "translationStatus": "failed"
         },
         {
-          "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+          "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-08T01:46:07Z",
-          "excerpt": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
-          "link": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
-          "translationStatus": "translated",
-          "titleJa": "CNBCの中国特集ニュースレター：グローバル企業が直面する高まるジレンマ",
-          "summaryJa": [
-            "海外の企業にとって、地政学的および経済的な不確実性を乗り切る必要性が高まっています。",
-            "中国市場での経験や教訓をグローバル戦略の策定に活用する動きが見られます。",
-            "企業は複雑化する国際情勢への対応を迫られています。"
-          ]
+          "publishedAt": "2026-12-08T20:26:50Z",
+          "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+          "link": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
+          "translationStatus": "failed"
         },
         {
-          "title": "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
+          "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-08T01:12:37Z",
-          "excerpt": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclose...",
-          "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-          "translationStatus": "translated",
-          "titleJa": "トランプ氏、TikTokの和解金をワシントンの凱旋門建設に充てる計画を擁護",
-          "summaryJa": [
-            "トランプ氏は、TikTok関連の和解金をワシントンでの凱旋門建設に充てる計画を擁護しました。",
-            "支払い金は全米公園局の口座に送金されたと報じられています。",
-            "巨額の未公開資金を巡り、議員らが真相究明に向けた説明を求めています。"
-          ]
+          "publishedAt": "2026-12-08T20:09:30Z",
+          "excerpt": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybers...",
+          "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-08T20:00:01Z",
+          "excerpt": "Staring a new hobby can be expensive. A financial planner says gives insights on how much and when to spend big on a new activity.",
+          "link": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-08T19:59:07Z",
+          "excerpt": "The Labor Department issued a final rule aiming to boost uptake of alts like private equity and venture capital in 401(k) plans.",
+          "link": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-08T19:56:00Z",
+          "excerpt": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-contro...",
+          "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "White House communications director Steven Cheung to step down",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-08T19:52:18Z",
+          "excerpt": "Cheung's announcement adds to a series of recent changes to Trump's White House staff.",
+          "link": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
+          "translationStatus": "failed"
         }
       ]
     },
@@ -372,83 +336,83 @@
       "name": "AIニュース",
       "items": [
         {
-          "title": "Instinct and DoorDash team up for agent-led deliveries",
+          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
           "source": "TechCrunch AI",
-          "publishedAt": "2026-12-07T23:21:34Z",
-          "excerpt": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food de...",
-          "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+          "publishedAt": "2026-12-08T20:32:13Z",
+          "excerpt": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role...",
+          "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
           "translationStatus": "failed"
         },
         {
-          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-07T21:23:35Z",
-          "excerpt": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-          "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
           "source": "The Verge AI",
-          "publishedAt": "2026-12-07T20:41:43Z",
-          "excerpt": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by...",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "publishedAt": "2026-12-08T20:23:37Z",
+          "excerpt": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, a...",
+          "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
           "translationStatus": "failed"
         },
         {
-          "title": "Suno wants to redefine what counts as AI-generated music with new label",
+          "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
           "source": "TechCrunch AI",
-          "publishedAt": "2026-12-07T20:00:00Z",
-          "excerpt": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-          "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "publishedAt": "2026-12-08T20:08:46Z",
+          "excerpt": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the t...",
+          "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
           "translationStatus": "failed"
         },
         {
-          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-          "source": "MIT Technology Review AI",
-          "publishedAt": "2026-12-07T18:28:21Z",
-          "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. C...",
-          "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
           "source": "TechCrunch AI",
-          "publishedAt": "2026-12-07T15:47:33Z",
-          "excerpt": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bi...",
-          "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "publishedAt": "2026-12-08T19:45:07Z",
+          "excerpt": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+          "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
           "translationStatus": "failed"
         },
         {
-          "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-07T14:09:15Z",
-          "excerpt": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-          "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Cohere updates its open source transcription model, launches a nano version",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-07T14:00:00Z",
-          "excerpt": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-          "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
           "source": "The Verge AI",
-          "publishedAt": "2026-12-07T13:52:25Z",
-          "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey,...",
-          "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "publishedAt": "2026-12-08T18:21:20Z",
+          "excerpt": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, col...",
+          "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
           "translationStatus": "failed"
         },
         {
-          "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+          "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
           "source": "TechCrunch AI",
-          "publishedAt": "2026-12-07T13:00:00Z",
-          "excerpt": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-          "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+          "publishedAt": "2026-12-08T18:04:02Z",
+          "excerpt": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter conten...",
+          "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-08T18:00:00Z",
+          "excerpt": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+          "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-08T17:31:25Z",
+          "excerpt": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, N...",
+          "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Canva’s new AI agent can design across its entire platform",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-08T17:26:06Z",
+          "excerpt": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create...",
+          "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-08T17:00:38Z",
+          "excerpt": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+          "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
           "translationStatus": "failed"
         }
       ]
@@ -458,83 +422,83 @@
       "name": "教育ニュース",
       "items": [
         {
-          "title": "Trial in Colorado library book removal case begins with differing opinions on the motive",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-08T03:14:41Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/colorado/2026/12/08/elizabeth-school-library-book-removal-trial-starts/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Academic goals in Denver’s new strategic plan are less ambitious, grounded in ‘hard reality’",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-08T00:42:20Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/colorado/2026/12/08/denver-public-schools-strategic-plan-2030-goals-less-ambitious/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Some Detroit teachers could earn $5,000 to complete science of reading professional training",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-08T00:23:39Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/detroit/2026/12/08/new-state-grant-to-pay-detroit-teachers-5000-to-finish-letrs-training/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Why a few lines of AI-generated text have schools at odds with Google",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-08T00:08:50Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/2026/12/08/google-ai-overviews-spark-fierce-school-debate-over-learning-and-tech/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Some parents want IPS to reconsider its school closure plan. But the district is short on time.",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-07T22:41:02Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/indiana/2026/12/07/indianapolis-parents-present-alternative-to-ips-school-closure-plan/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "NYC charter schools receive less public funding than district schools. The gap is growing.",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-07T22:12:45Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/newyork/2026/12/07/nyc-charter-school-funding-gap-grows-ibo-report-finds/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "In California, Performing Arts Education Is Preparing Kids for the Workforce",
+          "title": "Opinion: How Grand Theft Auto VI Can Show Students the Road to Future STEM Careers",
           "source": "The 74",
-          "publishedAt": "2026-12-07T19:30:00Z",
-          "excerpt": "Debora Wondercheck has taught music for many years in California, but one of her most rewarding experiences was watching a student with dys...",
-          "link": "https://www.the74million.org/article/in-california-performing-arts-education-is-preparing-kids-for-the-workforce/",
+          "publishedAt": "2026-12-08T19:30:00Z",
+          "excerpt": "When the much-anticipated Grand Theft Auto VI arrived in November, it wasn’t just the gaming community that paid attention. Some schools ev...",
+          "link": "https://www.the74million.org/article/how-grand-theft-auto-vi-can-show-students-the-road-to-future-stem-careers/",
           "translationStatus": "failed"
         },
         {
-          "title": "Balancing Precision Learning and Agency in Schools in the Age of AI",
-          "source": "The 74",
-          "publishedAt": "2026-12-07T17:37:12Z",
-          "excerpt": "Class Disrupted is an education podcast featuring author Michael Horn and Futre’s Diane Tavenner in conversation with educators, school lea...",
-          "link": "https://www.the74million.org/article/balancing-precision-learning-and-agency-in-schools-in-the-age-of-ai/",
+          "title": "Just Another Tuesday: AI and the Never-Ending Battle for Our Attention",
+          "source": "Inside Higher Ed",
+          "publishedAt": "2026-12-08T19:02:00Z",
+          "excerpt": "Just Another Tuesday: AI and the Never-Ending Battle for Our Attention Elizabeth Redden Tue, 12/08/2026 - 02:02 PM From every direction, fa...",
+          "link": "https://www.insidehighered.com/opinion/views/2026/12/08/ai-and-never-ending-battle-our-attention-opinion",
           "translationStatus": "failed"
         },
         {
-          "title": "How Can KY Look Into More Child Maltreatment Reports and Save Lives?",
+          "title": "Judge Blocks WA Rule Requiring Sex Verification in Girls’ School Sports",
           "source": "The 74",
-          "publishedAt": "2026-12-07T15:30:00Z",
-          "excerpt": "Around 3 a.m. on April 16, 2024, a Louisville toddler drank from a cup of “bong water” containing methamphetamine and nearly died. The chil...",
-          "link": "https://www.the74million.org/article/how-can-ky-look-into-more-child-maltreatment-reports-advocates-have-ideas/",
+          "publishedAt": "2026-12-08T19:01:00Z",
+          "excerpt": "A Washington state superior court judge on Thursday temporarily stopped a new state law barring transgender girls from girls’ school sports...",
+          "link": "https://www.the74million.org/article/judge-blocks-wa-rule-requiring-sex-verification-in-girls-school-sports/",
           "translationStatus": "failed"
         },
         {
-          "title": "Opinion: For Gen Z, Money Doesn’t Feel Real. Financial Literacy Can Change That",
+          "title": "As NYC restricts AI in schools, a charter network gets $15 million to expand its use",
+          "source": "Chalkbeat",
+          "publishedAt": "2026-12-08T18:10:58Z",
+          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
+          "link": "https://www.chalkbeat.org/newyork/2026/12/08/bronx-charter-network-gets-15-million-to-expand-ai/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "What the Education Scorecard Reveals About Student Gains and Struggles",
           "source": "The 74",
-          "publishedAt": "2026-12-07T13:30:00Z",
-          "excerpt": "For my generation, money has rarely looked like “real” money. Instead of taking cash out of a wallet and counting bills when buying groceri...",
-          "link": "https://www.the74million.org/for-gen-z-money-doesnt-feel-real-financial-literacy-can-change-that/",
+          "publishedAt": "2026-12-08T17:43:37Z",
+          "excerpt": "What is leading to or impeding student gains in math and reading? Now in its fourth year, the latest Education Scorecard paints a mixed pic...",
+          "link": "https://www.the74million.org/article/what-the-education-scorecard-reveals-about-student-gains-and-struggles/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Vitti says he wants to remain in Detroit public schools beyond end of 2028 contract despite criticism",
+          "source": "Chalkbeat",
+          "publishedAt": "2026-12-08T17:00:28Z",
+          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
+          "link": "https://www.chalkbeat.org/detroit/2026/12/08/dpscd-nikolai-vitti-committed-to-superintendent-job/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Missouri Schools Help Struggling Readers Find Success",
+          "source": "The 74",
+          "publishedAt": "2026-12-08T16:18:17Z",
+          "excerpt": "",
+          "link": "https://www.the74million.org/article/missouri-schools-help-struggling-readers-find-success/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "The Great Homework Retreat: How a Staple of American Childhood Fell Out of Favor",
+          "source": "The 74",
+          "publishedAt": "2026-12-08T15:30:00Z",
+          "excerpt": "Alexandria Speller first noticed it as a teacher, then as a parent: Homework was disappearing. When her third grader came home from school...",
+          "link": "https://www.the74million.org/article/the-great-homework-retreat-how-a-staple-of-american-childhood-fell-out-of-favor/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "OPINION: Here’s what Warren Buffett’s patience can teach us about investing in young children and families",
+          "source": "The Hechinger Report",
+          "publishedAt": "2026-12-08T14:20:00Z",
+          "excerpt": "The example that Warren Buffett set illustrates how our country can be wiser and bolder when it comes to investing in people. Research show...",
+          "link": "https://hechingerreport.org/opinion-heres-what-warren-buffetts-patience-can-teach-us-about-investing-in-young-children-and-families/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Opinion: Student Voice Is the Missing Piece in School Improvement",
+          "source": "The 74",
+          "publishedAt": "2026-12-08T13:30:00Z",
+          "excerpt": "To assess progress, educational institutions routinely evaluate exam results, attendance records, behavioral reports and completion rates....",
+          "link": "https://www.the74million.org/article/student-voice-is-the-missing-piece-in-school-improvement/",
           "translationStatus": "failed"
         }
       ]
@@ -552,12 +516,6 @@
       "source": "VentureBeat AI",
       "url": "https://venturebeat.com/category/ai/feed/",
       "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "category": "教育ニュース",
-      "source": "Inside Higher Ed",
-      "url": "https://www.insidehighered.com/rss.xml",
-      "error": "undefined entity: line 231, column 43"
     }
   ],
   "translation": {
@@ -566,19 +524,19 @@
     "enabled": true,
     "limitPerCategory": 10,
     "delaySeconds": 70,
-    "translatedItems": 18,
+    "translatedItems": 12,
     "failedBatches": [
       {
-        "category": "世界ニュース",
+        "category": "投資ニュース",
         "start": 0,
         "count": 10,
-        "error": "Expecting ':' delimiter: line 1 column 565 (char 564)"
+        "error": "Expecting property name enclosed in double quotes: line 1 column 1165 (char 1164)"
       },
       {
-        "category": "AIニュース",
+        "category": "教育ニュース",
         "start": 0,
         "count": 10,
-        "error": "Expecting property name enclosed in double quotes: line 87 column 7 (char 2376)"
+        "error": "Expecting ':' delimiter: line 1 column 787 (char 786)"
       }
     ]
   }
