@@ -1,88 +1,100 @@
 {
-  "generatedAt": "2026-12-16T09:30:41.058288Z",
+  "generatedAt": "2026-12-16T19:30:24.254943Z",
   "categories": [
     {
       "id": "world",
       "name": "世界ニュース",
       "items": [
         {
-          "title": "Ukrainian lawmaker discusses war in Ukraine as it approaches the five-year mark",
-          "source": "NPR World",
-          "publishedAt": "2026-12-16T09:14:32Z",
-          "excerpt": "NPR's Steve Inskeep speaks with Ukrainian member of parliament Oleksandr Merezkho about wartime life in Ukraine.",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark",
+          "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+          "source": "BBC News",
+          "publishedAt": "2026-12-16T19:26:16Z",
+          "excerpt": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+          "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Ukraine and Russia swap prisoners ahead of ceasefire",
-          "source": "NPR World",
-          "publishedAt": "2026-12-16T09:14:12Z",
-          "excerpt": "Ukraine and Russia agreed to swap more than a thousand prisoners ahead of a Christmas ceasefire. 500 Ukrainians have already been returned.",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire",
-          "translationStatus": "failed"
+          "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+          "source": "BBC News",
+          "publishedAt": "2026-12-16T19:24:43Z",
+          "excerpt": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+          "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "translationStatus": "translated",
+          "titleJa": "シリア南部でイスラエル軍の砲撃により国連平和維持部隊の3人が死亡とネパール政府発表",
+          "summaryJa": [
+            "シリア南部でイスラエル軍の砲撃が国連の陣地に誤って着弾したと伝えられている。",
+            "この事故により、ネパール国籍の国連平和維持部隊の要員が死亡した。",
+            "イスラエル軍側は、砲撃が「偶発的」であったと説明している。"
+          ]
         },
         {
-          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+          "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-16T09:11:53Z",
-          "excerpt": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
-          "link": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+          "publishedAt": "2026-12-16T18:53:17Z",
+          "excerpt": "Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Takeaways from Trump-Xi meeting at G20",
-          "source": "NPR World",
-          "publishedAt": "2026-12-16T09:03:53Z",
-          "excerpt": "NPR's Steve Inskeep speaks with Nicholas Burns, former U.S. ambassador to China, about President Trump's meeting with Chinese leader Xi Jin...",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6079932/takeaways-from-trump-xi-meeting-at-g20",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Trump-hosted G20 summit wraps up",
-          "source": "NPR World",
-          "publishedAt": "2026-12-16T09:03:29Z",
-          "excerpt": "President Trump wrapped his time hosting the G20 summit at his Miami golf club with a press conference and dinner with China's president Xi.",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Mapping the growing threats facing mosques across the US",
+          "title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-16T08:56:33Z",
-          "excerpt": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
-          "link": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
+          "publishedAt": "2026-12-16T18:46:44Z",
+          "excerpt": "A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.",
+          "link": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+          "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-16T08:17:07Z",
-          "excerpt": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+          "publishedAt": "2026-12-16T18:31:27Z",
+          "excerpt": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
+          "link": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
+          "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-16T08:01:55Z",
-          "excerpt": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
-          "link": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
+          "publishedAt": "2026-12-16T18:30:20Z",
+          "excerpt": "The Trump administration is weighing a move that would send more US servicemembers to Cuba for 'training exercises'.",
+          "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
+          "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-16T07:54:11Z",
-          "excerpt": "Sirikit's remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
-          "link": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
+          "publishedAt": "2026-12-16T18:23:42Z",
+          "excerpt": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain's 2-0 win over Mamelodi Sundowns of South Africa.",
+          "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "パリ・サンジェルマンがマメロディ・サンダウンズを下し、FIFAインターコンチネンタル杯連覇",
+          "summaryJa": [
+            "カタールで開催された試合で、パリ・サンジェルマンが南アフリカのマメロディ・サンダウンズと対戦した。",
+            "フェラン・トーレスとクインテン・ンジャントウが得点を挙げ、チームを勝利に導いた。",
+            "試合は2対0でパリ・サンジェルマンが勝利し、FIFAインターコンチネンタル杯のタイトルを防衛した。"
+          ]
+        },
+        {
+          "title": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-16T18:22:32Z",
+          "excerpt": "UN Secretary-General Antonio Guterres expressed “profound sorrow” over the killing of two Nepalese peacekeepers.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
+          "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+          "source": "BBC News",
+          "publishedAt": "2026-12-16T18:10:29Z",
+          "excerpt": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+          "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-16T07:52:47Z",
-          "excerpt": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
-          "link": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
+          "publishedAt": "2026-12-16T17:52:13Z",
+          "excerpt": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
+          "link": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
           "translationStatus": "failed"
         }
       ]
@@ -92,143 +104,131 @@
       "name": "日本ニュース",
       "items": [
         {
-          "title": "「私的な訓練」死亡の隊員に“数百万円要求”小泉大臣への報告は？(テレビ朝日系（ANN）)",
+          "title": "タレント河合郁人さんとの専属契約解除 STARTO社(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-16T09:25:58Z",
-          "excerpt": "新たに分かったのは「私的な訓練」を巡る数百万円の金銭の要求です。隊員が死亡した当日に、遺族は防衛省側に伝えていたといいますが、トップの小泉大臣にその情報は上がっていたのでしょうか？■死亡の隊員に“数百",
-          "link": "https://news.yahoo.co.jp/articles/ae423477d8f5a0d0f10620276da268a580b37986?source=rss",
+          "publishedAt": "2026-12-16T18:42:17Z",
+          "excerpt": "タレントの河合郁人さんとの専属契約を解除したと、所属事務所が発表しました。 芸能事務所STARTO ENTERTAINMENTは、17日午前0時に公式ホームページで、河合郁人さんとの専属契約を解除した",
+          "link": "https://news.yahoo.co.jp/articles/1eeae0fd5448a621976a766044492612671636e1?source=rss",
           "translationStatus": "translated",
-          "titleJa": "私的訓練で死亡の隊員に数百万円要求、小泉大臣への報告は",
+          "titleJa": "タレント河合郁人さんとの専属契約解除、STARTO社が発表",
           "summaryJa": [
-            "私的な訓練を巡る数百万円の金銭要求が新たに判明した。",
-            "隊員が死亡した当日に遺族は防衛省側に伝えていたという。",
-            "トップの小泉大臣にその情報が上がっていたのかどうかが問われている。"
+            "所属事務所のSTARTO ENTERTAINMENTが河合郁人さんとの専属契約を解除したと発表しました。",
+            "発表は17日午前0時に公式ホームページで行われました。",
+            "タレントの河合郁人さんに関する契約解除のニュースです。"
           ]
         },
         {
-          "title": "外国産ズワイカニ北海道産と偽る 札幌の2業者に業務停止命令(共同通信)",
+          "title": "高市首相が帰国(共同通信)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-16T09:23:37Z",
-          "excerpt": "消費者庁は16日、外国産のズワイガニを北海道産と偽って販売したのは特定商取引法違反に当たるとして、札幌市中央区の「WinGrow（ウイングロー）」など2社に対して、3カ月の一部業務停止などの命令を出し",
-          "link": "https://news.yahoo.co.jp/articles/89ce003a3706aeefe546366c375c406b83320aba?source=rss",
+          "publishedAt": "2026-12-16T18:03:45Z",
+          "excerpt": "高市早苗首相は17日、米南部マイアミでの20カ国・地域首脳会議（G20サミット）出席などを終え、政府専用機で羽田空港に帰国した。",
+          "link": "https://news.yahoo.co.jp/articles/c788d6a30e1e3cf4387dbee3d6bd0c167b370a38?source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "ハワイ視察“ウラ日程表”蔵内氏が前乗りでゴルフ 韓国ではマッサージ…公費で処理か(テレビ朝日系（ANN）)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2026-12-16T16:27:16Z",
+          "excerpt": "議員の海外視察をめぐり、さまざまな疑惑が噴出している福岡県議会に、新たな疑惑が浮上しています。【画像】ハワイ視察“ウラ日程表”蔵内氏が前乗りでゴルフ 韓国ではマッサージ…公費で処理か",
+          "link": "https://news.yahoo.co.jp/articles/20ee2fdbe3612df4407488f4c50b18de9775984e?source=rss",
           "translationStatus": "translated",
-          "titleJa": "外国産ズワイカニを北海道産と偽る、札幌の2業者に業務停止命令",
+          "titleJa": "福岡県議会のハワイ視察に新たな疑惑浮上、公費処理か",
           "summaryJa": [
-            "消費者庁は16日、特定商取引法違反にあたると発表した。",
-            "外国産のズワイガニを北海道産と偽って販売していたため。",
-            "札幌市中央区の「WinGrow」など2社に対して3カ月の一部業務停止などの命令を出した。"
+            "議員の海外視察をめぐる疑惑が続出している福岡県議会に新たな疑惑が浮上しました。",
+            "蔵内氏がハワイ視察で前乗りしゴルフを行い、韓国ではマッサージを受けていたとされています。",
+            "これらの費用が公費で処理された疑いがあると伝えられています。"
           ]
         },
         {
-          "title": "宗教法人の不正疑う事例示す 文化庁が対策指針案(共同通信)",
+          "title": "【速報】タレント河合郁人さんとの専属契約を解除したとSTARTO社が発表(テレビ朝日系（ANN）)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-16T09:22:07Z",
-          "excerpt": "宗教法人格を不正に取得し、脱税やマネーロンダリング（資金洗浄）といった違法行為に悪用するケースがあるとして、文化庁は16日、対策をまとめた指針案を示した。不正利用を疑う事例として、法人事務所と代表役員",
-          "link": "https://news.yahoo.co.jp/articles/19dd63a31cd62a18dbe1ed7658959e6fb9b77993?source=rss",
+          "publishedAt": "2026-12-16T15:36:10Z",
+          "excerpt": "タレントの河合郁人さんとの専属契約を解除したと所属事務所が発表しました。 芸能事務所STARTO ENTERTAINMENTは、17日午前0時に公式ホームページで河合郁人さんとの専属契約を解除したと発",
+          "link": "https://news.yahoo.co.jp/articles/512e52bb85c22e750535eb9cd86102ed2f3e726d?source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "住宅火災、3人連絡取れず 長崎・川棚、高齢夫婦と子(共同通信)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2026-12-16T15:33:47Z",
+          "excerpt": "16日午後7時45分ごろ、長崎県川棚町栄町の住宅で「2階建ての1階から炎が出ている」と通行人から119番があった。県警によると、木造住宅が全焼し、住民の80代夫婦と50代の息子の計3人と連絡が取れてい",
+          "link": "https://news.yahoo.co.jp/articles/9e1d6c0cb8d996606531884de132bce39e22398d?source=rss",
           "translationStatus": "translated",
-          "titleJa": "宗教法人の不正疑う事例示す、文化庁が対策指針案",
+          "titleJa": "長崎・川棚町で住宅火災、高齢夫婦と子ら3人と連絡取れず",
           "summaryJa": [
-            "文化庁は16日、対策をまとめた指針案を示した。",
-            "宗教法人格を不正取得し違法行為に悪用するケースがあるため。",
-            "法人事務所と代表役員に関する不正利用を疑う事例などが示された。"
+            "16日午後7時45分ごろ、長崎県川棚町栄町の住宅で通行人から119番通報がありました。",
+            "木造2階建ての住宅が全焼し、住民である80代の夫婦と50代の息子の計3人と連絡が取れていません。",
+            "警察などが状況の確認を進めています。"
           ]
         },
         {
-          "title": "馬が道路を疾走 どこから？「心の中で“2、3度見”した」 (テレビ朝日系（ANN）)",
+          "title": "投票率向上のため地方選集約を 阿部守一知事会長インタビュー(共同通信)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-16T09:21:03Z",
-          "excerpt": "■馬が道路を疾走 どこから？撮影した女性「大きかったのでびっくりして」 車の助手席からとっさに撮影。馬が車道を走っていたのです。 別のカメラにも…。ガソリンスタンドの店員「心の中で“2～3度見”しまし",
-          "link": "https://news.yahoo.co.jp/articles/63e18acbbd17416c77968467b5338433a18566c3?source=rss",
+          "publishedAt": "2026-12-16T15:23:45Z",
+          "excerpt": "全国知事会長の阿部守一長野県知事は16日、県庁で報道各社のインタビューに応じ、投票率向上が課題となっている地方の首長や議員の選挙に関し「日程を再統一すべきだ。有権者の関心を高めることが必要だ」と強調し",
+          "link": "https://news.yahoo.co.jp/articles/ac4e4305878a45ecf2c9473087f1dc8e80542c3a?source=rss",
           "translationStatus": "translated",
-          "titleJa": "馬が車道を疾走、どこから？撮影した女性「大きくてびっくり」",
+          "titleJa": "投票率向上へ地方選集約を、全国知事会長が言及",
           "summaryJa": [
-            "車道を馬が走っている様子が目撃・撮影された。",
-            "車の助手席からとっさに撮影した女性は大きさに驚いたと語っている。",
-            "ガソリンスタンドの店員も心の中で二度見したと振り返った。"
+            "全国知事会長の阿部守一長野県知事が16日に報道各社のインタビューに応じました。",
+            "投票率向上が課題となっている地方の首長や議員の選挙について言及しています。",
+            "日程を再統一して有権者の関心を高めることが必要だと強調しました。"
           ]
         },
         {
-          "title": "公衆電話から110番 駆け付けると逃げるワケ(テレビ朝日系（ANN）)",
+          "title": "長崎県川棚町で住宅火災3人と連絡取れず(共同通信)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-16T09:21:02Z",
-          "excerpt": "午前0時すぎ、宮城県内から110番通報がありました。110番通報「僕の彼女、知りませんか」 通報は公衆電話からでした。駆け付けた警察官が目撃したのは、公衆電話の近くから逃げ去っていく車でした。 この夜",
-          "link": "https://news.yahoo.co.jp/articles/89628cb76ba37ad2922be957ab32b409a0919e9c?source=rss",
+          "publishedAt": "2026-12-16T15:11:14Z",
+          "excerpt": "長崎県警によると、16日午後7時45分ごろ、同県川棚町の住宅で「炎が出ている」と通行人から119番があった。木造2階建て住宅が全焼し、住民の80代夫婦と50代の息子の計3人と連絡が取れていない。",
+          "link": "https://news.yahoo.co.jp/articles/db7c4d0f9c105aae1358086168650398afc0d446?source=rss",
           "translationStatus": "translated",
-          "titleJa": "公衆電話からの110番通報、駆け付けると車が逃走する事案",
+          "titleJa": "長崎県川棚町の住宅火災、3人と連絡取れず",
           "summaryJa": [
-            "午前0時すぎに宮城県内から公衆電話による110番通報があった。",
-            "通報内容は「僕の彼女、知りませんか」というものだった。",
-            "警察官が駆け付けると、公衆電話の近くから車が逃げ去っていくのが目撃された。"
+            "16日午後7時45分ごろ、長崎県川棚町で炎が出ていると通報がありました。",
+            "木造2階建て住宅が全焼する火災が発生しています。",
+            "住民である80代の夫婦と50代の息子の計3人と連絡が取れていない状態です。"
           ]
         },
         {
-          "title": "路面電車を“100m延伸”“80年ぶり”伸ばしたワケは(テレビ朝日系（ANN）)",
+          "title": "どうなる非核三原則“アクセル役”維新と“ブレーキ役”自民とで溝(テレビ朝日系（ANN）)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-16T09:21:01Z",
-          "excerpt": "夜中、岡山市。路面電車が乗り入れたのは、距離およそ100メートルの線路。岡山で80年ぶりに路面電車の線路が延ばされました。 ゆっくりと慎重に進んでいきます。岡山電気軌道 礒野省吾取締役副社長「見た限り",
-          "link": "https://news.yahoo.co.jp/articles/b783a0b6b3bf6fe7a4529097f9f28bc7b839d444?source=rss",
+          "publishedAt": "2026-12-16T15:00:37Z",
+          "excerpt": "連立与党内での綱引きが山場を迎えています。『非核三原則』の見直しを求める日本維新の会と、慎重論が根強い自民党。政府がめざす『安保3文書』の年内改定に向けた、16日の議論の行方は。【画像】どうなる非核三",
+          "link": "https://news.yahoo.co.jp/articles/c47e4c843b344e92a9239b13de6c7ee65698de92?source=rss",
           "translationStatus": "translated",
-          "titleJa": "岡山市で路面電車を約100m延伸、80年ぶりに線路を伸ばした理由",
+          "titleJa": "非核三原則の見直し巡り維新と自民に溝、連立与党内で議論",
           "summaryJa": [
-            "夜中の岡山市で路面電車の線路がおよそ100メートル延伸された。",
-            "岡山で路面電車の線路が延びるのは80年ぶりとなる。",
-            "電車はゆっくりと慎重に新しい線路へと進んだ。"
+            "連立与党内で安全保障をめぐる議論の綱引きが山場を迎えています。",
+            "「非核三原則」の見直しを求める日本維新の会に対し、自民党には慎重論が根強く残っています。",
+            "政府がめざす「安保3文書」の年内改定に向けた議論の行方が注目されています。"
           ]
         },
         {
-          "title": "授業で“踏み絵”新潟でも ニュース見て「同様の指導した」(テレビ朝日系（ANN）)",
+          "title": "12月に積もれば“22年ぶり”20日午後 東京都心で雪の可能性(テレビ朝日系（ANN）)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-16T09:20:06Z",
-          "excerpt": "上越市 佐藤理仁教育長「基本的人権を損なう内容で授業が行われたことに深くおわび申し上げます。また、市民の皆様からの学校への信頼を失うことになり、重ねておわび申し上げます」 問題となったのは、江戸幕府に",
-          "link": "https://news.yahoo.co.jp/articles/6dd6f71060bf68d19e9ffc6cef09f063c934770d?source=rss",
+          "publishedAt": "2026-12-16T14:54:15Z",
+          "excerpt": "20日午後、東京都心でも雪が降る可能性が出てきました。1センチ以上積もれば12月としては2004年以来、22年ぶりです。【画像】東京都心で雪の可能性最低気温が-14.2度と、今シーズン最も低かった北海",
+          "link": "https://news.yahoo.co.jp/articles/339c1ae97c7593d5d8c0448da157e083885496e0?source=rss",
           "translationStatus": "translated",
-          "titleJa": "新潟でも授業で「踏み絵」、教育長が謝罪し同様の指導に言及",
+          "titleJa": "20日午後は東京都心でも雪の可能性、積もれば22年ぶりか",
           "summaryJa": [
-            "上越市の教育長が基本的人権を損なう授業が行われたと深くおわびした。",
-            "市民からの学校への信頼を失うことになったとして重ねて謝罪した。",
-            "ニュースを見て自身の学校でも同様の指導をしたとの声が上がっている。"
+            "20日午後は東京都心でも雪が降る可能性が出てきました。",
+            "1センチ以上積もった場合、12月としては2004年以来、22年ぶりとなります。",
+            "北海道などでは今シーズン最も低い気温を記録する地点も出ています。"
           ]
         },
         {
-          "title": "ヤギ小屋で“手りゅう弾”発見 前日夜はなく…誰かが放置か(テレビ朝日系（ANN）)",
+          "title": "私的訓練の主催者“数百万円”要求か…死亡当日に遺族から防衛省へ伝達(テレビ朝日系（ANN）)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-16T09:20:05Z",
-          "excerpt": "発見者 ヤギの世話をする立津伸城さん「ヤギ小屋の真ん中あたりで見つけました。何か鉄の塊のごみかなと」 ヤギ小屋の中で見つかった鉄の塊。もしやと思い110番通報すると、手で投げる小型の爆弾「手りゅう弾」",
-          "link": "https://news.yahoo.co.jp/articles/93fbb3a1ccd1006d03ec8360765eb4b6e6670d09?source=rss",
+          "publishedAt": "2026-12-16T14:51:16Z",
+          "excerpt": "20代の陸上自衛官が任務外の活動で死亡した事件。関係者によると、死亡した自衛官は、主催者側から数百万円もの金銭を要求されていたということです。活動への参加を家族に口外したことが法外な要求の理由だったと",
+          "link": "https://news.yahoo.co.jp/articles/e27a3bc9b82b5893ee48e3a5a399e4aafc639dc5?source=rss",
           "translationStatus": "translated",
-          "titleJa": "ヤギ小屋で手りゅう弾を発見、前日夜にはなく誰かが放置か",
+          "titleJa": "私的訓練の主催者が数百万円要求か、自衛官死亡当日に遺族伝達",
           "summaryJa": [
-            "ヤギの世話をする男性が小屋の真ん中あたりで鉄の塊のようなものを見つけた。",
-            "手で投げる小型の爆弾である手りゅう弾と判明し110番通報された。",
-            "前日の夜にはなかったもので、誰かが放置した可能性が懸念されている。"
-          ]
-        },
-        {
-          "title": "ネット中傷防止条例、宮城で可決 悪質投稿の削除要請(共同通信)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-16T09:19:55Z",
-          "excerpt": "宮城県議会は16日、インターネット上の誹謗中傷や偽情報を防止する条例を全会一致で可決した。被害者の申し出に基づき、知事が投稿の削除をSNSの事業者に要請できる。昨年の知事選でデマが横行したことを受け、",
-          "link": "https://news.yahoo.co.jp/articles/10e08dcd33b3411ecec3abced55d54a05a923019?source=rss",
-          "translationStatus": "translated",
-          "titleJa": "ネット中傷防止条例を宮城で可決、悪質投稿の削除要請へ",
-          "summaryJa": [
-            "宮城県議会は16日、インターネット上の誹謗中傷や偽情報を防止する条例を可決した。",
-            "被害者の申し出に基づき、知事がSNSの事業者に投稿の削除を要請できるようになる。",
-            "昨年の知事選でデマが横行したことを受けての措置である。"
-          ]
-        },
-        {
-          "title": "反撃能力潜水艦、36年度までに1隻運用へ(共同通信)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-16T09:19:20Z",
-          "excerpt": "政府が改定する防衛力整備計画の全容が16日判明した。反撃能力（敵基地攻撃能力）強化のために導入する垂直ミサイル発射装置搭載潜水艦1隻をおおむね2036年度までに運用開始する方針を明記した。関係者が明ら",
-          "link": "https://news.yahoo.co.jp/articles/4151811733d07274d3245b9b79fb00709a717be1?source=rss",
-          "translationStatus": "translated",
-          "titleJa": "反撃能力を持つ潜水艦、36年度までに1隻運用へ",
-          "summaryJa": [
-            "政府が改定する防衛力整備計画の全容が16日に判明した。",
-            "反撃能力強化のために垂直ミサイル発射装置を搭載する。",
-            "おおむね2036年度までに潜水艦1隻を運用開始する方針が明記された。"
+            "任務外の活動で20代の陸上自衛官が死亡した事件に関するニュースです。",
+            "死亡した自衛官は主催者側から数百万円もの金銭を要求されていたことが関係者の話で分かりました。",
+            "活動への参加を家族に口外したことが法外な要求の理由だったとされています。"
           ]
         }
       ]
@@ -238,83 +238,83 @@
       "name": "投資ニュース",
       "items": [
         {
-          "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-16T09:23:00Z",
-          "excerpt": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rate...",
-          "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+          "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-16T07:58:06Z",
-          "excerpt": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
-          "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+          "publishedAt": "2026-12-16T19:29:03Z",
+          "excerpt": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly...",
+          "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
           "translationStatus": "failed"
         },
         {
-          "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+          "title": "A massive trade just happened in Anthropic. Watch Options Action live",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-16T07:34:44Z",
-          "excerpt": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
-          "link": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+          "publishedAt": "2026-12-16T19:28:56Z",
+          "excerpt": "One of the biggest options trade of the day involved a bullish roll on Anthropic",
+          "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
           "translationStatus": "failed"
         },
         {
-          "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+          "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-16T07:26:47Z",
-          "excerpt": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could...",
-          "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+          "publishedAt": "2026-12-16T19:15:44Z",
+          "excerpt": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
+          "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
           "translationStatus": "failed"
         },
         {
-          "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+          "title": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-16T19:12:00Z",
+          "excerpt": "A missed RMD costs the average person more than $1,000 in IRS penalties that could be avoided.",
+          "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Here’s how to get your spark back at work",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-16T19:04:00Z",
+          "excerpt": "U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011.",
+          "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-16T07:25:17Z",
-          "excerpt": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, source...",
-          "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+          "publishedAt": "2026-12-16T19:02:28Z",
+          "excerpt": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
+          "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
           "translationStatus": "failed"
         },
         {
-          "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+          "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-16T03:40:23Z",
-          "excerpt": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enf...",
-          "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+          "publishedAt": "2026-12-16T18:52:01Z",
+          "excerpt": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beli...",
+          "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
           "translationStatus": "failed"
         },
         {
-          "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+          "title": "Bond-market warnings about an economic slowdown are growing louder by the day",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-16T02:30:00Z",
-          "excerpt": "‘I left the jewelry box at my father’s house for personal reasons’",
-          "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-16T18:49:00Z",
+          "excerpt": "Credit spreads are pushing higher, as pain in markets spreads beyond stocks.",
+          "link": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
           "translationStatus": "failed"
         },
         {
-          "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-16T02:15:00Z",
-          "excerpt": "“My career was in finance, so I am savvier than many about money.”",
-          "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+          "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-16T18:44:55Z",
+          "excerpt": "Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI.",
+          "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
           "translationStatus": "failed"
         },
         {
-          "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-16T02:00:00Z",
-          "excerpt": "The final tally of his estate reads much like his investment decisions.",
-          "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-16T01:35:00Z",
-          "excerpt": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
-          "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+          "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-16T18:35:10Z",
+          "excerpt": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more r...",
+          "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
           "translationStatus": "failed"
         }
       ]
@@ -324,83 +324,83 @@
       "name": "AIニュース",
       "items": [
         {
-          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-16T03:42:00Z",
-          "excerpt": "Muse app will be available only on iOS in India at launch",
-          "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-15T23:48:41Z",
-          "excerpt": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financ...",
-          "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-15T23:35:00Z",
-          "excerpt": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that i...",
-          "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Gemini’s computer use is now free on Mac",
+          "title": "Google scraps plan to force schools to allow AI summaries to use search",
           "source": "The Verge AI",
-          "publishedAt": "2026-12-15T23:20:39Z",
-          "excerpt": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS...",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "publishedAt": "2026-12-16T19:16:26Z",
+          "excerpt": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade...",
+          "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
           "translationStatus": "failed"
         },
         {
-          "title": "The New York Times reaches AI licensing deal with Google",
-          "source": "The Verge AI",
-          "publishedAt": "2026-12-15T22:54:44Z",
-          "excerpt": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement,...",
-          "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
           "source": "TechCrunch AI",
-          "publishedAt": "2026-12-15T21:34:10Z",
-          "excerpt": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, includin...",
-          "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "publishedAt": "2026-12-16T19:13:34Z",
+          "excerpt": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+          "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
           "translationStatus": "failed"
         },
         {
-          "title": "A new kind of cyberattack is targeting coding agents",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-15T20:49:47Z",
-          "excerpt": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-          "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "AI is getting smarter — and better at hiding what it’s up to",
+          "title": "OpenAI thinks AI agents need to get simpler",
           "source": "The Verge AI",
-          "publishedAt": "2026-12-15T20:43:30Z",
-          "excerpt": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report...",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+          "publishedAt": "2026-12-16T18:36:51Z",
+          "excerpt": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the y...",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
           "translationStatus": "failed"
         },
         {
-          "title": "Will a cuter robot get physical AI into homes faster?",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-15T20:28:45Z",
-          "excerpt": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-          "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Muse AI now has a Windows app",
+          "title": "You can talk to Muse on Meta’s AI smart glasses now",
           "source": "The Verge AI",
-          "publishedAt": "2026-12-15T20:23:29Z",
-          "excerpt": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially p...",
-          "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+          "publishedAt": "2026-12-16T18:00:15Z",
+          "excerpt": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse...",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-16T18:00:00Z",
+          "excerpt": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+          "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-16T17:39:53Z",
+          "excerpt": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Se...",
+          "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-16T15:54:58Z",
+          "excerpt": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growi...",
+          "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Photoshop and Lightroom will let you disable generative AI",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-16T15:45:27Z",
+          "excerpt": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The c...",
+          "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-16T15:34:04Z",
+          "excerpt": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+          "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-16T14:58:08Z",
+          "excerpt": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for...",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
           "translationStatus": "failed"
         }
       ]
@@ -410,31 +410,129 @@
       "name": "教育ニュース",
       "items": [
         {
+          "title": "Google agrees to $1 billion settlement, will let schools opt out of AI search features",
+          "source": "Chalkbeat",
+          "publishedAt": "2026-12-16T19:24:10Z",
+          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
+          "link": "https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/",
+          "translationStatus": "translated",
+          "titleJa": "Googleが10億ドルの和解に合意、学校側がAI検索機能の拒否を選択可能に",
+          "summaryJa": [
+            "Googleが10億ドルの和解に合意したことが報じられました。",
+            "学校側がAI検索機能をオプトアウト（拒否）できるようになります。",
+            "検索エンジンの変化が教育現場のニュースにも影響を与えています。"
+          ]
+        },
+        {
+          "title": "Spanberger Proposes $13.5M for Continuous Background Checks on Virginia School Staff",
+          "source": "The 74",
+          "publishedAt": "2026-12-16T17:30:00Z",
+          "excerpt": "Gov. Abigail Spanberger is proposing nearly $13.5 million in this year’s state budget to continuously monitor the criminal histories of all...",
+          "link": "https://www.the74million.org/article/spanberger-proposes-13-5m-for-continuous-background-checks-on-virginia-school-staff/",
+          "translationStatus": "translated",
+          "titleJa": "スパンバーガー氏、バージニア州の学校スタッフの継続的な身元調査に1,350万ドルを提案",
+          "summaryJa": [
+            "アビゲイル・スパンバーガー知事が州予算案に資金を提案しました。",
+            "金額は約1,350万ドルにのぼります。",
+            "すべての学校スタッフの犯罪歴を継続的に監視することが目的です。"
+          ]
+        },
+        {
+          "title": "Supes From Colorado, Connecticut, Missouri & Ohio Are Finalists for Nat’l Award",
+          "source": "The 74",
+          "publishedAt": "2026-12-16T17:18:32Z",
+          "excerpt": "Four district leaders, from Colorado, Connecticut, Missouri and Ohio, have been named finalists for National Superintendent of the Year. AA...",
+          "link": "https://www.the74million.org/article/supes-from-colorado-connecticut-missouri-ohio-are-finalists-for-natl-award/",
+          "translationStatus": "translated",
+          "titleJa": "コロラド、コネチカット、ミズーリ、オハイオの各州の教育長が全国賞のファイナリストに選出",
+          "summaryJa": [
+            "全米年間最優秀教育長のファイナリストが発表されました。",
+            "選出されたのは4つの地区のリーダーたちです。",
+            "コロラド、コネチカット、ミズーリ、オハイオの各州から選ばれています。"
+          ]
+        },
+        {
+          "title": "More Algebra, 256 Special Programs: Mamdani to Unveil Vision for NYC Schools",
+          "source": "The 74",
+          "publishedAt": "2026-12-16T16:35:14Z",
+          "excerpt": "Ensuring more eighth graders take algebra. Transforming hundreds of elementary and middle schools with a special focus, such as STEM or art...",
+          "link": "https://www.the74million.org/article/more-algebra-256-special-programs-mamdani-to-unveil-vision-for-nyc-schools/",
+          "translationStatus": "translated",
+          "titleJa": "代数の必修化と256の特別プログラム：マンダニ氏がNYC学校のビジョンを発表へ",
+          "summaryJa": [
+            "より多くの8年生に代数を履修させることが目指されています。",
+            "数百の小中学校がSTEMや芸術などの特別プログラムに特化して変革されます。",
+            "ニューヨーク市の公立学校に向けた新たなビジョンが明らかにされます。"
+          ]
+        },
+        {
+          "title": "Opinion: The Blue Wave Election That Left the Teachers Unions Behind",
+          "source": "The 74",
+          "publishedAt": "2026-12-16T13:30:00Z",
+          "excerpt": "There’s no doubt about it: Democrats had a banner night in November. They turned Texas blue and scored impressive victories from Maine to M...",
+          "link": "https://www.the74million.org/article/the-blue-wave-election-that-left-the-teachers-unions-behind/",
+          "translationStatus": "translated",
+          "titleJa": "【オピニオン】教職員組合を置き去りにした「青い波」の選挙",
+          "summaryJa": [
+            "11月の選挙では民主党が顕著な成果を上げました。",
+            "テキサス州で民主党優勢となり、メイン州からマリファナ関連地域まで印象的な勝利を収めました。",
+            "教職員組合の動向とは異なる視点から選挙結果を論じています。"
+          ]
+        },
+        {
+          "title": "Report: $2 billion required to meet childcare needs for Detroit kids under 5",
+          "source": "Chalkbeat",
+          "publishedAt": "2026-12-16T13:00:00Z",
+          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
+          "link": "https://www.chalkbeat.org/detroit/2026/12/16/detroit-early-childcare-struggles-to-meet-needs-of-kids/",
+          "translationStatus": "translated",
+          "titleJa": "デトロイトの5歳未満児の保育ニーズを満たすには20億ドルが必要との報告",
+          "summaryJa": [
+            "デトロイトの幼児保育に関する新しい報告書が公開されました。",
+            "5歳未満の子供たちの保育ニーズに対応するため多額の資金が求められています。",
+            "必要な総額は20億ドルにのぼるとされています。"
+          ]
+        },
+        {
+          "title": "The Jealousy List: 21 Education Stories We Admired Most in 2026",
+          "source": "The 74",
+          "publishedAt": "2026-12-16T11:30:00Z",
+          "excerpt": "While the media industry faced intense scrutiny and outside pressures in 2026, it did not stop our colleagues at other news outlets from pr...",
+          "link": "https://www.the74million.org/article/the-jealousy-list-21-stories-we-admired-most-in-2026/",
+          "translationStatus": "translated",
+          "titleJa": "嫉妬リスト：2026年に最も称賛された21の教育ニュース",
+          "summaryJa": [
+            "2026年はメディア業界にとって厳しい試練や外部からのプレッシャーがある年でした。",
+            "しかし、他の報道機関の同僚たちは優れた報道を続けました。",
+            "他社が手掛けた最も称賛すべき21の教育関連記事を振り返っています。"
+          ]
+        },
+        {
           "title": "Turning back the clock on screens in school",
           "source": "The Hechinger Report",
           "publishedAt": "2026-12-16T06:00:00Z",
           "excerpt": "EIGHTY FOUR, Penn. — For years, the educators in western Pennsylvania’s Canon-McMillan school district embraced educational technology as i...",
           "link": "https://hechingerreport.org/turning-back-the-clock-on-screens-in-school/",
           "translationStatus": "translated",
-          "titleJa": "学校におけるスクリーンの利用見直しが進む",
+          "titleJa": "学校におけるスクールスクリーンタイムの時計の針を巻き戻す動き",
           "summaryJa": [
-            "ペンシルベニア州のキャノン・マクミラン学区では、長年教育技術を取り入れてきた。",
-            "しかし、近年の動向として学校内でのスクリーン利用を見直す動きが出ている。",
-            "教育現場におけるデジタル機器の活用方法再考が進んでいる。"
+            "ペンシルベニア州西部キャノン・マクミラン学区の教育者たちは長年教育技術を受け入れてきました。",
+            "しかし現在、学校でのスクリーン使用のあり方を見直す動きが出ています。",
+            "デジタル機器の導入から従来の方法へ回帰する試みが注目されています。"
           ]
         },
         {
-          "title": "More algebra, 256 specialty schools: Mamdani to unveil vision for NYC public schools",
+          "title": "More algebra, 256 special programs: Mamdani to unveil vision for NYC public schools",
           "source": "Chalkbeat",
           "publishedAt": "2026-12-16T04:06:14Z",
           "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
           "link": "https://www.chalkbeat.org/newyork/2026/12/16/mamdani-nyc-schools-plan-expands-algebra-and-curriculum-mandates/",
           "translationStatus": "translated",
-          "titleJa": "ニューヨーク市公立学校のビジョンを発表へ、代数教育の強化や専門学校の設置を計画",
+          "titleJa": "代数の増加と256の特別プログラム：マンダニ氏がNYC公立学校のビジョンを発表",
           "summaryJa": [
-            "ニューヨーク市の公立学校に向けた新たな教育ビジョンが発表される予定である。",
-            "代数教育の拡充や多数の専門学校の設立などが計画に盛り込まれている。",
-            "今後の市の教育政策の方向性として注目を集めている。"
+            "ニューヨーク市の公立学校に向けた新たな教育ビジョンが取り上げられています。",
+            "数学教育の充実や多様な特別プログラムの導入が計画されています。",
+            "検索エンジンの変化の中でも質の高い教育報道の重要性が指摘されています。"
           ]
         },
         {
@@ -444,109 +542,11 @@
           "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
           "link": "https://www.chalkbeat.org/2026/12/16/alpha-school-linked-leaders-tap-federal-scholarship-tax-credits/",
           "translationStatus": "translated",
-          "titleJa": "AIを活用したアルファ・スクールの指導者らがトランプ前大統領支援の教育税額控除を活用した拡大を計画",
+          "titleJa": "AIを活用したアルファ・スクール関連の指導者らがトランプ支持の教育税額控除を利用し拡大を計画",
           "summaryJa": [
-            "AIを活用したアルファ・スクールに関連する指導者らが計画を進めている。",
-            "トランプ前大統領が支持する教育税額控除を利用した事業拡大が視野に入れられている。",
-            "今後の動向や教育分野への影響に関心が寄せられている。"
-          ]
-        },
-        {
-          "title": "Colorado’s early childhood chief to retire, setting stage for new department leadership",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-16T00:43:08Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/colorado/2026/12/16/lisa-roy-early-childhood-department-chief-to-retire/",
-          "translationStatus": "translated",
-          "titleJa": "コロラド州の幼児教育責任者が退任へ、新体制へ移行へ",
-          "summaryJa": [
-            "コロラド州の幼児教育部門のトップが退任する予定であることが報じられた。",
-            "この退任により、同部門の新たなリーダーシップ体制の構築が進められる。",
-            "今後の組織運営や幼児教育政策への影響が注目されている。"
-          ]
-        },
-        {
-          "title": "Newark parents talk attendance, mental health, and disability services at school board roundtable",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-15T23:13:14Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/newark/2026/12/15/school-board-hosts-parent-roundtable-in-north-ward/",
-          "translationStatus": "translated",
-          "titleJa": "ニューアークの保護者が学校理事会の円卓会議で出席率やメンタルヘルス、障害児支援について議論",
-          "summaryJa": [
-            "ニューアークの保護者らが学校理事会の円卓会議に参加した。",
-            "会議では生徒の出席率やメンタルヘルスの問題が取り上げられた。",
-            "さらに障害児支援サービスについても意見が交わされた。"
-          ]
-        },
-        {
-          "title": "As Countdown to New Tax Credit Continues, Questions Remain",
-          "source": "The 74",
-          "publishedAt": "2026-12-15T21:57:50Z",
-          "excerpt": "The new Federal Scholarship Tax Credit launches in just 16 days, but that didn’t stop supporters and opponents from spending the past two d...",
-          "link": "https://www.the74million.org/article/as-countdown-to-new-tax-credit-continues-questions-remain/",
-          "translationStatus": "translated",
-          "titleJa": "新税額控除の導入迫る中、疑問の声や議論が継続",
-          "summaryJa": [
-            "新しい連邦奨学金税額控除制度の開始まで残り16日となった。",
-            "制度の開始が迫る中でも、支持派と反対派の間で議論が続けられている。",
-            "制度の仕組みや影響に関して依然として多くの疑問が残されている。"
-          ]
-        },
-        {
-          "title": "Meet Chicago’s first fully elected school board: Join Chalkbeat for an in-person event on Jan. 12",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-15T21:20:24Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/chicago/2026/12/15/meet-chicagos-new-school-board-event/",
-          "translationStatus": "translated",
-          "titleJa": "シカゴ初の完全公選制学校ボードが誕生、1月12日にイベント開催",
-          "summaryJa": [
-            "シカゴにおいて初めてとなる完全公選制の学校ボードが発足した。",
-            "これを記念して、チャークビートが1月12日に対面式イベントの参加を呼びかけている。",
-            "新体制の学校ボードに対する市民の関心が高まっている。"
-          ]
-        },
-        {
-          "title": "IPS is closing schools to help eliminate a $20 million deficit. But how else will it cut costs?",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-15T20:48:52Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/indiana/2026/12/15/ips-looks-to-charter-schools-to-trim-budget-deficit-after-school-closures/",
-          "translationStatus": "translated",
-          "titleJa": "IPSが2000万ドルの赤字解消へ向け学校閉鎖を実施、その他のコスト削減策とは",
-          "summaryJa": [
-            "IPSは2000万ドルの赤字を解消するため、学校の閉鎖を進めている。",
-            "財政赤字を削減するため、学校閉鎖以外のコスト削減策も検討されている。",
-            "財政健全化に向けた具体的な取り組みに注目が集まっている。"
-          ]
-        },
-        {
-          "title": "Shapiro embraces Trump-backed tax credit scholarship program, pledges support for public schools",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-15T20:11:15Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/philadelphia/2026/12/15/shapiro-opts-pennsylvania-in-to-trump-backed-federal-tax-credit-scholarship/",
-          "translationStatus": "translated",
-          "titleJa": "シャピロ知事がトランプ支持の税額控除奨学金プログラムを歓迎し、公立学校への支援を表明",
-          "summaryJa": [
-            "シャピロ知事がトランプ前大統領が支持する税額控除奨学金プログラムを受け入れた。",
-            "同時に、公立学校に対する継続的な支援を行う方針を誓約している。",
-            "今後の州の教育政策におけるバランスの取り方が注目されている。"
-          ]
-        },
-        {
-          "title": "Philadelphia’s school funding uncertainty hangs over Mayor Cherelle Parker’s State of the City address",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-15T19:48:07Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/philadelphia/2026/12/15/cherelle-parker-pledges-school-funding-fix-at-state-of-the-city-address/",
-          "translationStatus": "translated",
-          "titleJa": "フィラデルフィアの学校資金の不確実性がパーカー市長の施政方針演説の影に",
-          "summaryJa": [
-            "フィラデルフィア市における学校資金の先行き不透明感が問題となっている。",
-            "この資金に関する懸念事項が、シェレル・パーカー市長の施政方針演説に影を落としている。",
-            "市の財政および教育予算の行方が課題となっている。"
+            "AIを活用した先進的な取り組みを行うスクールの関係者が動いています。",
+            "トランプ前大統領が支持する教育税額控除の仕組みを活用する計画です。",
+            "学校の規模拡大や新たな展開に向けて動き出していることが伝えられています。"
           ]
         }
       ]
@@ -564,6 +564,12 @@
       "source": "VentureBeat AI",
       "url": "https://venturebeat.com/category/ai/feed/",
       "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "教育ニュース",
+      "source": "Inside Higher Ed",
+      "url": "https://www.insidehighered.com/rss.xml",
+      "error": "undefined entity: line 153, column 142"
     }
   ],
   "translation": {
@@ -573,19 +579,6 @@
     "limitPerCategory": 10,
     "delaySeconds": 70,
     "translatedItems": 20,
-    "failedBatches": [
-      {
-        "category": "世界ニュース",
-        "start": 0,
-        "count": 10,
-        "error": "Expecting property name enclosed in double quotes: line 3 column 5 (char 20)"
-      },
-      {
-        "category": "AIニュース",
-        "start": 0,
-        "count": 10,
-        "error": "HTTP Error 503: Service Unavailable"
-      }
-    ]
+    "failedBatches": []
   }
 }
