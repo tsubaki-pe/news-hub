@@ -1,89 +1,149 @@
 {
-  "generatedAt": "2026-12-20T15:18:15.080878Z",
+  "generatedAt": "2026-12-21T00:27:03.246940Z",
   "categories": [
     {
       "id": "world",
       "name": "世界ニュース",
       "items": [
         {
-          "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+          "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-20T15:03:17Z",
-          "excerpt": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-21T00:10:26Z",
+          "excerpt": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+          "link": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "マハミド・アラブ人がニジェールからナイジェェリアへ逃れる理由",
+          "summaryJa": [
+            "ナイジェリア北東部に身を寄せている家族が証言した。",
+            "彼らは自宅や生計を捨てざるを得なかったと述べている。",
+            "ニジェールからナイジェリアへの避難が続いている。"
+          ]
         },
         {
-          "title": "Explosion near Tehran kills two in suspected assassination",
+          "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-20T14:58:40Z",
-          "excerpt": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
-          "link": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-21T00:00:00Z",
+          "excerpt": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "イランの対立：アラグチ外相、米国の制裁にも「イラン人はひざまずかない」と発言",
+          "summaryJa": [
+            "イランの最高外交官が米国による制裁について言及した。",
+            "イラン人は決してひざまずくことはないと強調している。",
+            "ホルムズ海峡ではさらに2隻のタンカーが地雷に触れて火災が発生したとの情報がある。"
+          ]
         },
         {
-          "title": "Nine Months of Lies",
+          "title": "Students narrowly escape university fire in Hama, Syria",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-20T14:51:39Z",
-          "excerpt": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.",
-          "link": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-20T23:46:22Z",
+          "excerpt": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "シリア・ハマの大学火災、学生らが奇跡的に脱出",
+          "summaryJa": [
+            "シリアのハマにある大学の寮で火災が発生した。",
+            "学生らが避難する際の混乱した様子が動画に捉えられている。",
+            "学生らは間一髪で火災から逃れることに成功した。"
+          ]
+        },
+        {
+          "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-20T23:32:15Z",
+          "excerpt": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "ヒズボラ支持者の抗議デモで銃撃死亡事件、レバノン首相が反応",
+          "summaryJa": [
+            "レバノンの首都ベイルートでヒズボラ支持者に対し発砲があった。",
+            "この事件により銃撃死亡者が発生した。",
+            "ナワフ・サラム首相は国民の団結を呼びかけた。"
+          ]
+        },
+        {
+          "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-20T23:31:06Z",
+          "excerpt": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
+          "link": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "ルラ大統領、側近のアウド・ファレイロ氏をブラジルの次期外相に指名",
+          "summaryJa": [
+            "再選されたブラジルのルラ大統領が新体制の組閣を進めている。",
+            "近しい側近であるアウド・ファレイロ氏を次期外相に指名した。",
+            "同時に現職閣僚である他の3名の閣僚人事も発表された。"
+          ]
+        },
+        {
+          "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-20T22:28:58Z",
+          "excerpt": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+          "link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "インドの炭鉱爆発、救助活動が最終局面に入る中で死者50人に増加",
+          "summaryJa": [
+            "西ベンガル州の炭鉱で爆発事故が発生して以来、1週間が経過した。",
+            "救助活動が最終局面を迎える中、死者数は50人に達した。",
+            "当局は行方不明者の家族に対し、最悪の事態に備えるよう求めている。"
+          ]
+        },
+        {
+          "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+          "source": "NPR World",
+          "publishedAt": "2026-12-20T22:28:46Z",
+          "excerpt": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details t...",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+          "translationStatus": "translated",
+          "titleJa": "ハイチで飢餓と子どもの栄養失調が悪化、支援関係者が警告",
+          "summaryJa": [
+            "ハイチ国内の人道状況が深刻化している。",
+            "国際救助委員会（IRC）の副ディレクターが状況の詳細を語った。",
+            "飢餓と子どもの栄養失調が悪化していると専門家が警告している。"
+          ]
         },
         {
           "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
           "source": "BBC News",
-          "publishedAt": "2026-12-20T14:42:11Z",
+          "publishedAt": "2026-12-20T22:19:15Z",
           "excerpt": "Services across the bridge have been suspended as officials inspect the structure for damage.",
           "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "ウクライナ、クリミア大橋への新たな攻撃で鉄道交通が停止したと発表",
+          "summaryJa": [
+            "プーチン大統領の象徴であるクリミア大橋が再び攻撃を受けた。",
+            "この影響により橋を通る鉄道サービスが一時停止した。",
+            "関係当局が構造物の損傷状況の確認を進めている。"
+          ]
         },
         {
-          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "source": "BBC News",
-          "publishedAt": "2026-12-20T14:38:23Z",
-          "excerpt": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-          "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-          "source": "NPR World",
-          "publishedAt": "2026-12-20T14:12:40Z",
-          "excerpt": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas cel...",
-          "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Fire kills furniture factory workers in India",
+          "title": "What will the end of the UN mission in Lebanon mean?",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-20T14:04:24Z",
-          "excerpt": "Fire kills furniture factory workers in India",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-20T21:16:55Z",
+          "excerpt": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "レバノンにおける国連ミッションの終了が意味するものとは",
+          "summaryJa": [
+            "国連の平和維持部隊が段階的にレバノンから撤退する予定である。",
+            "一方で、シリアにおける国連ミッションの任期は延長された。",
+            "レバノン撤退が地域の安定に与える影響に関心が集まっている。"
+          ]
         },
         {
-          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-          "source": "NPR World",
-          "publishedAt": "2026-12-20T13:41:34Z",
-          "excerpt": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Be...",
-          "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "US border security chief vows to ramp up ICE arrests next year",
+          "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-20T13:35:36Z",
-          "excerpt": "US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Arsenal vs Manchester United LIVE: Premier League",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-20T13:24:25Z",
-          "excerpt": "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
-          "link": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-20T20:47:08Z",
+          "excerpt": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "エルサレムのラテン総主教、紛争下のガザでクリスマス前のミサを主導",
+          "summaryJa": [
+            "エルサレムのラテン総主教であるピッツァバッラ枢機卿がガザを訪れた。",
+            "紛争が続く緊密な状況の中で、クリスマス前のミサを主導した。",
+            "ガザ地区の住民に向けた宗教的な儀式が執り行われた。"
+          ]
         }
       ]
     },
@@ -92,84 +152,132 @@
       "name": "日本ニュース",
       "items": [
         {
-          "title": "京浜東北根岸線で人身事故 運転再開(レスキューナウニュース)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-20T14:40:00Z",
-          "excerpt": "田町駅で発生した人身事故の影響で、京浜東北根岸線は大船方面行の運転を見合わせていましたが、23:31頃、運転を再開しました。なお、ダイヤが乱れています。",
-          "link": "https://news.yahoo.co.jp/articles/c4960de868cc43af99a417c6140fb23d2d2103f9?source=rss",
+          "title": "Ukraine attacks key Crimean bridge for second time in days",
+          "source": "The Japan Times",
+          "publishedAt": "2026-12-21T00:24:00Z",
+          "excerpt": "The bridge across the Kerch Strait is seen as a symbol of Russia's control over Crimea, the Ukrainian peninsula it annexed in 2014.",
+          "link": "https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/",
           "translationStatus": "failed"
         },
         {
-          "title": "佐賀知事選、投票率は50.63％(共同通信)",
+          "title": "関東各地で初雪・積雪 東京は真冬並みの寒さに 路面凍結に注意(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-20T14:23:51Z",
-          "excerpt": "佐賀県選挙管理委員会によると、20日投開票の知事選の投票率は50.63％で、前回選を17.35ポイント上回った。",
-          "link": "https://news.yahoo.co.jp/articles/d4065feee0289028c3f256a9886c2bd686dfa82f?source=rss",
+          "publishedAt": "2026-12-21T00:18:16Z",
+          "excerpt": "20日は東京など関東各地で初雪を観測。東京では、平年より14日、昨シーズンより13日早い初雪となりました。【映像】関東各地で初雪・積雪（各地の様子） 21日朝は、多摩地方や群馬県、栃木県の内陸部や山沿",
+          "link": "https://news.yahoo.co.jp/articles/bec3f429f5c93c504d8a0bfca278be1c4d7b5617?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "関東各地で初雪・積雪を観測、東京は真冬の寒さに",
+          "summaryJa": [
+            "20日は東京など関東各地で初雪が観測され、東京では平年より14日、昨年より13日早い初雪となった。",
+            "21日朝にかけて、多摩地方や群馬県、栃木県の内陸部や山沿いを中心に積雪がみられた。",
+            "真冬並みの寒さとなったため、路面の凍結などに注意が必要となっている。"
+          ]
+        },
+        {
+          "title": "【近畿の天気】21日（月）朝 大阪は晴れ時々曇り 最高気温はきのう20日と同じくらいのところが多い予想(読売テレビ)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2026-12-21T00:18:01Z",
+          "excerpt": "12月21日（月）近畿地方の天気です。詳しくは天気動画をご覧ください。",
+          "link": "https://news.yahoo.co.jp/articles/c73382d47e2864785ee9cfd8fbe1ce113244cc84?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "【近畿の天気】21日朝は大阪で晴れ時々曇り、気温は前日並みの予想",
+          "summaryJa": [
+            "12月21日朝の近畿地方の天気に関する情報が伝えられている。",
+            "大阪では晴れ時々曇りとなる見込みである。",
+            "最高気温は前日20日と同じくらいのところが多いと予想されている。"
+          ]
+        },
+        {
+          "title": "山陽新幹線、見合わせ区間の運転を再開 小倉―博多間の上下線(産経新聞)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2026-12-21T00:09:59Z",
+          "excerpt": "信号設備の不具合で21日始発から小倉―博多の上下線で運転を見合わせていた山陽新幹線は午前8時半ごろ、運転を再開した。JR西日本によると、夜間保守作業中に列車が通る線路の方向を切り替える信号設備に不具合",
+          "link": "https://news.yahoo.co.jp/articles/90e02e6d3f1dc0ebc8870de8dc2156cd0c5187e3?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "山陽新幹線、小倉―博多間の上下線で運転再開",
+          "summaryJa": [
+            "信号設備の不具合により、21日の始発から小倉―博多間の上下線で運転が見合わせとなった。",
+            "JR西日本によると、夜間保守作業中の信号設備の切り替えに不具合が生じたことが原因とされる。",
+            "現地での調査を経て、同日午前8時計半ごろに運転が再開された。"
+          ]
+        },
+        {
+          "title": "大切な情報は、どう届く？ 小泉防衛大臣への報告から考える「文民統制」(Yahoo!ニュース オリジナル THE PAGE)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2026-12-21T00:00:04Z",
+          "excerpt": "自衛隊員が亡くなった問題をめぐり、防衛省の中でどのような報告が行われ、小泉防衛大臣に何が伝わっていたのかが注目されています。報道では、格闘技などを伴うイベントへの参加を含む経緯も伝えられています。小泉",
+          "link": "https://news.yahoo.co.jp/articles/1bb3fa7b6aedf6b8b09c13bb8d176c2ee3c5f2ba?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "大切な情報は、どう届く？ 小泉防衛大臣への報告から考える文民統制",
+          "summaryJa": [
+            "自衛隊員が亡くなった問題をめぐり、防衛省内での報告のあり方が注目を集めている。",
+            "小泉防衛大臣に対してどのような情報が伝えられていたのかが議論されている。",
+            "報道では格闘技を含むイベントへの参加経緯なども伝えられている。"
+          ]
+        },
+        {
+          "title": "山陽新幹線、見合わせ区間の運転を再開(共同通信)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2026-12-20T23:53:45Z",
+          "excerpt": "JR西日本によると、信号設備の不具合で21日始発から小倉―博多の上下線で運転を見合わせていた山陽新幹線は午前8時半ごろ、運転を再開した。",
+          "link": "https://news.yahoo.co.jp/articles/8069c8e20fce5e5bc2312405ed3bcfccc3497f43?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "山陽新幹線が運転再開、小倉―博多間で一時見合わせ",
+          "summaryJa": [
+            "JR西日本は、信号設備の不具合で始発から見合わせていた山陽新幹線の運転を再開した。",
+            "対象となっていたのは小倉―博多間の上下線である。",
+            "午前8時半ごろに運転が再開されたことが確認されている。"
+          ]
+        },
+        {
+          "title": "【速報】関東甲信地方、警報級大雪の恐れ低くなる 各地で降った雪の量は? 30センチ以上の地点も(京都新聞)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2026-12-20T23:51:18Z",
+          "excerpt": "気象庁は21日朝、大雪に関する関東甲信地方の情報を発表し、関東甲信地方では警報級の大雪の可能性は低くなったとした。21日は雪や雨が続くが、天候は回復傾向という。【一覧表】今回の大雪、通行止めになった高",
+          "link": "https://news.yahoo.co.jp/articles/e0038e2c8701929761eace62fde5e72ef7cf32ba?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "関東甲信の警報級大雪の恐れ低くなる、各地の降雪量",
+          "summaryJa": [
+            "気象庁は21日朝、関東甲信地方の大雪に関する情報を発表した。",
+            "同地方における警報級の大雪となる可能性は低くなったとしている。",
+            "雪や雨は続くものの天候は回復傾向にあり、30センチ以上の降雪を記録した地点もあった。"
+          ]
+        },
+        {
+          "title": "How LiSA became the voice of anime music — and a Grammy nominee",
+          "source": "The Japan Times",
+          "publishedAt": "2026-12-20T23:31:00Z",
+          "excerpt": "After 15 years of anime anthems, the Japanese pop star is now headed to music's biggest stage.",
+          "link": "https://www.japantimes.co.jp/culture/2026/12/21/music/lisa-anime-singer-anison/",
           "translationStatus": "failed"
         },
         {
-          "title": "【大雪】中央道・首都高速など6高速9区間、通行止め12時間以上続く 解除、21日早朝の見通し(京都新聞)",
+          "title": "スロパガンダ、ニュース回避……津田大介さんが選ぶ2027年以降の「メディア」を考えるために重要な10のキーワード(AERA DIGITAL)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-20T14:06:16Z",
-          "excerpt": "中日本高速道路（ネクスコ中日本）と首都高速道路は20日夜、大雪による予防的通行止めが続いている中央自動車道などについて、おおむね21日早朝に通行止めを解除する見通しだと発表した。20日午後10時現在、",
-          "link": "https://news.yahoo.co.jp/articles/e1f4018edb14ce77c0606a110f797f4385ab4c05?source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-20T23:30:37Z",
+          "excerpt": "AIが人間の知能を超える「シンギュラリティー」はSFの世界の話ではない。テクノロジーの進化は私たちの働き方や暮らしをどう変えるのか。ジャーナリストの津田大介さんに2027年以降の「メディア」を考えるた",
+          "link": "https://news.yahoo.co.jp/articles/b893fc5ce9b1b21f0e8bfcd1029aef6dcdfffed7?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "津田大介さんが選ぶ、2027年以降のメディアを考える10のキーワード",
+          "summaryJa": [
+            "AIが人間の知能を超えるシンギュラリティーが議論される中、テクノロジーの進化が働き方や暮らしに与える影響が注目されている。",
+            "ジャーナリストの津田大介さんが、2027年以降のメディアを考えるための重要なキーワードを提示している。",
+            "スロパガンダやニュース回避といった現代的な課題についても触れられている。"
+          ]
         },
         {
-          "title": "JR山手線外回りの運転再開 品川－大崎間の信号トラブルのため、約1時間半運転見合わせ(産経新聞)",
+          "title": "山陽新幹線、一時運転見合わせ 小倉―博多、信号不具合で(共同通信)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-20T13:47:03Z",
-          "excerpt": "品川－大崎間の信号が赤のまま切り替わらないトラブルのため運転を見合わせていたJR山手線外回りは20日午後10時6分、全線で再開した。約1時間半、原因確認のため運転を見合わせていた。",
-          "link": "https://news.yahoo.co.jp/articles/eb06183131feae9f9a8644f3bbb7e6d6ff9d2d5f?source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "京浜東北根岸線で人身事故 一部運転見合わせ(レスキューナウニュース)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-20T13:35:00Z",
-          "excerpt": "田町駅で発生した人身事故の影響で、京浜東北根岸線は大船方面行の運転を見合わせています。振替輸送を行っています。",
-          "link": "https://news.yahoo.co.jp/articles/6df61bc4091709b390637deacc00eadd5d13859c?source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "運転を見合わせていた山手線外回りが再開 JR東日本(テレビ朝日系（ANN）)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-20T13:25:35Z",
-          "excerpt": "運転を見合わせていた山手線の外回りが運転を再開しました。 JR東日本によりますと、山手線の外回りは20日午後8時半すぎ、品川駅と大崎駅の間での信号確認の影響で運転を見合わせました。 その後、確認作業が",
-          "link": "https://news.yahoo.co.jp/articles/e9c10f76acc41e2e87203e501f97db6c9a611a07?source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "佐賀県知事選、現職山口氏が4選 保守分裂、一騎打ちを制す(共同通信)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-20T13:12:31Z",
-          "excerpt": "任期満了に伴う佐賀県知事選は20日投開票の結果、現職山口祥義氏（61）が、一騎打ちで争った元自衛隊幹部の新人吉田ゆかり氏（52）＝維新、参政、保守推薦＝を破り4選を果たした。いずれも無所属。自民党県連",
-          "link": "https://news.yahoo.co.jp/articles/dc233ce816eae9e2df66b86600b25f6ca9c753b0?source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "佐賀県知事選で山口氏の4選確実(共同通信)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-20T13:05:21Z",
-          "excerpt": "佐賀県知事選は20日、現職山口祥義氏の4回目の当選が確実となった。",
-          "link": "https://news.yahoo.co.jp/articles/33a5b6b872f232fd787f1098a84bda78eae67e80?source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか(産経新聞)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-20T13:01:49Z",
-          "excerpt": "神戸・三宮のベトナム料理店で20日未明、包丁で男性を刺して殺害しようとしたとして、兵庫県警生田署は同日、殺人未遂の疑いでベトナム国籍の技能実習生、グエン・チュン・ハウ容疑者（24）＝神戸市長田区御蔵通",
-          "link": "https://news.yahoo.co.jp/articles/651d57de64fc1e3c5a675b6e8312ccfcd491c919?source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "立民が中道の政党交付金を引き継ぐなら…枝野幸男氏「属するつもりはない」 古巣を牽制(産経新聞)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-20T12:34:01Z",
-          "excerpt": "立憲民主党の創設者で、同党への復党を希望している無所属の枝野幸男前衆院議員は19日、さいたま市で開いた支持者との集会で、立民が中道改革連合の衆院選比例代表の得票に応じた政党交付金を引き継ぐことに反対し",
-          "link": "https://news.yahoo.co.jp/articles/1c0671daf9e51ab5bce709b5be55804e3d418fad?source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-20T23:27:46Z",
+          "excerpt": "山陽新幹線は21日、信号設備の不具合により、小倉―博多の上下線で始発から一時運転を見合わせた。現地係員が調査し、同日午前8時半ごろ、運転を再開した。 JR西日本によると、夜間保守作業中に列車の進路を切",
+          "link": "https://news.yahoo.co.jp/articles/e75e50d1759527f73e8f62b17782b52ea7e98f0c?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "山陽新幹線が小倉―博多間で一時見合わせ、信号不具合",
+          "summaryJa": [
+            "山陽新幹線は21日、信号設備の不具合により始発から一時運転を見合わせた。",
+            "JR西日本によると、夜間保守作業中に列車の進路を切り替える設備にトラブルが発生した。",
+            "係員による調査が行われ、同日午前8時半ごろに運転が再開された。"
+          ]
         }
       ]
     },
@@ -178,83 +286,83 @@
       "name": "投資ニュース",
       "items": [
         {
-          "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-20T15:01:00Z",
-          "excerpt": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
-          "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-20T14:59:00Z",
-          "excerpt": "All investors want for Christmas is to break even in December.",
-          "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
+          "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-20T14:30:01Z",
-          "excerpt": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their...",
-          "link": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+          "publishedAt": "2026-12-20T23:45:53Z",
+          "excerpt": "There are meaningless technical indicators, and there are meaningful ones.",
+          "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
           "translationStatus": "failed"
         },
         {
-          "title": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
+          "title": "SpaceX aborts Starship test flight due to fuel leak",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-20T14:00:01Z",
-          "excerpt": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need.",
-          "link": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+          "publishedAt": "2026-12-20T22:39:30Z",
+          "excerpt": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+          "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
           "translationStatus": "failed"
         },
         {
-          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-20T14:00:00Z",
-          "excerpt": "“I cannot get my head around spending.”",
-          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-20T20:06:14Z",
+          "excerpt": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+          "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-20T19:30:58Z",
+          "excerpt": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+          "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-20T18:18:35Z",
+          "excerpt": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+          "link": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-20T18:18:29Z",
+          "excerpt": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460...",
+          "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
           "translationStatus": "failed"
         },
         {
           "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-20T13:30:00Z",
-          "excerpt": "“I’m referring to banks and other institutions being cyber attacked.”",
+          "publishedAt": "2026-12-20T17:05:00Z",
+          "excerpt": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
           "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
           "translationStatus": "failed"
         },
         {
-          "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-20T13:26:34Z",
-          "excerpt": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
-          "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-20T16:45:00Z",
+          "excerpt": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+          "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
           "translationStatus": "failed"
         },
         {
-          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+          "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-20T13:08:38Z",
-          "excerpt": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-          "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+          "publishedAt": "2026-12-20T16:30:02Z",
+          "excerpt": "When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find...",
+          "link": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
           "translationStatus": "failed"
         },
         {
-          "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-20T13:04:02Z",
-          "excerpt": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psy...",
-          "link": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Running shoes are booming. Wall Street isn't sold",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-20T13:00:01Z",
-          "excerpt": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this ye...",
-          "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+          "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-20T15:01:00Z",
+          "excerpt": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+          "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
           "translationStatus": "failed"
         }
       ]
@@ -264,19 +372,51 @@
       "name": "AIニュース",
       "items": [
         {
+          "title": "The year AI got better, and the backlash got worse",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-20T23:34:02Z",
+          "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we co...",
+          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-20T21:48:42Z",
+          "excerpt": "\"If it replaces human creativity, then there's a problem.\"",
+          "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "US Senate passes new chip export controls",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-20T21:05:06Z",
+          "excerpt": "The House could take up the bill on Monday.",
+          "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-20T17:26:34Z",
+          "excerpt": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+          "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-20T16:10:00Z",
+          "excerpt": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokb...",
+          "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+          "translationStatus": "failed"
+        },
+        {
           "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
           "source": "The Verge AI",
           "publishedAt": "2026-12-20T11:59:15Z",
           "excerpt": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best...",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "The year AI got better, and the backlash got worse",
-          "source": "The Verge AI",
-          "publishedAt": "2026-12-20T00:06:08Z",
-          "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we co...",
-          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
           "translationStatus": "failed"
         },
         {
@@ -310,38 +450,6 @@
           "excerpt": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto V...",
           "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
           "translationStatus": "failed"
-        },
-        {
-          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-18T23:43:27Z",
-          "excerpt": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity d...",
-          "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "ChatGPT’s Skydive voice control is now on Windows",
-          "source": "The Verge AI",
-          "publishedAt": "2026-12-18T23:04:08Z",
-          "excerpt": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop...",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-          "source": "The Verge AI",
-          "publishedAt": "2026-12-18T22:37:33Z",
-          "excerpt": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particu...",
-          "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-18T22:19:44Z",
-          "excerpt": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-          "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-          "translationStatus": "failed"
         }
       ]
     },
@@ -350,17 +458,45 @@
       "name": "教育ニュース",
       "items": [
         {
+          "title": "Charter School Accused of Misspending $180M Approved to Expand",
+          "source": "The 74",
+          "publishedAt": "2026-12-20T17:30:00Z",
+          "excerpt": "This story was originally published by CalMatters. Sign up for their newsletters. A Sacramento charter school the state says misspent $180...",
+          "link": "https://www.the74million.org/article/charter-school-accused-of-misspending-180m-approved-to-expand/",
+          "translationStatus": "translated",
+          "titleJa": "巨額の資金不正使用を指摘されたサクラメントのチャータースクール、拡大が承認される",
+          "summaryJa": [
+            "州政府から1億8000万ドルの不正使用を指摘されていたサクラメントのチャータースクールに関する報道。",
+            "この記事はCalMattersによって最初に公開され、ニュースレターへの登録が案内されている。",
+            "不正使用の指摘にもかかわらず、学校の拡大が承認された経緯が伝えられている。"
+          ]
+        },
+        {
+          "title": "College Sports Overhaul Passes Congress, Ushering in New Era",
+          "source": "Inside Higher Ed",
+          "publishedAt": "2026-12-20T17:23:00Z",
+          "excerpt": "College Sports Overhaul Passes Congress, Ushering in New Era Katherine Knott Sun, 12/20/2026 - 12:23 PM Byline(s) Katherine Knott",
+          "link": "https://www.insidehighered.com/news/quick-takes/2026/12/20/after-years-lobbying-congress-passes-sports-overhaul",
+          "translationStatus": "translated",
+          "titleJa": "大学スポーツの抜本的改革案が議会を通過し、新時代へ突入",
+          "summaryJa": [
+            "大学スポーツの大幅な改革案が連邦議会を通過したことが報じられた。",
+            "この法案の成立により、大学スポーツは新たな時代を迎えることになる。",
+            "カトリーヌ・ノート氏によって執筆された記事。"
+          ]
+        },
+        {
           "title": "Opinion: Should New York State Schools Have Mandatory Recess? NYC Parents Weigh In",
           "source": "The 74",
           "publishedAt": "2026-12-20T11:30:00Z",
           "excerpt": "When the New York State Senate and Assembly reconvene Jan. 6, they’ll have the option of reintroducing a pair of bills that would mandate a...",
           "link": "https://www.the74million.org/article/should-new-york-state-schools-have-mandatory-recess-nyc-parents-weigh-in/",
           "translationStatus": "translated",
-          "titleJa": "ニューヨーク州の学校で義務的な休憩時間は必要か、保護者らが意見を表明",
+          "titleJa": "ニューヨーク州の学校で義務的な休憩時間を設けるべきか、保護者らが意見を表明",
           "summaryJa": [
-            "ニューヨーク州議会の再開に伴い、休憩時間を義務付ける法案が再び提出される可能性がある。",
-            "ニューヨーク市の保護者らの間で、学校における休憩時間の義務化についての議論が交わされている。",
-            "子どもたちの学校生活や健康面に関する関心の高まりが背景にある。"
+            "ニューヨーク州上院と下院が1月6日に再召集される予定となっている。",
+            "学校での休憩時間を義務付ける2つの法案が再提出される可能性がある。",
+            "ニューヨーク市の保護者たちが、この義務化について議論を行っている。"
           ]
         },
         {
@@ -370,11 +506,11 @@
           "excerpt": "Alexa Haines was not thinking about measles when she and her husband drove their four-month-old baby from their home in Virginia to see fam...",
           "link": "https://www.the74million.org/article/holiday-travel-includes-a-new-nightmare-for-moms-measles/",
           "translationStatus": "translated",
-          "titleJa": "休暇中の旅行で母親たちを襲う新たな悪夢：はしかの脅威",
+          "titleJa": "ホリデーシーズンの旅行で母親たちを襲う新たな悪夢：はしか",
           "summaryJa": [
-            "家族を訪ねるための移動中に、はしかの感染に対する懸念が生じている。",
-            "乳幼児を持つ親にとって、感染症のリスクは新たな心配の種となっている。",
-            "詳細な状況や対応については今後の注意が必要である。"
+            "バージニア州の自宅から家族を訪ねるため、夫婦が生後4か月の赤ちゃんと車で移動した。",
+            "母親のアレクサ・ヘインズさんは旅行中、はしかについて全く考えていなかった。",
+            "休暇中の移動において、はしかの感染が新たな脅威として母親たちの懸念となっている。"
           ]
         },
         {
@@ -384,11 +520,11 @@
           "excerpt": "On a recent morning at Daniel Webster Elementary in Pasadena, Vanessa Palomino walked into her prekindergarten classroom carrying a shaker...",
           "link": "https://www.the74million.org/zero2eight/at-pasadena-unified-tk-students-wiggle-it-out-in-new-music-program/",
           "translationStatus": "translated",
-          "titleJa": "パサデナ統合学区、新音楽プログラムでトランジショナルキンダーガートの園児が活動",
+          "titleJa": "パサデナ統一学区、新しい音楽プログラムで幼児が音楽に合わせて身体を動かす",
           "summaryJa": [
-            "パサデナのダニエル・ウェブスター小学校のプレ幼稚園クラスで新しい音楽プログラムが実施された。",
-            "シェーカーなどの楽器を使い、子どもたちが音楽に合わせて体を動かしている。",
-            "早期教育における音楽を通じた体験学習が注目されている。"
+            "パサデナのダニエル・ウェブスター小学校での取り組みが紹介されている。",
+            "ヴァネッサ・パロミノ氏がシェイカーを持ってプレKの教室に入った。",
+            "新しい音楽プログラムを通じて、幼児たちが楽しく活動している様子が伝えられている。"
           ]
         },
         {
@@ -398,11 +534,11 @@
           "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
           "link": "https://www.chalkbeat.org/colorado/2026/12/19/colorado-budget-forecast-taking-shape-after-amendment-87-proposition-nn/",
           "translationStatus": "translated",
-          "titleJa": "コロラド州のK-12教育資金増額、修正案や提案の行方は依然として不透明",
+          "titleJa": "コロラド州の小中高校への資金増額、修正第87条と提案NNを巡り依然として不透明",
           "summaryJa": [
-            "コロラド州における幼稚園から高校までの学校資金の増額について不確実性が続いている。",
-            "修正案87および提案NNに関連する資金調達の見通しが議論されている。",
-            "教育報道の継続的な重要性が指摘されている。"
+            "検索エンジンの変化によりニュースの表示方法が変わっていることが言及されている。",
+            "Chalkbeatによる教育関連の報道の重要性が強調されている。イコライザーとしての役割も触れられている。",
+            "コロラド州におけるK-12教育への資金増額の行方が不透明な状況にある。"
           ]
         },
         {
@@ -414,9 +550,9 @@
           "translationStatus": "translated",
           "titleJa": "デンバー学校理事会、4年間の学校閉鎖モラトリアムを撤回",
           "summaryJa": [
-            "デンバーの学校理事会が、これまで維持されていた4年間の学校閉鎖に対するモラトリアムを撤回した。",
-            "今後の学校運営や統合計画に影響を与える可能性がある。",
-            "地域社会や保護者の間での議論が続いている。"
+            "検索エンジンによるニュース表示の変化に関する言及がある。",
+            "Chalkbeatの教育報道を維持する重要性が読者に呼びかけられている。",
+            "デンバーの学校理事会が、これまで設定されていた4年間の学校閉鎖モラトリアムを撤回した。"
           ]
         },
         {
@@ -426,11 +562,11 @@
           "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
           "link": "https://www.chalkbeat.org/tennessee/2026/12/18/which-schools-are-high-low-reward-performers/",
           "translationStatus": "translated",
-          "titleJa": "テネシー州の学校、上位または下位の評価を受けたのはどこか",
+          "titleJa": "テネシー州のあなたの学校は、上位または下位のどのグループに属するか？",
           "summaryJa": [
-            "テネシー州内の学校の業績評価やランキングに関する情報が注目を集めている。",
-            "州内のどの学校が上位または下位に位置しているかが取り上げられている。",
-            "教育成果の評価基準や結果に関心が寄せられている。"
+            "検索エンジンがニュースの閲覧方法を変えている現状に触れられている。",
+            "Chalkbeatによる価値ある教育報道の継続が呼びかけられている。",
+            "テネシー州内の学校のパフォーマンス評価に関する情報提供が行われている。"
           ]
         },
         {
@@ -442,9 +578,9 @@
           "translationStatus": "translated",
           "titleJa": "コロラド州の学区、連邦の英語学習者向け資金を教員の大学院授業料に流用",
           "summaryJa": [
-            "デンバーのチェリー・クリーク学区が、連邦の英語学習者向け資金約27万ドルを教員の大学院費用に充てていたことが判明した。",
-            "同学区では財政スキャンダルや上級管理職の辞任・解任が相次いでいる。",
-            "資金の不適切な使用について厳しい目が向けられている。"
+            "デンバーのチェリー・クリーク学区では財政スキャンダルが相次いでいる。",
+            "最高幹部の辞任や解任も発生している状況にある。",
+            "英語学習者のための連邦資金約27万ドルが、教員の大学院の費用に不正に充てられていた。"
           ]
         },
         {
@@ -454,39 +590,11 @@
           "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
           "link": "https://www.chalkbeat.org/newyork/2026/12/18/mamdani-cuts-nyc-school-budgets-as-enrollment-declines/",
           "translationStatus": "translated",
-          "titleJa": "児童生徒数の減少に伴い、マンダニ氏がニューヨーク市内の900校超で予算削減へ",
+          "titleJa": "マンダニ氏、児童数減少に伴いニューヨーク市の900校超で予算削減へ",
           "summaryJa": [
-            "児童生徒数の減少を理由に、ニューヨーク市内の900を超える学校で予算が削減される見通しである。",
-            "学校運営や教育現場への影響が懸念されている。",
-            "今後の詳細な予算配分や対応に関心が集まっている。"
-          ]
-        },
-        {
-          "title": "School closures and teacher cuts: How a budget shortfall hit students in Kentucky",
-          "source": "The Hechinger Report",
-          "publishedAt": "2026-12-18T20:22:00Z",
-          "excerpt": "This story was produced by Firsthand, a national student reporting initiative from The Bell, and reprinted with permission. Firsthand stori...",
-          "link": "https://hechingerreport.org/school-closures-and-teacher-cuts-how-a-budget-shortfall-hit-students-in-kentucky/",
-          "translationStatus": "translated",
-          "titleJa": "学校閉鎖と教員削減：ケンタッキー州の生徒たちを直撃した予算不足の実態",
-          "summaryJa": [
-            "ケンタッキー州において深刻な予算不足が発生し、学校閉鎖や教員の削減が行われた。",
-            "この財政的な打撃が現場の生徒たちの学びの環境に直接影響を与えている。",
-            "学生レポーティングの取り組みを通じてその実態が報じられている。"
-          ]
-        },
-        {
-          "title": "Leaders Tied to AI-Powered Alpha School Plan Expansion With Education Tax Credits",
-          "source": "The 74",
-          "publishedAt": "2026-12-18T19:30:00Z",
-          "excerpt": "Individuals linked to a chain of private schools touting AI-powered learning are quietly forming a multistate network of scholarship organi...",
-          "link": "https://www.the74million.org/article/leaders-linked-to-ai-powered-alpha-school-plan-expansion-using-education-tax-credits/",
-          "translationStatus": "translated",
-          "titleJa": "AIを活用した「アルファ・スクール」の指導者ら、教育税額控除を利用した学校拡大を計画",
-          "summaryJa": [
-            "AIを活用した学習を特徴とする私立学校グループの関連人物らが、複数州にわたる奨学金組織のネットワーク構築を進めている。",
-            "教育税額控除制度を利用した学校の拡大をひそかに計画している。",
-            "新しい形態の教育システムや資金調達手法に関心が集まっている。"
+            "検索エンジンのアルゴリズム変更がニュースの視認性に影響を与えていることが指摘されている。",
+            "Chalkbeatの教育報道へのアクセス維持が訴えられている。",
+            "ニューヨーク市において、生徒数の減少を理由に900校を超える学校で予算が削減される予定である。"
           ]
         }
       ]
@@ -512,14 +620,7 @@
     "enabled": true,
     "limitPerCategory": 10,
     "delaySeconds": 70,
-    "translatedItems": 10,
-    "failedBatches": [
-      {
-        "category": "AIニュース",
-        "start": 0,
-        "count": 10,
-        "error": "Invalid control character at: line 4 column 224 (char 1391)"
-      }
-    ]
+    "translatedItems": 28,
+    "failedBatches": []
   }
 }
