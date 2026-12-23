@@ -1,88 +1,113 @@
 {
-  "generatedAt": "2026-12-22T16:56:57.727164Z",
+  "generatedAt": "2026-12-23T01:26:41.233322Z",
   "categories": [
     {
       "id": "world",
       "name": "世界ニュース",
       "items": [
         {
-          "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
           "source": "BBC News",
-          "publishedAt": "2026-12-22T16:50:50Z",
-          "excerpt": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+          "publishedAt": "2026-12-23T01:08:35Z",
+          "excerpt": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed th...",
           "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "translationStatus": "translated",
+          "titleJa": "トランプ氏、ホワイトハウス近郊の歴史的物件を自身の図書館財団へ売却する契約を承認",
+          "summaryJa": [
+            "トランプ氏はホワイトハウス近郊の赤十字本部ビルを自身の図書館財団へ売却する契約を承認した。",
+            "価格は2,500万ドルとされている。",
+            "批判派は適正価値のわずか一部に過ぎないと指摘している。",
+            "一方、トランプ政権側は適切な手続きに従ったと主張している。"
+          ]
+        },
+        {
+          "title": "SpaceX completes historic double-catch of orbital rocket",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-23T00:47:26Z",
+          "excerpt": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "スペースX、軌道ロケットの歴史的な2基同時キャッチに成功",
+          "summaryJa": [
+            "スペースX社は宇宙船スターシップの歴史的な2基同時キャッチに成功した。",
+            "今回の回収成功は宇宙開発における重要な成果となる。",
+            "同社の技術的な進展を示す出来事である。"
+          ]
+        },
+        {
+          "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-23T00:33:28Z",
+          "excerpt": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
+          "link": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Six members of Maradona's medical team guilty of contributing to his death",
+          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-23T00:18:25Z",
+          "excerpt": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+          "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "クリスマス停戦を控え、ロシアがウクライナのキーウとザポリージャを猛爆",
+          "summaryJa": [
+            "クリスマス前の停戦を前に、ロシア軍がウクライナの首都キーウやザポリージャを攻撃した。",
+            "当局によると、キーウへの弾道ミサイル攻撃で1人が死亡した。",
+            "また、ザポリージャへの攻撃でも6人が死亡したと報告されている。"
+          ]
+        },
+        {
+          "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-23T00:00:00Z",
+          "excerpt": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-22T22:55:17Z",
+          "excerpt": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-22T22:36:31Z",
+          "excerpt": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+          "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Crane falls onto six-storey apartment building in Istanbul",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-22T22:17:06Z",
+          "excerpt": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
           "source": "BBC News",
-          "publishedAt": "2026-12-22T16:48:48Z",
-          "excerpt": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-          "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2026-12-22T22:17:03Z",
+          "excerpt": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "translationStatus": "translated",
+          "titleJa": "イスラエルの新首相アイゼンコト氏がトランプ氏と初会談、イラン問題が主要議題に",
+          "summaryJa": [
+            "イスラエルの新首相であるアイゼンコト氏がフロリダを訪問した。",
+            "今回の訪問ではドナルド・トランプ氏との今後の関係の基盤が築かれる。",
+            "イラン問題が主要な議題に含まれている。"
+          ]
         },
         {
-          "title": "Maradona doctors given prison terms of up to 10 years over his death",
+          "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-22T16:40:36Z",
-          "excerpt": "Six members of the Argentinean football legend's medical team were convicted on charges related to his death in 2020.",
-          "link": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-22T16:35:18Z",
-          "excerpt": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.",
-          "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Diego Maradona: The people’s anti-colonial footballer",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-22T16:03:58Z",
-          "excerpt": "Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "India’s coal mine disaster: Families clash with government over delays",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-22T15:55:13Z",
-          "excerpt": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
-          "link": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-22T15:50:33Z",
-          "excerpt": "Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-22T15:22:51Z",
-          "excerpt": "Senegal has secured a $2 billion IMF bailout as it grapples with a debt crisis sparked by billions",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-          "source": "BBC News",
-          "publishedAt": "2026-12-22T15:18:27Z",
-          "excerpt": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-          "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-22T15:06:08Z",
-          "excerpt": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
-          "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+          "publishedAt": "2026-12-22T22:13:39Z",
+          "excerpt": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
           "translationStatus": "failed"
         }
       ]
@@ -92,143 +117,143 @@
       "name": "日本ニュース",
       "items": [
         {
-          "title": "〔急性呼吸器感染症定点当たり報告数まとめ〕全国の定点報告数76.17人・平均を大きく上回る水準(2026年第50週)(レスキューナウニュース)",
+          "title": "警視総監、トクリュウ壊滅へ抱負「治安対策上の最重要課題」(テレビ朝日系（ANN）)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-22T16:30:00Z",
-          "excerpt": "12月22日、国立健康危機管理研究機構は都道府県別の急性呼吸器感染症（ARI）の定点当たり報告数を発表しました。今週の発表によると、第50週（12/7～12/13）の全国の急性呼吸器感染症の定点当たり",
-          "link": "https://news.yahoo.co.jp/articles/1f84d490edf835cf983bb3263441293caec71f91?source=rss",
+          "publishedAt": "2026-12-23T01:22:24Z",
+          "excerpt": "警視庁の筒井洋樹警視総監が年末の記者会見で、「トクリュウ」の壊滅に向けて中核人物の検挙に力を入れていくと述べました。筒井洋樹警視総監「強盗や侵入窃盗を実行するなどの悪質、卑劣な犯行を繰り返し、治安対策",
+          "link": "https://news.yahoo.co.jp/articles/e6aedc25c40bde10445eebfa4901ed3115c42630?source=rss",
           "translationStatus": "translated",
-          "titleJa": "全国の急性呼吸器感染症の定点当たり報告数まとめ 第50週は76.17人で平均を大幅に上回る",
+          "titleJa": "警視総監、トクリュウ壊滅へ抱負「治安対策上の最重要課題」",
           "summaryJa": [
-            "国立健康危機管理研究機構は12月22日、都道府県別の急性呼吸器感染症（ARI）の報告数を発表しました。",
-            "第50週（12月7日～12月13日）における全国の定点当たり報告数は76.17人となりました。",
-            "今回の報告数は平均を大きく上回る水準となっています。"
+            "警視庁の筒井洋樹警視総監が年末の記者会見で発言しました。",
+            "「トクリュウ」の壊滅に向けて、中核人物の検挙に力を入れる方針です。",
+            "強盗や侵入窃盗などの悪質な犯行を繰り返す動きを治安対策上の最重要課題として挙げています。"
           ]
         },
         {
-          "title": "夕方に道路を歩いて渡っていた77歳男性が乗用車にはねられ死亡 運転手の58歳女性にケガなし 見通しは良いものの街灯少なく(東海テレビ)",
+          "title": "孫とディズニーを楽しむはずが｢もうお婆ちゃんとは行かない｣と泣かれた…スマホ教室で学んだ60代祖母の無念(プレジデントオンライン)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-22T16:02:22Z",
-          "excerpt": "22日夕方、岐阜県関市の県道で、横断していた77歳の歩行者の男性が乗用車にはねられ死亡しました。 警察によりますと、22日午後6時前、関市下之保の県道58号で、乗用車が北向きに走っていたところ、東から",
-          "link": "https://news.yahoo.co.jp/articles/cf1f55328309844b5433f36882c491097cece22c?source=rss",
+          "publishedAt": "2026-12-23T01:15:38Z",
+          "excerpt": "買い物や予約がスマートフォン一つでできるようになった。便利になった一方で、画面の操作に戸惑い、不自由を感じる人もいる。エッセイストの忍足みかんさんは「母は、近所のスーパーでセルフレジが増えてから申し訳",
+          "link": "https://news.yahoo.co.jp/articles/2c0ea5a642799ea751514a566cbdf574fe8b7bbd?source=rss",
           "translationStatus": "translated",
-          "titleJa": "岐阜県関市で道路を渡っていた77歳男性が乗用車にはねられ死亡",
+          "titleJa": "スマホ教室で学んだ60代祖母の無念、孫とディズニーへ行くはずが",
           "summaryJa": [
-            "12月22日夕方、岐阜県関市の県道で、道路を横断していた77歳の男性が乗用車にはねられました。",
-            "この事故で男性は死亡し、運転していた58歳の女性にケガはありませんでした。",
-            "現場は見通しが良いものの、街灯が少ない状況だったと報じられています。"
+            "買い物や予約がスマートフォンで行えるようになる一方、操作に戸惑う人もいます。",
+            "エッセイストの忍足みかんさんが、近所のスーパーでセルフレジが増えた母親の経験などに触れています。",
+            "デジタル化の進展により不自由や戸惑いを感じる高齢者の姿が伝えられています。"
           ]
         },
         {
-          "title": "百条委資料、紛失でなく未提出の可能性も(共同通信)",
+          "title": "京成線脱線で5人けがと東京消防庁(共同通信)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-22T15:53:39Z",
-          "excerpt": "福岡県議会の百条委員会の一部資料が紛失したとして議会側が県警に連絡した問題で、別の議会関係者は22日、資料は紛失したのではなく、旅行会社からまだ提出されていなかった可能性もあると語った。議会側は23日",
-          "link": "https://news.yahoo.co.jp/articles/8216d564c0fb145153fa6d2e914ecf57a55d2df7?source=rss",
+          "publishedAt": "2026-12-23T01:15:26Z",
+          "excerpt": "東京消防庁によると、京成曳舟駅に向かっていた列車が脱線した事故で男女5人がけがをした。全員意識があるという。",
+          "link": "https://news.yahoo.co.jp/articles/f8265bfeb2f1d0779509d19432b06c057a13a79c?source=rss",
           "translationStatus": "translated",
-          "titleJa": "福岡県議会百条委員会の資料紛失問題、旅行会社からの未提出の可能性も",
+          "titleJa": "京成線脱線で5人けが、東京消防庁発表",
           "summaryJa": [
-            "福岡県議会の百条委員会の一部資料紛失を巡り、議会側が県警に連絡しました。",
-            "別の議会関係者によると、資料は紛失ではなく未提出だった可能性があるとのことです。",
-            "議会側は23日に対応を進めるものとみられます。"
+            "京成曳舟駅に向かっていた列車が脱線する事故が発生しました。",
+            "東京消防庁によると、この事故で男女5人がけがを負いました。",
+            "けがをした人は全員、意識があるとのことです。"
           ]
         },
         {
-          "title": "高山市の温泉で毎年恒例 冬至の「ゆず湯」サービス(中京テレビＮＥＷＳ)",
+          "title": "アリス氏が設立と報道の日本企業解散 エヌビディアCEOの不倫相手、迂回輸出模索の指摘(産経新聞)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-22T15:52:00Z",
-          "excerpt": "22日は冬至。温泉客が、毎年恒例のゆず湯のサービスを満喫しました。岐阜県高山市の温泉施設では毎年、冬至に合わせてゆず湯のサービスを行っていて、ヒノキ風呂に高知県産のゆず18キロが浮かべられました。訪れ",
-          "link": "https://news.yahoo.co.jp/articles/50e171cd4c08601564e0271de4950b8ad75cc9cc?source=rss",
+          "publishedAt": "2026-12-23T01:14:24Z",
+          "excerpt": "米エヌビディアのジェンスン・フアン最高経営責任者（CEO）の不倫相手で中国のスパイ疑惑がある中国人女性実業家アリス・フアン（黄楽）氏が設立したと報じられたNeXPower Japan（ネクスパワージャ",
+          "link": "https://news.yahoo.co.jp/articles/eb900f7838c406d8fcb1d98f70607e4cd2b3f890?source=rss",
           "translationStatus": "translated",
-          "titleJa": "岐阜県高山市の温泉施設で冬至恒例の「ゆず湯」サービスを実施",
+          "titleJa": "アリス氏設立と報道の日本企業が解散、迂回輸出模索の指摘も",
           "summaryJa": [
-            "12月22日の冬至に合わせ、各地の温泉施設で恒例のゆず湯サービスが行われました。",
-            "岐阜県高山市の温泉施設では、ヒノキ風呂に高知県産のゆず18キロが浮かべられました。",
-            "訪れた温泉客は、冬至の伝統的なゆず湯のサービスを満喫しました。"
+            "エヌビディアCEOの不倫相手とされる中国人女性実業家が設立したと報じられた企業が解散しました。",
+            "当該企業は「NeXPower Japan」と伝えられています。",
+            "中国のスパイ疑惑や迂回輸出を模索していたとの指摘が報道されています。"
           ]
         },
         {
-          "title": "福岡百条委で資料紛失騒ぎ 県警捜査、未提出可能性も(共同通信)",
+          "title": "元阪神・関本賢太郎、何をした？ 記者会見で謝罪、週刊文春に報じられていた「250億円投資トラブル」「侍ジャパンの元4番打者も一緒に登壇」(文春オンライン)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-22T15:28:51Z",
-          "excerpt": "福岡県議会の高額な海外視察の不正支出問題に絡み、調査特別委員会（百条委員会）が保管していた資料の一部が紛失したとして、議会側が県警に通報したことが22日、関係者への取材で分かった。県警が調べている。紛",
-          "link": "https://news.yahoo.co.jp/articles/66afefe5da7f5ca7cd5c732d347fc4c1349b2ac5?source=rss",
+          "publishedAt": "2026-12-23T01:12:15Z",
+          "excerpt": "全国に被害者約5000人、被害総額約250億円に及ぶとされる、サーバー機器関連企業「クリアースカイ」の預託法違反疑惑。この企業のビジネスに深く関与していたとして浮上したのが、阪神のリーグ優勝に貢献し「",
+          "link": "https://news.yahoo.co.jp/articles/e9db19c8e9bdf3b105ed56337badb42e4ceee738?source=rss",
           "translationStatus": "translated",
-          "titleJa": "福岡県議会の百条委員会で資料紛失騒ぎ、県警が捜査",
+          "titleJa": "元阪神・関本賢太郎氏らが記者会見で謝罪、250億円投資トラブル報道",
           "summaryJa": [
-            "高額な海外視察の不正支出問題に関連し、福岡県議会の百条委員会が保管資料を紛失しました。",
-            "これを受け、議会側が県警に通報したことが関係者への取材で判明しました。",
-            "現在、県警が詳しい状況について調べています。"
+            "サーバー機器関連企業の預託法違反疑惑を巡り、元阪神の関本賢太郎氏らが浮上しました。",
+            "この企業「クリアースカイ」は被害者約5000人、被害総額約250億円に及ぶとされています。",
+            "ビジネスに深く関与していたとして週刊文春等に報じられ、記者会見で謝罪が行われました。"
           ]
         },
         {
-          "title": "福岡百条委の一部資料紛失、盗難の可能性(共同通信)",
+          "title": "【新疑惑】関芳弘文科相に労働基準法違反の疑いが発覚《給与明細を渡さず…》(文春オンライン)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-22T15:13:10Z",
-          "excerpt": "福岡県議会の高額な海外視察の不正支出問題に絡み、調査特別委員会（百条委員会）が保管していた資料の一部が紛失したことが22日、関係者への取材で分かった。現場の状況から盗まれた可能性もあるという。県警が調",
-          "link": "https://news.yahoo.co.jp/articles/6d17d4bb8ff36cd4c95799e5f66149bfdd0e2b2b?source=rss",
+          "publishedAt": "2026-12-23T01:12:15Z",
+          "excerpt": "関芳弘文科大臣（61）が秘書を雇う際、労働契約書などの書面を交わしていなかったことが「 週刊文春 」の取材で分かった。労働基準法違反の疑いがある。【写真】この記事の写真を見る（4枚） 政治資金パーティ",
+          "link": "https://news.yahoo.co.jp/articles/935d4d2c90588bc61ae6931a69b5d37690f11abb?source=rss",
           "translationStatus": "translated",
-          "titleJa": "福岡県議会百条委員会の一部資料紛失、盗難の可能性も浮上",
+          "titleJa": "関芳弘文科相に労働基準法違反の疑い発覚、給与明細を渡さず",
           "summaryJa": [
-            "福岡県議会の海外視察不正支出問題の調査に絡み、百条委員会の資料が紛失しました。",
-            "現場の状況から、資料が盗まれた可能性もあると関係者が明かしています。",
-            "県警が詳細について調査を進めています。"
+            "関芳弘文科大臣が秘書を雇う際に労働契約書などの書面を交わしていなかったことが報じられました。",
+            "「週刊文春」の取材によって労働基準法違反の疑いが浮上しています。",
+            "給与明細を渡していなかったことなども指摘されています。"
           ]
         },
         {
-          "title": "上皇さまの歌集出版 全448首、来年1月28日(共同通信)",
+          "title": "陸自隊員死亡、「私的な訓練」でも国が責任を問われるか “断れない状況”なら勤務時間外でも安全配慮義務を負う可能性 弁護士指摘(弁護士JPニュース)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-22T15:00:50Z",
-          "excerpt": "上皇さまが昭和、平成の時代に詠まれた全448首を収めた「上皇明仁全歌集」が来年1月28日に出版される。宮内庁によると、1945年の終戦の年から2019年の平成最後の歌会始までの歌で、象徴の歩みを映し出",
-          "link": "https://news.yahoo.co.jp/articles/0d40f3dc6fc48ba926a4618ce823d7a15b12ff3a?source=rss",
+          "publishedAt": "2026-12-23T01:12:00Z",
+          "excerpt": "自衛隊OBらによる「私的な訓練」に参加した男性隊員が死亡した事件を受け、小泉進次郎防衛相は特別防衛監察の実施を指示した。本人の意思に反して危険を伴う部外活動への参加を余儀なくされている隊員らがいないか",
+          "link": "https://news.yahoo.co.jp/articles/795f7cfdbf7e546f8eba10cdc8b07479ec82ac7d?source=rss",
           "translationStatus": "translated",
-          "titleJa": "上皇さまの全448首を収めた「上皇明仁全歌集」が来年1月28日に出版へ",
+          "titleJa": "陸自隊員死亡、「私的な訓練」でも国が責任を負う可能性を弁護士指摘",
           "summaryJa": [
-            "上皇さまが昭和と平成の時代に詠まれた全448首を収めた歌集が出版されます。",
-            "宮内庁によると、収録されるのは1945年の終戦年から2019年までの歌となります。",
-            "象徴としての歩みを映し出す歌集として、来年1月28日に発売予定です。"
+            "自衛隊OBらによる私的な訓練に参加した男性隊員が死亡する事件が発生しました。",
+            "小泉進次郎防衛相が特別防衛監察の実施を指示しています。",
+            "断れない状況下にあった場合、勤務時間外であっても安全配慮義務を負う可能性があると指摘されています。"
           ]
         },
         {
-          "title": "上皇さま93歳の誕生日 6月ごろから頻脈の症状が確認されるも比較的安定(テレビ朝日系（ANN）)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-22T15:00:48Z",
-          "excerpt": "上皇さまが23日に93歳の誕生日を迎えられました。 上皇さまが93歳の誕生日を迎えられ、宮内庁はお住まいの仙洞御所で撮影した上皇ご夫妻の映像を公開しました。 上皇さまは去年、東大病院に入院し、上室性不",
-          "link": "https://news.yahoo.co.jp/articles/752f917ff6496d3eb4ab50dba7bf36c143e23216?source=rss",
+          "title": "Trump cornered over chip curbs that risk global blowback",
+          "source": "The Japan Times",
+          "publishedAt": "2026-12-23T01:10:00Z",
+          "excerpt": "The legislation Congress has approved marks one of the most significant efforts by Washington to undermine the ability of firms like chipma...",
+          "link": "https://www.japantimes.co.jp/business/2026/12/23/tech/trump-chip-curbs-global-blowback/",
           "translationStatus": "translated",
-          "titleJa": "上皇さまが93歳の誕生日を迎えられる、頻脈の症状確認も比較的安定",
+          "titleJa": "トランプ氏、世界的反発のリスクを伴う半導体規制で追い詰められる",
           "summaryJa": [
-            "上皇さまが12月23日に93歳の誕生日を迎えられました。",
-            "宮内庁はお住まいの仙洞御所で撮影されたご夫妻の映像を公開しています。",
-            "6月頃から頻脈の症状が確認されたものの、現在の健康状態は比較的安定しています。"
+            "米議会が承認した法案は、ワシントンによる重要な取り組みの一つとなっています。",
+            "チップメーカーなどの企業活動に打撃を与える可能性が指摘されています。",
+            "世界的な影響や反発のリスクを伴う規制を巡り議論となっています。"
           ]
         },
         {
-          "title": "上皇さま 93歳の誕生日(ABEMA TIMES)",
+          "title": "京成電鉄押上線が脱線 3人けが(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-22T15:00:37Z",
-          "excerpt": "上皇さまが23日、93歳の誕生日を迎えられました。 上皇さまが93歳の誕生日を迎えられ、宮内庁は、お住まいの仙洞御所で撮影した上皇ご夫妻の映像を公開しました。【映像】93歳の誕生日を迎えられた上皇さま",
-          "link": "https://news.yahoo.co.jp/articles/2353bfba54a9b56bed964fc09456c3c598a7ed96?source=rss",
+          "publishedAt": "2026-12-23T01:06:17Z",
+          "excerpt": "京成電鉄押上線は、押上駅と京成曳舟駅の間で電車が脱線する事故があり、現在運転を見合わせています。3人がけがをしたということです。【映像】脱線した車両（実際の様子） 京成電鉄によりますと、午前8時50分",
+          "link": "https://news.yahoo.co.jp/articles/13c9b2683965b1df26bd6658cc6d6a15c1aa48d9?source=rss",
           "translationStatus": "translated",
-          "titleJa": "上皇さまが93歳の誕生日を迎えられ、宮内庁がご夫妻の映像を公開",
+          "titleJa": "京成電鉄押上線で脱線事故、3人負傷し運転見合わせ",
           "summaryJa": [
-            "上皇さまが23日に93歳の誕生日を迎えられました。",
-            "宮内庁はこれに合わせて、お住まいの仙洞御所で撮影された上皇ご夫妻の映像を公開しました。",
-            "多くの人々から祝福の声が寄せられています。"
+            "京成電鉄押上線の押上駅と京成曳舟駅の間で電車の脱線事故が発生しました。",
+            "この事故により、現場周辺では現在運転が見合わされています。",
+            "これまでに3人の負傷者が確認されているということです。"
           ]
         },
         {
-          "title": "上皇さま93歳に 被災者への思い強く(共同通信)",
+          "title": "京成線脱線、乗客全員の避難完了(共同通信)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-22T15:00:02Z",
-          "excerpt": "上皇さまは23日、93歳の誕生日を迎えられた。宮内庁によると、被災者や戦争犠牲者への思いは強く、節目に合わせて黙とうをささげる。心臓の持病は症状が比較的安定しているが、体に無理がかからないよう侍医が慎",
-          "link": "https://news.yahoo.co.jp/articles/062d1ebbc28d6e236839141cd3c14dda2684c497?source=rss",
+          "publishedAt": "2026-12-23T01:06:09Z",
+          "excerpt": "京成曳舟駅に向かっていた列車が脱線した事故で、警視庁によると、23日午前9時45分ごろ、乗客全員の避難が完了した。",
+          "link": "https://news.yahoo.co.jp/articles/22d836f518348e99ff69cd790cb4776f3dda02b0?source=rss",
           "translationStatus": "translated",
-          "titleJa": "上皇さまが93歳に、被災者や戦争犠牲者への強い思いを持ち続けられる",
+          "titleJa": "京成線脱線事故、乗客全員の避難が完了",
           "summaryJa": [
-            "上皇さまは23日、静かに93歳の誕生日を迎えられました。",
-            "宮内庁によると、被災者や戦争犠牲者への思いが強く、節目ごとに黙とうをささげられています。",
-            "心臓の持病は比較的安定しているものの、体に無理がかからないよう侍医が慎重に対応しています。"
+            "京成曳舟駅に向かっていた列車が脱線した事故に関連する情報です。",
+            "警視庁によると、午前9時45分ごろに乗客全員の避難が完了しました。",
+            "現場での安全確認や対応が続けられています。"
           ]
         }
       ]
@@ -238,83 +263,83 @@
       "name": "投資ニュース",
       "items": [
         {
-          "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-22T16:49:31Z",
-          "excerpt": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-          "link": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-22T16:46:50Z",
-          "excerpt": "Here's how to compare Trump Accounts vs. 529 college savings plans vs. custodial accounts for year-end gifts.",
-          "link": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-22T16:46:26Z",
-          "excerpt": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to test...",
-          "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-22T16:44:57Z",
-          "excerpt": "Nike did not give a reason for ending the deal. Durant attributed the decision to his investment in the Future's Basketball League, a Nike...",
-          "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
+          "title": "Is it fair to ask a family member for a loan right before Christmas?",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-22T16:40:00Z",
-          "excerpt": "Protecting against quantum attacks was once thought of as a research question. Now, it’s starting to become an investment reality.",
-          "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-23T01:00:00Z",
+          "excerpt": "“I participate in a 12-step program and enabling is something we don’t do.”",
+          "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
           "translationStatus": "failed"
         },
         {
-          "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-23T00:30:00Z",
+          "excerpt": "“I cannot get my head around spending.”",
+          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-23T00:16:00Z",
+          "excerpt": "“We’re both married, and over the decades we’ve raised children.”",
+          "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-23T00:10:00Z",
+          "excerpt": "“If they can afford a $1,000 dog, they don’t need my help.”",
+          "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-23T00:01:00Z",
+          "excerpt": "“Her employer does not offer any retirement plan.”",
+          "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-22T16:32:32Z",
-          "excerpt": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role...",
-          "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+          "publishedAt": "2026-12-22T23:56:51Z",
+          "excerpt": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and...",
+          "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
           "translationStatus": "failed"
         },
         {
-          "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+          "title": "Cramer's lightning round: Buy IBM",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-22T16:30:11Z",
-          "excerpt": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading wee...",
-          "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+          "publishedAt": "2026-12-22T23:55:01Z",
+          "excerpt": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+          "link": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
           "translationStatus": "failed"
         },
         {
-          "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-22T16:25:00Z",
-          "excerpt": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast app...",
-          "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+          "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-22T23:45:21Z",
+          "excerpt": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+          "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
           "translationStatus": "failed"
         },
         {
-          "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-22T16:11:00Z",
-          "excerpt": "“Would allocating 1% to 5% of my portfolio to prediction markets be prudent, and could it provide a meaningful hedge against broader market...",
-          "link": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
+          "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-22T23:24:32Z",
+          "excerpt": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+          "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
           "translationStatus": "failed"
         },
         {
-          "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-22T16:10:00Z",
-          "excerpt": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology.",
-          "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+          "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+          "source": "CNBC Markets",
+          "publishedAt": "2026-12-22T23:12:44Z",
+          "excerpt": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged...",
+          "link": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
           "translationStatus": "failed"
         }
       ]
@@ -323,6 +348,46 @@
       "id": "ai",
       "name": "AIニュース",
       "items": [
+        {
+          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-22T23:28:05Z",
+          "excerpt": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature th...",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-22T21:13:30Z",
+          "excerpt": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+          "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "AI agents are asking questions about their consciousness",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-22T20:43:51Z",
+          "excerpt": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+          "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Mathematicians challenge OpenAI to show its receipts",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-22T19:54:24Z",
+          "excerpt": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the fiel...",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-22T17:33:24Z",
+          "excerpt": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information f...",
+          "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "translationStatus": "failed"
+        },
         {
           "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
           "source": "TechCrunch AI",
@@ -348,14 +413,6 @@
           "translationStatus": "failed"
         },
         {
-          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-          "source": "The Verge AI",
-          "publishedAt": "2026-12-22T13:41:39Z",
-          "excerpt": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information f...",
-          "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-          "translationStatus": "failed"
-        },
-        {
           "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
           "source": "TechCrunch AI",
           "publishedAt": "2026-12-22T13:33:18Z",
@@ -370,38 +427,6 @@
           "excerpt": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network...",
           "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
           "translationStatus": "failed"
-        },
-        {
-          "title": "AI in science: 5 existential questions, answered",
-          "source": "MIT Technology Review AI",
-          "publishedAt": "2026-12-22T10:00:00Z",
-          "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had thre...",
-          "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Nvidia scandal propels Congress to crack down on chip exports",
-          "source": "The Verge AI",
-          "publishedAt": "2026-12-21T23:05:26Z",
-          "excerpt": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that...",
-          "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-21T21:55:48Z",
-          "excerpt": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in...",
-          "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-21T21:35:40Z",
-          "excerpt": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-          "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-          "translationStatus": "failed"
         }
       ]
     },
@@ -410,18 +435,76 @@
       "name": "教育ニュース",
       "items": [
         {
+          "title": "115,000 current and former CPS students impacted in data breach of former telehealth provider",
+          "source": "Chalkbeat",
+          "publishedAt": "2026-12-23T00:20:29Z",
+          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
+          "link": "https://www.chalkbeat.org/chicago/2026/12/23/hazel-health-data-breach-reveals-student-information/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Gov.-elect Phil Weiser announces new leaders for 2 Colorado education agencies",
+          "source": "Chalkbeat",
+          "publishedAt": "2026-12-22T22:31:53Z",
+          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
+          "link": "https://www.chalkbeat.org/colorado/2026/12/22/colorado-governor-elect-names-leaders-of-two-education-agencies/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "5 things to know about Philadelphia’s enrollment decline",
+          "source": "Chalkbeat",
+          "publishedAt": "2026-12-22T22:06:52Z",
+          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
+          "link": "https://www.chalkbeat.org/philadelphia/2026/12/22/enrollment-drop-in-philadelphia-district-charter-and-cyber-charter-schools/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "NYC teachers union sues over paraprofessional pension rollbacks",
+          "source": "Chalkbeat",
+          "publishedAt": "2026-12-22T20:56:29Z",
+          "excerpt": "This story was originally published on Dec. 22 by The City Reporter. Sign up here to get the latest stories from The City Reporter delivere...",
+          "link": "https://www.chalkbeat.org/newyork/2026/12/22/nyc-teachers-union-sues-over-paraprofessional-pension-rollback/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Trump Admin Proposes Childcare Subsidies for Married Stay-at-Home Parents",
+          "source": "The 74",
+          "publishedAt": "2026-12-22T19:30:00Z",
+          "excerpt": "States could use federal childcare dollars to pay married stay-at-home parents to care for their own children under a proposal announced Mo...",
+          "link": "https://www.the74million.org/article/trump-admin-proposes-childcare-subsidies-for-married-stay-at-home-parents/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Court Upholds Maryland Tuition-Equity Polices for Undocumented Students",
+          "source": "Inside Higher Ed",
+          "publishedAt": "2026-12-22T19:00:00Z",
+          "excerpt": "Court Upholds Maryland Tuition-Equity Polices for Undocumented Students Johanna Alonso Tue, 12/22/2026 - 02:00 PM Byline(s) Johanna Alonso",
+          "link": "https://www.insidehighered.com/news/quick-takes/2026/12/22/court-upholds-md-state-tuition-undocumented-students",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Indiana Head Start advocates join lawsuit challenging Trump’s rollback of federal standards",
+          "source": "Chalkbeat",
+          "publishedAt": "2026-12-22T18:25:33Z",
+          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
+          "link": "https://www.chalkbeat.org/indiana/2026/12/22/indiana-head-start-advocates-sue-over-trumps-rollback-of-federal-standards/",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "How AI Is Forcing Us to Rethink the High School Experience",
+          "source": "The 74",
+          "publishedAt": "2026-12-22T17:30:00Z",
+          "excerpt": "Class Disrupted is an education podcast featuring author Michael Horn and Futre’s Diane Tavenner in conversation with educators, school lea...",
+          "link": "https://www.the74million.org/article/how-ai-is-forcing-us-to-rethink-the-high-school-experience/",
+          "translationStatus": "failed"
+        },
+        {
           "title": "8 lessons from a tumultuous year in American education",
           "source": "Chalkbeat",
           "publishedAt": "2026-12-22T15:52:01Z",
           "excerpt": "Writing and reporting are acts of learning. This year I’ve learned a great deal, as I’ve written dozens of stories about U.S. schools and t...",
           "link": "https://www.chalkbeat.org/2026/12/22/8-lessons-from-a-tumultuous-year-in-american-education/",
-          "translationStatus": "translated",
-          "titleJa": "激動の米国の教育現場から得られた8つの教訓",
-          "summaryJa": [
-            "執筆や報道活動は学びのプロセスそのものである。",
-            "今年の全米の学校に関する多くの記事を通じて多くのことを学んだ。",
-            "教育現場の変化や課題についての洞察が示されている。"
-          ]
+          "translationStatus": "failed"
         },
         {
           "title": "Can Connecticut’s Early Childhood Endowment Deliver Cheaper Care and More Seats?",
@@ -429,125 +512,7 @@
           "publishedAt": "2026-12-22T15:30:00Z",
           "excerpt": "Last year, Connecticut took a huge step toward transforming its childcare and early childhood education system into something new: It creat...",
           "link": "https://www.the74million.org/zero2eight/can-connecticuts-early-childhood-endowment-deliver-cheaper-care-and-more-seats/",
-          "translationStatus": "translated",
-          "titleJa": "コネチカット州の幼児教育基金は安価な保育と定員増を実現できるか",
-          "summaryJa": [
-            "コネチカット州は昨年に保育・幼児教育システムの刷新へ大きな一歩を踏み出した。",
-            "新たな幼児教育基金が設立された。",
-            "これにより安価な保育と受け入れ枠の増加が期待されている。"
-          ]
-        },
-        {
-          "title": "Opinion: California Governor Must Opt In to the Federal Scholarship Tax Credit Now",
-          "source": "The 74",
-          "publishedAt": "2026-12-22T13:30:00Z",
-          "excerpt": "California has an unprecedented opportunity to bring billions of additional dollars in urgently needed educational support to its students...",
-          "link": "https://www.the74million.org/article/california-governor-must-opt-in-to-the-federal-scholarship-tax-credit-now/",
-          "translationStatus": "translated",
-          "titleJa": "【オピニオン】カリフォルニア州知事は今すぐ連邦奨学金税額控除に参加すべきだ",
-          "summaryJa": [
-            "カリフォルニア州には学生に莫大な教育支援をもたらす異例の好機がある。",
-            "連邦の奨学金税額控除に参加することが求められている。",
-            "教育支援資金の不足を補うための重要な選択肢となっている。"
-          ]
-        },
-        {
-          "title": "With no yellow school bus option, these Memphis families started their own — on bikes",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-22T13:00:00Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/tennessee/2026/12/22/memphis-families-start-bike-bus-for-safer-school-commute/",
-          "translationStatus": "translated",
-          "titleJa": "スクールバスがないメンフィスの家族、自転車で独自の通学手段を開始",
-          "summaryJa": [
-            "スクールバスを利用できない状況が発生している。",
-            "そのためメンフィスの家族が自転車を使った独自の通学手段を始めた。",
-            "検索エンジンの変化や教育報道の重要性についても言及されている。"
-          ]
-        },
-        {
-          "title": "Our 16 Most Read, Powerful and Talked-About Education Essays of 2026",
-          "source": "The 74",
-          "publishedAt": "2026-12-22T11:30:00Z",
-          "excerpt": "For the first time since we at The 74 started compiling our annual year-end roster of most read, talked-about and impactful essays, op-eds...",
-          "link": "https://www.the74million.org/article/our-16-most-read-powerful-and-talked-about-education-essays-of-2026/",
-          "translationStatus": "translated",
-          "titleJa": "2026年によく読まれた最も影響力のある教育エッセイ16選",
-          "summaryJa": [
-            "The 74が恒例の年間ランキングを初めて発表した。",
-            "今年最も読まれ、議論を呼んだ影響力のあるエッセイやオピニオンが選ばれている。",
-            "教育に関する多様な議論の成果を振り返る内容となっている。"
-          ]
-        },
-        {
-          "title": "Deepfakes, privacy fears, misinformation: How schools are teaching students to understand AI’s risks",
-          "source": "The Hechinger Report",
-          "publishedAt": "2026-12-22T06:00:00Z",
-          "excerpt": "HINESBURG, Vt. — What can a Diego Rivera mural from the 1930s showing muscled autoworkers laboring amid conveyor belts and steel say about...",
-          "link": "https://hechingerreport.org/deepfakes-privacy-fears-misinformation-how-schools-are-teaching-students-to-understand-ais-risks/",
-          "translationStatus": "translated",
-          "titleJa": "ディープフェイクやプライバシーの懸念：学校がAIのリスクを生徒に教える方法",
-          "summaryJa": [
-            "バーモント州ヒーンズバーグでの取り組みが紹介されている。",
-            "学校ではディープフェイクやプライバシーへの不安、誤情報への対策が進められている。",
-            "AIの持つリスクを生徒が理解するための教育方法に焦点が当てられている。"
-          ]
-        },
-        {
-          "title": "Enrollment in Denver charter schools holds steady even as enrollment in district-run schools declines",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-22T01:21:49Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/colorado/2026/12/22/denver-charter-school-enrollment-flat-amid-districtwide-declines/",
-          "translationStatus": "translated",
-          "titleJa": "デンバーのチャータースクールは児童数が横ばい、地区運営校は減少",
-          "summaryJa": [
-            "デンバーの学校における児童・生徒の enrollment 動向が報じられている。",
-            "チャータースクールでは児童数が横ばいを維持している。",
-            "一方で地区が運営する通常の学校では児童数が減少傾向にある。"
-          ]
-        },
-        {
-          "title": "Indiana schools can ease requirements for classroom aides under expanded federal waiver",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-21T22:09:58Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/indiana/2026/12/21/indiana-schools-can-ease-paraprofessional-hiring-rules-under-federal-waiver/",
-          "translationStatus": "translated",
-          "titleJa": "インディアナ州の学校、拡大された連邦免除措置で教室助手要件を緩和へ",
-          "summaryJa": [
-            "連邦政府の拡大された免除措置が適用される。",
-            "これによりインディアナ州の学校は教室助手の要件を緩和できるようになる。",
-            "教育現場の人手不足や制度運用に関連する動きとなっている。"
-          ]
-        },
-        {
-          "title": "USC Ordered to Pay $25M in Damages for Using Doctored Rankings",
-          "source": "Inside Higher Ed",
-          "publishedAt": "2026-12-21T21:29:00Z",
-          "excerpt": "USC Ordered to Pay $25M in Damages for Using Doctored Rankings Emma Whitford Mon, 12/21/2026 - 04:29 PM Byline(s) Emma Whitford",
-          "link": "https://www.insidehighered.com/news/quick-takes/2026/12/21/usc-must-pay-25m-damages-using-doctored-rankings",
-          "translationStatus": "translated",
-          "titleJa": "南カリフォルニア大学、改ざんされたランキング使用で2500万ドルの賠償命令",
-          "summaryJa": [
-            "南カリフォルニア大学（USC）に対して損害賠償の支払いが命じられた。",
-            "改ざんされた大学ランキングを使用したことが理由とされている。",
-            "賠償額は2,500万ドルにのぼる。"
-          ]
-        },
-        {
-          "title": "Outgoing Detroit school board president says Vitti has made progress, but work remains",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-21T20:23:07Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/detroit/2026/12/21/dpscd-superintendent-nikolai-vitti-performance-review/",
-          "translationStatus": "translated",
-          "titleJa": "デトロイトの退任する教育委員会会長、ヴィッティの進展を評価しつつ課題も指摘",
-          "summaryJa": [
-            "デトロイトの教育委員会会長が任期満了に伴い見解を述べた。",
-            "ヴィッティ氏の下で教育面での進展があったと評価している。",
-            "同時に、まだ取り組むべき課題が残されているとも指摘している。"
-          ]
+          "translationStatus": "failed"
         }
       ]
     }
@@ -572,19 +537,19 @@
     "enabled": true,
     "limitPerCategory": 10,
     "delaySeconds": 70,
-    "translatedItems": 20,
+    "translatedItems": 14,
     "failedBatches": [
-      {
-        "category": "世界ニュース",
-        "start": 0,
-        "count": 10,
-        "error": "Expecting value: line 1 column 197 (char 196)"
-      },
       {
         "category": "投資ニュース",
         "start": 0,
         "count": 10,
-        "error": "Expecting value: line 20 column 9 (char 730)"
+        "error": "Expecting ',' delimiter: line 1 column 407 (char 406)"
+      },
+      {
+        "category": "教育ニュース",
+        "start": 0,
+        "count": 10,
+        "error": "Expecting ':' delimiter: line 1 column 851 (char 850)"
       }
     ]
   }
