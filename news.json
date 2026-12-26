@@ -1,131 +1,89 @@
 {
-  "generatedAt": "2026-12-25T16:40:39.825732Z",
+  "generatedAt": "2026-12-26T01:15:15.957236Z",
   "categories": [
     {
       "id": "world",
       "name": "世界ニュース",
       "items": [
         {
-          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "title": "King Charles warns of technology’s potential for harm in Christmas message",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-26T00:19:26Z",
+          "excerpt": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-26T00:00:00Z",
+          "excerpt": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Pro-unification parties agree to form Northern Cyprus government",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-25T23:50:58Z",
+          "excerpt": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
+          "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "AI Disaster Deadlines",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-25T23:31:32Z",
+          "excerpt": "Four powerful people put a date on an AI disaster, all within two weeks.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
           "source": "BBC News",
-          "publishedAt": "2026-12-25T16:19:14Z",
-          "excerpt": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
+          "publishedAt": "2026-12-25T23:21:36Z",
+          "excerpt": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-25T23:08:46Z",
+          "excerpt": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
+          "link": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-25T22:13:39Z",
+          "excerpt": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+          "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-25T21:58:09Z",
+          "excerpt": "Analyst criticises closure of Al Jazeera in Pakistan",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "source": "BBC News",
+          "publishedAt": "2026-12-25T21:15:05Z",
+          "excerpt": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
           "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "translated",
-          "titleJa": "米国の嵐でクリスマスに20万戸以上が停電し、交通機関も混乱",
-          "summaryJa": [
-            "クリスマスに米国を襲った嵐により、20万戸以上で停電が発生しました。",
-            "北東部が最も大きな被害を受けています。",
-            "これまでに約1500便のフライトが遅延し、350便以上が欠航となりました。"
-          ]
-        },
-        {
-          "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T16:09:27Z",
-          "excerpt": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
-          "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-          "translationStatus": "translated",
-          "titleJa": "韓国への旅行者86万人のデータがAIによるハッキングの疑いで流出",
-          "summaryJa": [
-            "韓国を訪れた旅行者86万人のデータが侵害される大規模な情報漏洩が発生しました。",
-            "当局が事件の捜査を行っています。",
-            "流出したデータには氏名、生年月日、パスポートの詳細が含まれています。"
-          ]
-        },
-        {
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "source": "BBC News",
-          "publishedAt": "2026-12-25T16:09:00Z",
-          "excerpt": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-          "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "translated",
-          "titleJa": "ローマ教皇がクリスマスの祝福でウクライナ、ガザ、スーダンの子どもたちのために祈念",
-          "summaryJa": [
-            "教皇がクリスマスの祝福において、ウクライナ、ガザ、スーダンの子どもたちのために祈りました。",
-            "継続する紛争の暗黒面について言及しました。",
-            "孤独な人々や家を失った人々が経験する闇についても語りました。"
-          ]
-        },
-        {
-          "title": "Europe’s far right says it is saving Christmas; but from whom?",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T15:11:51Z",
-          "excerpt": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
-          "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Finland says it likely shot down an armed Russian cruise missile",
+          "title": "UK homeless remain on streets despite PM’s festive pledge",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T15:10:00Z",
-          "excerpt": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-          "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-          "translationStatus": "translated",
-          "titleJa": "フィンランド、武装したロシアの巡航ミサイルを撃墜した可能性を発表",
-          "summaryJa": [
-            "フィンランドは、武装したロシアの巡航ミサイルをおそらく撃墜したと発表しました。",
-            "これを受けて同国はロシア大使を召喚しました。",
-            "大統領は、フィンランドが故意に狙われた証拠はないとの認識を示しています。"
-          ]
-        },
-        {
-          "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T15:02:20Z",
-          "excerpt": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
-          "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+          "publishedAt": "2026-12-25T20:56:10Z",
+          "excerpt": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
           "translationStatus": "failed"
-        },
-        {
-          "title": "Why are tensions high between the US and Cuba right now?",
-          "source": "BBC News",
-          "publishedAt": "2026-12-25T14:55:53Z",
-          "excerpt": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-          "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "translated",
-          "titleJa": "米国とキューバの間で今、緊張が高まっている理由とは",
-          "summaryJa": [
-            "一連の経済制裁が行われています。",
-            "トランプ氏による軍事行動の威嚇がエスカレートしています。",
-            "これらにより、キューバとの間の緊張が過去最高レベルに高まっています。"
-          ]
-        },
-        {
-          "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T14:29:32Z",
-          "excerpt": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
-          "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-          "translationStatus": "translated",
-          "titleJa": "ローマ教皇、クリスマスの祝福でガザ・スーダン・ウクライナの苦難を嘆く",
-          "summaryJa": [
-            "教皇がクリスマスの祝福演説で、ガザ、スーダン、ウクライナでの苦しみを嘆きました。",
-            "AIの脅威についても言及しました。",
-            "共に築き上げる姿勢を欠いた人々の「利益と成功への渇望」を批判しました。"
-          ]
-        },
-        {
-          "title": "China launches remote-sensing satellites",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T14:28:11Z",
-          "excerpt": "China launches remote-sensing satellites",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T14:15:09Z",
-          "excerpt": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
-          "translationStatus": "translated",
-          "titleJa": "サンタはどこに：間違い電話がクリスマスの伝統を生んだ経緯",
-          "summaryJa": [
-            "1955年の間違い電話がきっかけとなりました。",
-            "北米航空宇宙防衛司令部（NORAD）によるサンタ追跡のクリスマスの伝統が始まりました。",
-            "この伝統は現在まで続いています。"
-          ]
         }
       ]
     },
@@ -134,143 +92,143 @@
       "name": "日本ニュース",
       "items": [
         {
-          "title": "“ヤマトリノ”「浅はかな行動で反省」起訴内容認める 麻薬取締法違反の罪(テレビ朝日系（ANN）)",
+          "title": "事件解決願い有志が集会 世田谷一家殺害26年を前に(共同通信)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-25T15:59:08Z",
-          "excerpt": "「ヤマトリノ」の名前で活動し、麻薬取締法違反の罪に問われている女が初公判で起訴内容を認めました。 田澤梨乃被告は9月、東京・港区六本木の自宅マンションで元交際相手の福本康太被告とともにケタミン約0.0",
-          "link": "https://news.yahoo.co.jp/articles/bc2ecf06738e9120485bcc58df03d2bdc02525d6?source=rss",
+          "publishedAt": "2026-12-26T01:10:47Z",
+          "excerpt": "東京都世田谷区の住宅で2000年12月、会社員宮沢みきおさん＝当時（44）＝一家4人が殺害された事件が未解決のまま26年となるのを前に、地元住民ら有志が26日、解決を願って現場近くの公園で集会を開いた",
+          "link": "https://news.yahoo.co.jp/articles/41452257de9799b8166eb3e61e056209f4fb5e5e?source=rss",
           "translationStatus": "translated",
-          "titleJa": "「ヤマトリノ」こと田澤被告、初公判で起訴内容認める 麻薬取締法違反",
+          "titleJa": "世田谷一家殺害事件から26年、地元住民らが解決を願い集会",
           "summaryJa": [
-            "「ヤマトリノ」の名で活動する田澤梨乃被告が初公判で起訴内容を認めました。",
-            "9月に東京・港区六本木の自宅マンションでケタミンを所持した罪に問われています。",
-            "元交際相手の福本康太被告とともに事件に関与していました。"
+            "東京都世田谷区で2000年12月に宮沢みきおさん一家4人が殺害された事件が未解決のまま26年を迎えることになりました。",
+            "これに先立ち、26日に地元住民らの有志が現場近くの公園で集会を開きました。",
+            "参加者らは事件の早期解決を強く願いました。"
           ]
         },
         {
-          "title": "連日発生の強盗致傷事件 2業者に同じ名義の身分証(テレビ朝日系（ANN）)",
+          "title": "保育士の給与格差縮小へ補正ルール こども家庭庁が公定価格の地域区分見直し案(福祉新聞WEB)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-25T15:56:09Z",
-          "excerpt": "名古屋市で起きた2件の強盗致傷事件で、襲われた時計買い取り業者はいずれも同じ名義の身分証で商談を持ちかけられていたことが分かりました。 名古屋市内では22日と23日に時計買い取り業者が襲われる事件が2",
-          "link": "https://news.yahoo.co.jp/articles/961f210633a6dbeb0b9cfcbc088ea31e7079d04c?source=rss",
+          "publishedAt": "2026-12-26T01:00:55Z",
+          "excerpt": "保育士給与の原資となる公定価格の地域区分を巡り、こども家庭庁は昨年12月14日に見直し案を示した。他自治体への通勤状況を踏まえた補正ルールを設けるほか、見直しに伴い支給割合が大幅に下がる自治体へ緩和措",
+          "link": "https://news.yahoo.co.jp/articles/e765bf8cd3f828f2b5604dc853cd8656211979c9?source=rss",
           "translationStatus": "translated",
-          "titleJa": "名古屋の強盗致傷事件、被害の2業者に同じ名義の身分証提示",
+          "titleJa": "こども家庭庁、保育士給与の地域区分見直し案を提示へ",
           "summaryJa": [
-            "名古屋市内で相次いで起きた時計買い取り業者を狙った強盗致傷事件です。",
-            "襲われた2つの業者は、いずれも同じ名義の身分証で商談を持ちかけられていました。",
-            "連日発生している事件に関連性があるとみられています。"
+            "保育士の給与の原資となる公定価格の地域区分について、こども家庭庁が見直し案を示しました。",
+            "他自治体への通勤状況を考慮した新たな補正ルールが設けられます。",
+            "支給割合が大幅に下がる自治体に対しては、緩和措置が講じられます。"
           ]
         },
         {
-          "title": "“私的訓練”で自衛官死亡「適切に共有されず」 特別監察の調査状況を公表 (テレビ朝日系（ANN）)",
+          "title": "“ヤマトリノ”で活動の女「浅はかな行動で反省」(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-25T15:54:10Z",
-          "excerpt": "「私的な訓練」に参加した陸上自衛官が死亡した事件で、防衛省は遺族からの情報が適切に共有されなかったなどとする調査状況を公表しました。小泉防衛大臣「積極的に情報を取りにいくという姿勢が見られなかった、こ",
-          "link": "https://news.yahoo.co.jp/articles/b1fc869d6739bc49302a365ff826802b55c13626?source=rss",
+          "publishedAt": "2026-12-26T01:00:38Z",
+          "excerpt": "「ヤマトリノ」の名前で活動し、麻薬取締法違反の罪に問われている女が初公判で起訴内容を認めました。【映像】送検の際にポーズをとる田澤被告（実際の様子） 田澤梨乃被告（27）は9月に東京・港区六本木の自宅",
+          "link": "https://news.yahoo.co.jp/articles/c3e3c05d25f9e3b7f53a560602ca4939392b7bb5?source=rss",
           "translationStatus": "translated",
-          "titleJa": "自衛官死亡の私的訓練、遺族からの情報「適切に共有されず」",
+          "titleJa": "「ヤマトリノ」で活動の田澤被告、初公判で起訴内容を認める",
           "summaryJa": [
-            "私的な訓練に参加した陸上自衛官が死亡した事件に関する調査状況が公表されました。",
-            "防衛省は、遺族からの情報が適切に共有されていなかったと明らかにしました。",
-            "積極的に情報を取りにいく姿勢が見られなかったなどと指摘されています。"
+            "「ヤマトリノ」の名前で活動し、麻薬取締法違反の罪に問われている田澤梨乃被告が初公判に出廷しました。",
+            "被告は起訴内容を認めました。",
+            "「浅はかな行動で反省している」と述べています。"
           ]
         },
         {
-          "title": "名鉄名古屋本線で人身事故 運転再開(レスキューナウニュース)",
+          "title": "【SDGs】湖底からごみを回収し美しい湖を次世代へつなぐ(テレビ朝日系（ANN）)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-25T15:00:00Z",
-          "excerpt": "今伊勢駅構内で発生した人身事故の影響で、名鉄名古屋本線は名鉄一宮～新木曽川駅間の運転を見合わせていましたが、23:54頃、運転を再開しました。なお、ダイヤが乱れています。",
-          "link": "https://news.yahoo.co.jp/articles/addc8cbc6886bc22a98949091cb5cfa56c1c32bd?source=rss",
+          "publishedAt": "2026-12-26T01:00:37Z",
+          "excerpt": "いつまでも魚が生息できる環境づくりに取り組むショータ・ジェンキンスさん。栃木県の中禅寺湖は、釣りの人気スポットである一方で、湖底に放置された釣り糸やルアーが根掛かりとなり、湖の自然環境に悪影響を与える",
+          "link": "https://news.yahoo.co.jp/articles/6a16348b63ecd8afad8431d2312f2005b2361215?source=rss",
           "translationStatus": "translated",
-          "titleJa": "名鉄名古屋本線、人身事故で一時見合わせも運転再開",
+          "titleJa": "中禅寺湖の湖底からごみ回収、次世代へ美しい環境をつなぐ取り組み",
           "summaryJa": [
-            "今伊勢駅構内で発生した人身事故の影響で運転見合わせが発生しました。",
-            "名鉄一宮～新木曽川駅間で一時見合わせとなっていましたが、運転を再開しました。",
-            "現在もダイヤの乱れが続いています。"
+            "栃木県の中禅寺湖で、魚が生息しやすい環境を守るための活動が行われています。",
+            "人気の釣りスポットである一方、湖底には放置された釣り糸やルアーが残されています。",
+            "これらが根掛かりを起こし、自然環境へ悪影響を及ぼしているためごみの回収が進められています。"
           ]
         },
         {
-          "title": "成田山新勝寺で大しめ縄の飾り付け 新年を迎える準備整う (テレビ朝日系（ANN）)",
+          "title": "ふるさと納税返礼品「アワビ」韓国産と表示せず「オリーブアワビ」として販売…農林水産省が香川県三豊市の水産業者に不適正表示の改善指導(RSK山陽放送)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-25T14:59:16Z",
-          "excerpt": "今年も残すところ1週間です。千葉県の成田山新勝寺では正月の初詣客を迎える大しめ縄が飾り付けられました。 大本堂の前に運ばれてきたのは職人たちが2カ月かけて「わら」を手で編み上げた大しめ縄です。 長さ6",
-          "link": "https://news.yahoo.co.jp/articles/51e62b7b342fac6ca1392a46a2886f60700b557f?source=rss",
+          "publishedAt": "2026-12-26T01:00:35Z",
+          "excerpt": "■ふるさと納税の「アワビ」で不適正な行為ふるさと納税の返礼品のアワビについて、韓国産など必要な表記をせずに販売するなど約583キロに不適正な表示をしたとして香川県三豊市の水産業者が農林水産省から改善指",
+          "link": "https://news.yahoo.co.jp/articles/cac9032f5bf5204a9cbf82965f340d093a654da6?source=rss",
           "translationStatus": "translated",
-          "titleJa": "成田山新勝寺で大しめ縄の飾り付け、正月を迎える準備完了",
+          "titleJa": "香川県の水産業者に改善指導、アワビの不適正表示で農林水産省",
           "summaryJa": [
-            "千葉県の成田山新勝寺で、正月の初詣客を迎える大しめ縄の飾り付けが行われました。",
-            "職人たちが2カ月かけて「わら」を手で編み上げた大しめ縄が大本堂前に運ばれました。",
-            "年末を迎え、新年の準備を着々と整えています。"
+            "香川県三豊市の水産業者が、ふるさと納税の返礼品であるアワビをめぐり不適正な表示を行いました。",
+            "韓国産など必要な表記をせず、「オリーブアワビ」として約583キロを販売していました。",
+            "この問題を受け、農林水産省は同業者に対して改善指導を行いました。"
           ]
         },
         {
-          "title": "半蔵門線が全線で運転を再開、ダイヤ乱れ 永田町駅で車内点検のため一時見合わせ(産経新聞)",
+          "title": "「2026年の漢字」は？ 年の瀬にあたり(ニッポン放送)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-25T14:47:48Z",
-          "excerpt": "東京メトロによると、半蔵門線は25日午後11時ごろ、全線で運転を再開した。ダイヤが乱れている。25日午後10時9分ごろ、永田町駅での車内点検のため、一時全線で運転を見合わせていた。",
-          "link": "https://news.yahoo.co.jp/articles/03df24ca2c3d4e06caceaac3e4c2c68b2d1c0436?source=rss",
+          "publishedAt": "2026-12-26T01:00:14Z",
+          "excerpt": "2026年もあと少し。例年通り「2026年の漢字」を取り上げます。12月14日に日本漢字能力検定協会から発表された「今年の漢字」は「嵐」でした。国民的アイドルグループ「嵐」が活動終了、8月の千葉豪雨、",
+          "link": "https://news.yahoo.co.jp/articles/d6a176dfdfd5bd1949e6c68ae5adf78827c27f25?source=rss",
           "translationStatus": "translated",
-          "titleJa": "東京メトロ半蔵門線、全線で運転再開もダイヤ乱れ続く",
+          "titleJa": "今年の漢字は「嵐」、活動終了や災害を振り返る年の瀬",
           "summaryJa": [
-            "東京メトロは、半蔵門線が全線で運転を再開したと発表しました。",
-            "永田町駅での車内点検のため、一時全線で運転を見合わせていました。",
-            "運転再開後もダイヤの乱れが発生しています。"
+            "日本漢字能力検定協会が発表した今年の漢字は「嵐」に決定しました。",
+            "国民的アイドルグループ「嵐」の活動終了などが選定の背景にあります。",
+            "また、8月に発生した千葉豪雨なども念頭に置かれた年の瀬となりました。"
           ]
         },
         {
-          "title": "東京メトロ半蔵門線で乗客のスマホ発火 一部区間で運転見合わせ(テレビ朝日系（ANN）)",
+          "title": "暴走するAIから共生するAIへ、人工生命的なアプローチがカギ(Forbes JAPAN)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-25T14:46:17Z",
-          "excerpt": "東京メトロ半蔵門線は乗客のスマートフォンが発火した影響で現在、一部の区間で運転を見合わせています。 東京メトロによりますと、25日午後10時ごろ、半蔵門線の永田町駅で停車中の電車内で乗客のスマートフォ",
-          "link": "https://news.yahoo.co.jp/articles/6fcaad34512beb011d804f147a467dedfc596622?source=rss",
+          "publishedAt": "2026-12-26T01:00:00Z",
+          "excerpt": "Forbes JAPAN2027年2月号（2026年12月24日発売号）の特集は「GLOBAL OUTLOOK2027 新時代を切り拓く 2027年総予測」。世界秩序の混乱、AIの危険性、気候変動によ",
+          "link": "https://news.yahoo.co.jp/articles/c10f3e5a742ec1e2bc691d2479e576c8ce95bd20?source=rss",
           "translationStatus": "translated",
-          "titleJa": "東京メトロ半蔵門線、乗客のスマホ発火で一時運転見合わせ",
+          "titleJa": "暴走するAIから共生へ、人工生命のアプローチに注目が集まる",
           "summaryJa": [
-            "東京メトロ半蔵門線で乗客のスマートフォンが発火するトラブルが発生しました。",
-            "永田町駅に停車中の電車内で起きたもので、一部区間で運転を見合わせました。",
-            "車内点検などの対応が行われました。"
+            "Forbes JAPANの特集において、新時代を切り拓くための予測が取り上げられています。",
+            "世界秩序の混乱や気候変動に加え、AIの危険性が大きなテーマとなっています。",
+            "暴走するAIから共生するAIへ移行するため、人工生命的なアプローチがカギになると指摘されています。"
           ]
         },
         {
-          "title": "【全国の雪】26日（土）は21道府県で警報級の大雪のおそれ 近畿で70センチの降雪予想 JPCZも発生か 年末寒波で東京・大阪・福岡も雪予想【全国の雪シミュレーション・16日間天気予報】気象庁(MBC南日本放送)",
+          "title": "年末の帰省ラッシュが本格化 各地で駅や空港が混雑(共同通信)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-25T14:32:13Z",
-          "excerpt": "■26日（土）昼前にかけて札幌周辺で大雪のおそれ 近畿では夕方までの24時間に最大70センチの予想▼【画像を見る】26日（土）は21道府県で警報級の大雪のおそれ 全国の雪シミュレーション26日（土）〜",
-          "link": "https://news.yahoo.co.jp/articles/71208038c60b4324b0ad4934282e5ef951609f88?source=rss",
+          "publishedAt": "2026-12-26T00:59:15Z",
+          "excerpt": "年末年始の帰省や旅行によるラッシュが26日、本格的に始まった。各地の主要駅や空港は、古里や観光地に向かう人で混雑。長期間の休みが取りづらい日並びのため、JR各社ではピーク日に予約が集中し、日程をずらし",
+          "link": "https://news.yahoo.co.jp/articles/194238f4f09fec5a195e1567225be4942c11de0a?source=rss",
           "translationStatus": "translated",
-          "titleJa": "26日は21道府県で警報級の大雪のおそれ、年末寒波が到来",
+          "titleJa": "年末の帰省ラッシュが本格化、各地の駅や空港で混雑広がる",
           "summaryJa": [
-            "26日にかけて、全国の21道府県で警報級の大雪となるおそれが出ています。",
-            "近畿地方では最大70センチの降雪が予想されています。",
-            "東京、大阪、福岡などでも雪が予想され、警戒が呼びかけられています。"
+            "年末年始に向けた帰省や旅行のラッシュが26日に本格的にスタートしました。",
+            "古里や観光地へ向かう人々で、各地の主要駅や空港は混雑を見せています。",
+            "日並みの影響で休みが取りづらく、ピーク日に予約が集中する傾向となっています。"
           ]
         },
         {
-          "title": "【東京首都圏の雪】26日（土）午後は東京23区や横浜でも雪か 箱根から多摩・秩父で3センチ、関東南部の平地で1センチの降雪予想 年末寒波【関東甲信の雪シミュレーション・年末年始16日間天気予報】気象庁(MBC南日本放送)",
+          "title": "“私的訓練” 容疑者のスマホに暴行の様子(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-25T14:30:32Z",
-          "excerpt": "■26日（土）夕方までの24時間に関東南部の平地で1センチの降雪予想 東京や横浜で雪が降るのはいつ?▼【画像を見る】26日（土）は東京23区でも雪か 首都圏・関東甲信の雪シミュレーション26日（土）〜",
-          "link": "https://news.yahoo.co.jp/articles/d675f0d1d4075d70182b4093630a6fadf37a797a?source=rss",
+          "publishedAt": "2026-12-26T00:54:14Z",
+          "excerpt": "「私的な訓練」に参加した陸上自衛官が死亡した事件では、容疑者のスマートフォンに死亡した自衛官が暴行される様子が記録されていたことが分かりました。【映像】“私的訓練” 容疑者のスマホに暴行の様子 元自衛",
+          "link": "https://news.yahoo.co.jp/articles/de2544eaeecf045a87fe8c10a37da20dcebf3aac?source=rss",
           "translationStatus": "translated",
-          "titleJa": "東京首都圏でも26日午後に雪か、関東南部の平地で降雪予想",
+          "titleJa": "「私的訓練」事件、容疑者スマホに暴行の様子が記録される",
           "summaryJa": [
-            "26日夕方までの24時間に関東南部の平地で降雪が予想されています。",
-            "東京23区や横浜でも雪が降る可能性があります。",
-            "箱根から多摩、秩父などで積雪や降雪への注意が呼びかけられています。"
+            "陸上自衛官が死亡した「私的訓練」をめぐる事件で新たな事実が判明しました。",
+            "容疑者のスマートフォンに、死亡した自衛官が暴行を受けている様子が記録されていました。",
+            "警察などが当時の状況について捜査を進めています。"
           ]
         },
         {
-          "title": "【大雪警戒】26日から27日にかけ山地だけでなく平地でも「大雪」 24時間降雪量は山陰・山陽の山地で「60センチ」予想 警報級の大雪となる見込み 普段雪の少ない太平洋側でも「大雪」となるおそれ(BSS山陰放送)",
+          "title": "連日発生“強盗致傷” 2業者に同じ名義の身分証(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-25T14:00:34Z",
-          "excerpt": "日本付近は26日から27日にかけて、強い冬型の気圧配置となるため、山沿いや山地だけでなく平地でも大雪となるでしょう。北日本と西日本の日本海側を中心に、積雪や路面の凍結による交通障害に警戒し、東日本の日",
-          "link": "https://news.yahoo.co.jp/articles/169d0881923d9a8399907836e12ad094a516ed7a?source=rss",
+          "publishedAt": "2026-12-26T00:51:17Z",
+          "excerpt": "名古屋市で起きた2件の強盗致傷事件で、襲われた時計買い取り業者はいずれも同じ名義の身分証で商談を持ちかけられていたことが分かりました。【映像】現場周辺を捜査する様子 名古屋市内では22日と23日に、時",
+          "link": "https://news.yahoo.co.jp/articles/88df7f883e34cec8f39e45ba9a4524d91c8431cd?source=rss",
           "translationStatus": "translated",
-          "titleJa": "山地から平地まで大雪警戒、26日から27日に強い冬型の気圧配置",
+          "titleJa": "名古屋の強盗致傷事件、2件の被害業者に同一名義の身分証提示",
           "summaryJa": [
-            "日本付近は強い冬型の気圧配置となり、山地だけでなく平地でも大雪が予想されます。",
-            "山陰や山陽の山地では24時間降雪量が60センチに達する見込みです。",
-            "交通障害への警戒や、普段雪の少ない太平洋側でも大雪への注意が必要です。"
+            "名古屋市内で連続して発生した強盗致傷事件について新たな共通点が浮上しました。",
+            "襲われた2件の時計買い取り業者は、いずれも同じ名義の身分証で商談を持ちかけられていました。",
+            "警察が事件の関連性を視野に捜査を行っています。"
           ]
         }
       ]
@@ -280,12 +238,60 @@
       "name": "投資ニュース",
       "items": [
         {
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-25T20:30:00Z",
+          "excerpt": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+          "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "「夜も眠れない」：暴走したAIエージェントが銀行口座や貯金を空にする恐れ",
+          "summaryJa": [
+            "米国家安全保障局（NSA）がAIの自己改善能力について警告を発した。",
+            "AIの急速な進化が現在のセキュリティ防衛網を圧倒する懸念がある。",
+            "個人の資産管理や安全保障上の大きなリスクとして浮上している。"
+          ]
+        },
+        {
+          "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-25T20:12:00Z",
+          "excerpt": "“Her employer does not offer any retirement plan.”",
+          "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "39歳で年収11.5万ドル、家賃無料の娘：老後資金は3万ドル、今からの立て直しは遅すぎるか",
+          "summaryJa": [
+            "39歳の女性が年収11万5000ドルを得ており家賃は無料である。",
+            "現時点で老後資金として3万ドルを保有している状態にある。",
+            "勤務先が退職金制度を提供していないという悩み相談が寄せられた。"
+          ]
+        },
+        {
+          "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-25T19:15:00Z",
+          "excerpt": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+          "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "職場の嫌われ者にシークレット・サンタ：名著『人を動かす』をプレゼントすべきか",
+          "summaryJa": [
+            "職場で不人気な同僚に対するシークレット・サンタの贈り物の話題である。",
+            "その同僚は挨拶せず不機嫌な態度や無視をすることが多いという。",
+            "25ドルの自己啓発書を買うべきかという相談が持ち上がっている。"
+          ]
+        },
+        {
           "title": "Is it fair to ask a family member for a loan right before Christmas?",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-25T14:30:00Z",
+          "publishedAt": "2026-12-25T18:33:00Z",
           "excerpt": "“I participate in a 12-step program and enabling is something we don’t do.”",
           "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "クリスマスの直前に家族へお金の無心をするのは公平といえるか",
+          "summaryJa": [
+            "クリスマスを目前に控えた時期に家族へ借金を申し出る是非についての話題。",
+            "相談者は12ステップ・プログラムに参加している立場にある。",
+            "依存症などの問題において「イネーブルメンツ（過度な援助）」をしない方針が語られている。"
+          ]
         },
         {
           "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -293,15 +299,13 @@
           "publishedAt": "2026-12-25T13:30:00Z",
           "excerpt": "“I have no other income beyond Social Security, which I started receiving at 62.”",
           "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-25T12:30:00Z",
-          "excerpt": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-          "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "不動産売却で250万ドルを手にしたが、年15万ドルの家賃収入をどう補うか",
+          "summaryJa": [
+            "物件を250万ドルで売却したものの年15万ドルの家賃収入の代替に悩む投資家の相談。",
+            "相談者は自分をウォーレン・バフェットのようではないと謙遜している。",
+            "62歳から受給している社会保障以外に他の収入源がない状況である。"
+          ]
         },
         {
           "title": "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -309,7 +313,13 @@
           "publishedAt": "2026-12-25T12:00:01Z",
           "excerpt": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
           "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "AIがサイバー攻撃を加速、ハッカーの手口には見慣れた戦術も",
+          "summaryJa": [
+            "人工知能（AI）の活用によりサイバーセキュリティの状況が変化している。",
+            "専門家にとってゲームのルールが変わる一方で、ハッカーは使い慣れた侵入戦術も使用している。",
+            "攻撃のスピードが増す中で従来の脅威手法も依然として存在している。"
+          ]
         },
         {
           "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
@@ -317,7 +327,13 @@
           "publishedAt": "2026-12-25T11:30:00Z",
           "excerpt": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
           "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "2026年の最も人気を集めたマネーコラム、ウォルマートで働く70代男性の記事",
+          "summaryJa": [
+            "2026年に最も読まれたマネーコラムの話題が取り上げられている。",
+            "ウォルマートで働く70代の男性に関する記事が特に人気を集めた。",
+            "他にも社会保障の将来や、イタリア旅行を巡る夫婦間の議論などが注目された。"
+          ]
         },
         {
           "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
@@ -325,7 +341,13 @@
           "publishedAt": "2026-12-25T10:05:00Z",
           "excerpt": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
           "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "ジョニー・デップの不動産ポートフォリオ：LAやバハマからフランスの邸宅まで",
+          "summaryJa": [
+            "俳優のジョニー・デップが自宅を公開するドキュメンタリーに登場した。",
+            "ロサンゼルスやバハマ、フランスのエステートなどが紹介されている。",
+            "著名人の豪華な不動産コレクションに焦点を当てた内容となっている。"
+          ]
         },
         {
           "title": "Copper faces a $332 billion mining investment gap even as prices slide",
@@ -333,7 +355,13 @@
           "publishedAt": "2026-12-25T02:26:05Z",
           "excerpt": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
           "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "銅価格が下落する一方で、3320億ドルの鉱山投資不足に直面",
+          "summaryJa": [
+            "銅価格が12月中旬に1年ぶりの安値を記録したことが報じられている。",
+            "2050年までの予想される供給不足を解消するには多額の投資が必要である。",
+            "新規鉱山に対して3320億ドルの投資ギャップが存在している。"
+          ]
         },
         {
           "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -341,23 +369,13 @@
           "publishedAt": "2026-12-25T00:22:25Z",
           "excerpt": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy...",
           "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Business is booming in the year-round Christmas town",
-          "source": "CNBC Markets",
-          "publishedAt": "2026-12-24T22:35:24Z",
-          "excerpt": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-          "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-24T21:03:00Z",
-          "excerpt": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings a...",
-          "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "UAEの「スパイ・シェイク」、トランプ家族の仮想通貨銀行の持ち分49%を手放す意向",
+          "summaryJa": [
+            "UAEの関係者がトランプ家が提案する仮想通貨銀行の株式の49%を手放す方針であることが報じられた。",
+            "民主党がトランプ氏側の事業へのUAEの投資や米国政策への影響について調査を準備する中で発生した動きである。",
+            "政治的および規制上の圧力が背景にあるとみられている。"
+          ]
         }
       ]
     },
@@ -365,6 +383,14 @@
       "id": "ai",
       "name": "AIニュース",
       "items": [
+        {
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-25T23:25:29Z",
+          "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regu...",
+          "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "translationStatus": "failed"
+        },
         {
           "title": "Jensen Huang and the dark side of the founder myth",
           "source": "The Verge AI",
@@ -436,14 +462,6 @@
           "excerpt": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine...",
           "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
           "translationStatus": "failed"
-        },
-        {
-          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-23T22:19:38Z",
-          "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-          "translationStatus": "failed"
         }
       ]
     },
@@ -473,13 +491,7 @@
           "publishedAt": "2026-12-24T11:30:00Z",
           "excerpt": "Pom Pom is a sensible elf. She went to community college, got an associate’s degree in dental hygiene and drives an SUV. She worked an offi...",
           "link": "https://www.the74million.org/article/elf-on-the-shelf-moms-and-the-never-ending-labor-of-the-holidays/",
-          "translationStatus": "translated",
-          "titleJa": "エルフ・オン・ザ・シェルフと母親たち、そして終わらない休日の労働",
-          "summaryJa": [
-            "物分かりの良いエルフのキャラクターであるポン・ポンが登場します。",
-            "彼女は短大で歯科衛生の準学士号を取得し、SUVを運転してオフィス勤務の経験もあります。",
-            "休日の時期における母親たちの見えない負担や労働について描かれています。"
-          ]
+          "translationStatus": "failed"
         },
         {
           "title": "ED Restricts APA Accreditation Arm",
@@ -560,7 +572,7 @@
     "enabled": true,
     "limitPerCategory": 10,
     "delaySeconds": 70,
-    "translatedItems": 18,
+    "translatedItems": 20,
     "failedBatches": []
   }
 }
