@@ -1,88 +1,124 @@
 {
-  "generatedAt": "2026-12-28T01:15:42.183205Z",
+  "generatedAt": "2026-12-28T20:09:29.421983Z",
   "categories": [
     {
       "id": "world",
       "name": "世界ニュース",
       "items": [
         {
-          "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+          "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+          "source": "NPR World",
+          "publishedAt": "2026-12-28T19:34:09Z",
+          "excerpt": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere....",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+          "translationStatus": "translated",
+          "titleJa": "トランプ大統領がキューバ攻撃を正当化するためモンロー主義を持ち出す、その歴史とは",
+          "summaryJa": [
+            "ジェームズ・モンローやセオドア・ルーズベルト各代大統領が、米国のラテンアメリカ等への介入を合理化する政策を形成してきました。",
+            "歴史的な外交方針であるモンロー主義が、現代の政治的背景において再び引き合いに出されています。",
+            "米国の対外介入の正当性をめぐる議論の背景として、その歴史的経緯が注目されています。"
+          ]
+        },
+        {
+          "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-28T00:52:59Z",
-          "excerpt": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
-          "link": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+          "publishedAt": "2026-12-28T18:41:07Z",
+          "excerpt": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
+          "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "Serbia’s Saicic set to win presidential vote",
+          "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-28T00:37:14Z",
-          "excerpt": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+          "publishedAt": "2026-12-28T18:40:56Z",
+          "excerpt": "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "「裏切り行為の攻撃だ」キューバ、米国との外交関係を断絶",
+          "summaryJa": [
+            "キューバのブルーノ・ロドリゲス外相は、米軍による空爆後も同国の指導者たちは島を離れないと表明しました。",
+            "両国間の緊張が急速に高まる中、キューバ政府は米国との国交断絶を発表しました。",
+            "今後の両国関係や地域情勢への影響が懸念されています。"
+          ]
+        },
+        {
+          "title": "Damage and destruction at Cuban site after US strikes",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-28T18:20:01Z",
+          "excerpt": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "米国の空爆を受けたキューバの施設で損壊と破壊が発生",
+          "summaryJa": [
+            "米国の空爆がキューバの海軍造船所などを直撃しました。",
+            "ハバナの軍事施設では、兵士らが攻撃による被害状況の確認を行っています。",
+            "軍事施設を中心としたインフラへの影響が確認されています。"
+          ]
+        },
+        {
+          "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-28T18:15:48Z",
+          "excerpt": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
+          "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "ロシアのウクライナ攻撃で8人死亡、プーチン大統領はミサイルがフィンランド領空に入ったことを認める",
+          "summaryJa": [
+            "ロシアの攻撃によりウクライナで8人が死亡しました。",
+            "ロシアのプーチン大統領は、先週巡航ミサイルがフィンランド領空に侵入したことをフィンランドの同僚に伝えました。",
+            "ロシア側はこの事案について「偶発的なもの」であったと説明しています。"
+          ]
+        },
+        {
+          "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-28T17:52:55Z",
+          "excerpt": "US President Donald Trump says Cuba’s weapons programme threatened US security, Cuba rejects the claim.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "トランプ氏：キューバは「わが国本土に対する直接的な脅威であった」",
+          "summaryJa": [
+            "トランプ米大統領は、キューバの兵器計画が米国の安全保障を脅かしたと主張しました。",
+            "キューバ側はこの米国の主張を拒絶し、反発を示しています。",
+            "両国の主張が真っ向から対立する事態となっています。"
+          ]
+        },
+        {
+          "title": "Building in Istanbul collapses onto highway during demolition",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-28T17:37:18Z",
+          "excerpt": "An 11-storey building collapsed onto a highway in Istanbul while it was undergoing controlled demolition.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "After France, who will shape the Sahel?",
+          "title": "Major airlines halt flights to Cuba after US air strikes",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-28T00:33:07Z",
-          "excerpt": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
-          "link": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+          "publishedAt": "2026-12-28T17:12:17Z",
+          "excerpt": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
+          "link": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "米国のキューバ空爆を受け、主要航空会社が同国への飛行を停止",
+          "summaryJa": [
+            "米国の軍事攻撃を受けて、米連邦航空局（FAA）が空域制限を延長しました。",
+            "これに伴い、各航空会社はキューバ領空を迂回するルートへの変更を余儀なくされています。",
+            "安全確保のため、複数の主要航空会社がキューバ便の運航を停止しています。"
+          ]
+        },
+        {
+          "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-28T17:00:00Z",
+          "excerpt": "Greece's migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants.",
+          "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
           "translationStatus": "failed"
         },
         {
-          "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+          "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-28T00:17:14Z",
-          "excerpt": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
-          "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-28T00:09:28Z",
-          "excerpt": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
-          "link": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-28T00:00:00Z",
-          "excerpt": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-27T23:30:10Z",
-          "excerpt": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
-          "link": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-27T23:11:19Z",
-          "excerpt": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.",
-          "link": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-27T23:03:37Z",
-          "excerpt": "Kai Havertz opener cancelled out by Axel Disasi's dramatic equaliser as Premier League leaders and holders frustrated.",
-          "link": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-27T22:41:07Z",
-          "excerpt": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+          "publishedAt": "2026-12-28T16:58:49Z",
+          "excerpt": "In Sudanese displacement camp, destitute mothers divide and sell prescribed malnutrition paste to buy basic items.",
+          "link": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
           "translationStatus": "failed"
         }
       ]
@@ -92,143 +128,153 @@
       "name": "日本ニュース",
       "items": [
         {
-          "title": "悪質ぼったくり 「代金50万円、カード不正利用で計100万円」請求される(テレビ朝日系（ANN）)",
+          "title": "自民党が衆院選・県議補選で圧勝した2026年 福島県内で鮮明になった与野党の明暗 次の県議選へそれぞれの思惑(FNNプライムオンライン)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-28T01:06:19Z",
-          "excerpt": "繁華街で飲み歩いていた男性。会計で告げられた料金は、なんと50万円。被害はそれだけにとどまりませんでした。（「グッド！モーニング」2026年12月28日放送分より）ぼったくり被害に遭った男性「やられた",
-          "link": "https://news.yahoo.co.jp/articles/3b42cfbdc4e660b17bf9a2d071d4e769aa47fb32?source=rss",
+          "publishedAt": "2026-12-28T20:00:42Z",
+          "excerpt": "2026年、福島県内の政治は自民党の強さが際立つ一年となった。衆院選では全小選挙区で勝利し、県議補選でも完勝。一方、野党は候補者を擁立できない厳しい状況に。次の県議選を見据え、与野党それぞれの思惑が交",
+          "link": "https://news.yahoo.co.jp/articles/f15ce645b0c3da8786f98188f3c2b019cfd4cca8?source=rss",
           "translationStatus": "translated",
-          "titleJa": "悪質ぼったくり被害 50万円請求に加えカードも不正利用",
+          "titleJa": "2026年福島県の政治動向、自民党が衆院選・県議補選で圧勝",
           "summaryJa": [
-            "繁華街で飲み歩いていた男性が、高額な料金を請求される被害に遭いました。",
-            "会計時に告げられた金額は50万円にのぼりました。",
-            "さらにカードの不正利用により、総額100万円の被害を受けたことが報じられています。"
+            "2026年の福島県内政治で、自民党の強さが際立つ一年となりました。",
+            "衆院選の全小選挙区での勝利に加え、県議補選でも完勝を収めました。",
+            "一方の野党は候補者擁立が困難な状況となり、与野党の明暗が分かれました。",
+            "次の県議選を見据え、双方の陣営で様々な思惑が交錯しています。"
           ]
         },
         {
-          "title": "刑執行もう1人は西山省三死刑囚(共同通信)",
+          "title": "「もみ」「押し」も自在！AIで満足度が大いに上がった家電、マッサージチェア、その驚きの実力とは？(Wedge（ウェッジ）)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-28T01:04:19Z",
-          "excerpt": "28日午前に死刑が執行されたもう1人は、強盗殺人事件で服役、仮釈放中の1992年、広島県福山市で女性を殺害し預金通帳を奪ったとして再び強盗殺人罪などで死刑が確定した西山省三死刑囚。関係者が明らかにした",
-          "link": "https://news.yahoo.co.jp/articles/bade4d076ad363184c8989a92ab31564d267da5f?source=rss",
+          "publishedAt": "2026-12-28T20:00:37Z",
+          "excerpt": "AIが実用化に近づいている。今までもAI搭載をうたう家電は数多くあるが、多くの場合、「自動プログラム」と「AI」の違いが感じられない。なぜかというと、AIはビッグデータを元に「自分で判断」して動作する",
+          "link": "https://news.yahoo.co.jp/articles/07a1e74a9eff0346dba106a33ddf413fad816351?source=rss",
           "translationStatus": "translated",
-          "titleJa": "死刑執行 もう1人は西山省三死刑囚",
+          "titleJa": "AI搭載のマッサージチェアが進化、驚きの実力を発揮",
           "summaryJa": [
-            "28日午前に死刑が執行されたもう1人の死刑囚についての情報が明らかになりました。",
-            "対象となったのは、西山省三死刑囚であることが関係者への取材で分かりました。",
-            "西山死刑囚は、1992年に広島県福山市で女性を殺害し現金を奪った罪などに問われていました。"
+            "AIの実用化が進み、家電の分野でも新たな変化が見られます。",
+            "従来のAI搭載家電は自動プログラムと違いが分かりにくい課題がありました。",
+            "しかし最新のAIは、ビッグデータを元に自ら判断して動作します。",
+            "マッサージチェアでは「もみ」や「押し」を自在に行い、満足度を大きく高めています。"
           ]
         },
         {
-          "title": "住宅街に現れた親子グマ、地下水路に潜んだ１頭はなぜ２０日間も捕まらなかったのか 雨の朝、１センチの壁とともに崩れた捕獲のシナリオ(47NEWS)",
+          "title": "缶詰業界の近代化に貢献 東洋製缶グループホールディングス【経済トレンド／わが社のあの時】(共同通信)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-28T01:02:22Z",
-          "excerpt": "今年１１月、群馬県前橋市の住宅街に、親子とみられるクマが出た。子グマはその日のうちに駆除されたが、母グマは地下水路に逃げ込んだ。学校は休校になり、市役所では「クマを殺すな」とのクレームの電話が鳴り続け",
-          "link": "https://news.yahoo.co.jp/articles/eb9c01f4f4499b34e069323150f96a3c12dcebb5?source=rss",
+          "publishedAt": "2026-12-28T20:00:12Z",
+          "excerpt": "総合容器メーカー。創業者の高碕達之助らが1917年、大阪市で東洋製缶を設立したのが始まりだ。当時、缶詰業者自らが手工業で製缶も手がける場合が多く、寸法もまちまちで生産効率が悪かった。米国やメキシコで缶",
+          "link": "https://news.yahoo.co.jp/articles/32cd79e6f90b80a1f5da94c61cb88ae792e321bc?source=rss",
           "translationStatus": "translated",
-          "titleJa": "住宅街の親子グマ 地下水路に逃げ込んだ母グマの捕獲劇",
+          "titleJa": "東洋製缶グループ、缶詰業界の近代化に果たした歩み",
           "summaryJa": [
-            "今年11月、群馬県前橋市の住宅街に親子とみられるクマが出没しました。",
-            "子グマはその日のうちに駆除されましたが、母グマは地下水路に逃げ込みました。",
-            "周辺では学校が休校になり、市役所へは連日苦情の電話が寄せられるなど大きな騒動となりました。"
+            "総合容器メーカーの東洋製缶は1917年に大阪市で設立されました。",
+            "創業者は高碕達之助らで、当時の缶詰業界は手工業による製缶が主流でした。",
+            "業者ごとに寸法が異なるなど生産効率の悪さが課題となっていました。",
+            "同社はこうした状況を改善し、日本の缶詰業界の近代化に貢献しました。"
           ]
         },
         {
-          "title": "周囲は「ヒモになるの？」 仕事を辞め、海外赴任の妻に同行した“駐夫” キャリアを中断する生き方 #マイノーマル(関西テレビ)",
+          "title": "「AIに負けません」ひふみんが残した言葉 茂木健一郎氏が追悼講演(日刊スポーツ)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-28T01:00:57Z",
-          "excerpt": "「会社辞めてついて行って何するの？」「ヒモになるの？」樋口雄紀さん（36）が現在暮らすフランスへの渡航前にかけられた言葉だ。樋口さんは当時婚約者だった妻が2021年に海外赴任することになり、同行するこ",
-          "link": "https://news.yahoo.co.jp/articles/642d80469f29a847db47d7c31ac1dff122779928?source=rss",
+          "publishedAt": "2026-12-28T20:00:02Z",
+          "excerpt": "2026年（令8）は、さまざまな業界で地位を確立した多くの人が亡くなった。将棋界では記録にも記憶にも残る名棋士、加藤一二三名誉十段が1月22日、肺炎のため86歳で死去した。熱心なキリスト教徒で、名人な",
+          "link": "https://news.yahoo.co.jp/articles/def5c1f8f29adc7c1bb4bdc2ffc8f6e0cd0e24d1?source=rss",
           "translationStatus": "translated",
-          "titleJa": "海外赴任の妻に同行した男性 キャリア中断の生き方を選択",
+          "titleJa": "名棋士・加藤一二三氏を偲ぶ、茂木健一郎氏が追悼講演",
           "summaryJa": [
-            "海外赴任が決まった妻に同行するため、仕事を辞めて渡航した男性の生き方が注目を集めています。",
-            "周囲からは「ヒモになるのか」などの心無い言葉をかけられることもありました。",
-            "パートナーの転勤に伴うキャリアの中断や、新たな生き方についての議論が紹介されています。"
+            "2026年は各界で足跡を残した多くの著名人が世を去りました。",
+            "将棋界で名誉十段を務めた加藤一二三氏が、1月22日に肺炎のため86歳で死去しました。",
+            "加藤氏は記録にも記憶にも残る著名な名棋士として知られていました。",
+            "熱心なキリスト教徒でもあり、その生前の言葉や功績が偲ばれています。"
           ]
         },
         {
-          "title": "「温泉街が壊滅する可能性も」借金返済中に2度目の被災…復旧に約10億円 熊本の老舗旅館に聞く震災の爪痕(ABEMA TIMES)",
+          "title": "部下の健康情報、無断で伝える 茨城、小学校管理職を厳重注意(共同通信)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-28T01:00:36Z",
-          "excerpt": "10年で再び大地震に見舞われた熊本県。都市部では日常が戻りつつある一方、県南部に位置する八代市では観光や文化の拠点が深刻な被害を受けたままだ。『ABEMA Prime』では、いまだ爪痕が残る地域の現状",
-          "link": "https://news.yahoo.co.jp/articles/277a6cbf8e066a3289dcb35a889e54e6077de7c7?source=rss",
+          "publishedAt": "2026-12-28T19:48:03Z",
+          "excerpt": "茨城県守谷市の市立小の管理職が、部下の教員の健康情報を断りなく他の教職員に伝えたのはパワハラに当たるとして、市教育委員会は29日までに、管理職を厳重注意した。市教委と県教委への取材で分かった。 市教委",
+          "link": "https://news.yahoo.co.jp/articles/3e12f37d2a8e1b8453be15ee79d3f90e221a4a22?source=rss",
           "translationStatus": "translated",
-          "titleJa": "熊本地震から10年 温泉街の老舗旅館が直面する厳しい現状",
+          "titleJa": "部下の健康情報を無断共有、茨城の小学校管理職を厳重注意",
           "summaryJa": [
-            "大地震から10年が経過した熊本県で、今も深刻な被害が残る地域があります。",
-            "県南部では観光や文化の拠点が大きな打撃を受け、復旧費用として約10億円が必要とされています。",
-            "借金返済の最中に再び被災した老舗旅館からは、地域の存続を危ぶむ声が上がっています。"
+            "茨城県守谷市の市立小学校で、管理職が部下の健康情報を無断で他の教職員に伝えました。",
+            "市教育委員会は、この行為がパワハラに当たると判断しました。",
+            "これを受け、市教委は当該の管理職に対して厳重注意処分を行いました。",
+            "管理職による不適切な情報共有に対し、指導が行われた形となります。"
           ]
         },
         {
-          "title": "「使い古したパンツなど、とんでもないものが届く」熊本地震、被災地が直面する支援物資のミスマッチ(ABEMA TIMES)",
+          "title": "同居する父親の遺体を自宅に放置か 39歳の長男を逮捕 父親の年金を不正受給した詐欺の疑いでも捜査(東海テレビ)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-28T01:00:36Z",
-          "excerpt": "2026年7月、大地震に見舞われた熊本県。今も600人以上が避難所生活を送っている。全国から多くの支援が寄せられる一方、被災地のニーズとのミスマッチや、仕分け・配布の現場での負担が課題となっている。「",
-          "link": "https://news.yahoo.co.jp/articles/ee37ff3d0314ce44032257f6f1a18d6d372a8233?source=rss",
+          "publishedAt": "2026-12-28T18:23:25Z",
+          "excerpt": "三重県東員町で同居する父親の遺体を自宅に放置したとして、39歳の長男が逮捕されました。 警察によりますと、逮捕されたのは東員町の無職・室澤達也容疑者(39)で同居する父の保さん(当時73)の遺体を自宅",
+          "link": "https://news.yahoo.co.jp/articles/58130349c2529484184a3e1d88d34ad6ca374892?source=rss",
           "translationStatus": "translated",
-          "titleJa": "熊本地震の被災地で支援物資のミスマッチが深刻化",
+          "titleJa": "三重県東員町、自宅に父親の遺体を放置した疑いで39歳長男を逮捕",
           "summaryJa": [
-            "地震に見舞われた熊本県では、現在も多くの人々が避難所生活を送っています。",
-            "全国から大量の支援物資が寄せられていますが、現場のニーズと合わないケースが生じています。",
-            "使い古した衣類などが届くなど、仕分けや配布を行う現場の大きな負担となっています。"
+            "三重県東員町の自宅で同居する父親の遺体を放置したとして、39歳の長男が逮捕されました。",
+            "逮捕されたのは無職の室澤達也容疑者で、死亡した父親は保さん（当時73）です。",
+            "警察は死体遺棄の疑いで捜査を進めています。",
+            "さらに、父親の年金を不正受給した詐欺の疑いについても視野に入れて調べています。"
           ]
         },
         {
-          "title": "「内緒にしていてくださいね」“絶海の孤島”で32人の男と1人の女性が共同生活→深い関係になることも…“孤島の女王”をめぐる男たちの複雑な駆け引き（アナタハン島事件）(文春オンライン)",
+          "title": "「年金止められると生活できない」同居の父親の遺体を自宅に放置疑いで39歳の男を逮捕 三重・東員町 (メ〜テレ（名古屋テレビ）)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-28T01:00:36Z",
-          "excerpt": "昭和20年8月、日本はすでに敗戦を迎えていた。だが情報の遮断された絶海の孤島・アナタハン島では、米軍の投降呼びかけも「敵の謀略」と退けられ、男たちと和子の戦争はなおも続いていた。【実際の写真】「“絶海",
-          "link": "https://news.yahoo.co.jp/articles/a18756ae2a22fde7d6c6fcc4c887938c829482a1?source=rss",
+          "publishedAt": "2026-12-28T18:10:02Z",
+          "excerpt": "三重県東員町の自宅で、父親の遺体を遺棄したとして、39歳の男が逮捕されました。 死体遺棄の疑いで逮捕されたのは、東員町の無職、室澤達也容疑者（39）です。 警察によりますと、室澤容疑者は、今年7月ごろ",
+          "link": "https://news.yahoo.co.jp/articles/a0ad0662554879e1c556a35eeefe97f109425c26?source=rss",
           "translationStatus": "translated",
-          "titleJa": "アナタハン島事件 絶海の孤島で起きた男女の共同生活",
+          "titleJa": "「生活のため」父親遺体放置か、39歳男を死体遺棄容疑で逮捕 三重",
           "summaryJa": [
-            "太平洋戦争敗戦後も情報の届かない絶海の孤島で、男たちと1人の女性が共同生活を送りました。",
-            "孤島に残された人々は米軍の投降呼びかけを退け、戦争状態を続けました。",
-            "極限状態の島において、女王をめぐる男たちの複雑な人間模様が展開されました。"
+            "三重県東員町の自宅で父親の遺体を遺棄したとして、39歳の男が逮捕されました。",
+            "死体遺棄の疑いで逮捕されたのは無職の室澤達也容疑者です。",
+            "容疑者は今年7月ごろ、同居していた父親の遺体を自宅に放置した疑いが持たれています。",
+            "調べに対し「年金を止められると生活できない」といった趣旨の供述をしています。"
           ]
         },
         {
-          "title": "【第2のレアアース?】対米投資で注目の『人工ダイヤモンド』シリコン超える\"究極の半導体\"となるか...中国は国策で生産し\"外交の武器\"に?(MBSニュース)",
+          "title": "軽乗用車にはねられ 80代女性が意識不明の重体 軽乗用車を運転していた女（76）を現行犯逮捕 愛知・一宮市(CBCテレビ)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-28T01:00:33Z",
-          "excerpt": "■なぜダイヤモンドに投資?2025年7月、トランプ関税引き下げの条件として、日本が約束したアメリカへの80兆円規模の投資。この時、第1号の投資先として白羽の矢が立っていたのが「人工ダイヤモンド」の製造",
-          "link": "https://news.yahoo.co.jp/articles/7a9ea9352fad388c8c4a22d45cb83c8bda5d6354?source=rss",
+          "publishedAt": "2026-12-28T17:07:13Z",
+          "excerpt": "愛知県一宮市で道路を渡っていた80代の女性が軽乗用車にはねられました。女性は意識不明の重体です。【写真を見る】軽乗用車にはねられ 80代女性が意識不明の重体 軽乗用車を運転していた女（76）を現行犯逮",
+          "link": "https://news.yahoo.co.jp/articles/d7172210e153a53ac0fb3666ccbff8f602809020?source=rss",
           "translationStatus": "translated",
-          "titleJa": "対米投資で注目の人工ダイヤモンド 中国は国策で生産か",
+          "titleJa": "愛知・一宮市で軽乗用車が歩行者をはねる、80代女性が意識不明の重体",
           "summaryJa": [
-            "アメリカへの大規模投資において、第1号の投資先として人工ダイヤモンドが注目されています。",
-            "人工ダイヤモンドは、シリコンを超える次世代の半導体材料としての可能性が期待されています。",
-            "中国が国策として生産を進めており、外交上の武器として利用されている側面もあります。"
+            "愛知県一宮市で、道路を渡っていた歩行者が軽乗用車にはねられる事故が発生しました。",
+            "この事故で80代の女性が病院に搬送されましたが、意識不明の重体となっています。",
+            "現場で軽乗用金を運転していた76歳の女が警察に現行犯逮捕されました。",
+            "警察は事故の詳しい原因や状況について調べを進めています。"
           ]
         },
         {
-          "title": "27年度障害報酬改定まとまる 物価対応に加算創設〈厚労省〉(福祉新聞WEB)",
+          "title": "三重で住宅火災、2人と連絡取れず(共同通信)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-28T01:00:29Z",
-          "excerpt": "厚生労働省の障害福祉報酬改定検討チームは昨年12月17日、2027年度改定の基本的な方向性をまとめた。物価変動を報酬に反映する加算を創設し、処遇改善加算は3区分に再編して賃金上昇に対応する。強度行動障",
-          "link": "https://news.yahoo.co.jp/articles/af43bfe68275b365c6ae9ad0fc7b31a0a26b0107?source=rss",
+          "publishedAt": "2026-12-28T16:21:02Z",
+          "excerpt": "三重県警や消防によると、28日午後9時20分ごろ、同県熊野市で「建物が燃えている」と119番があった。住人の高齢女性2人と連絡が取れていない。",
+          "link": "https://news.yahoo.co.jp/articles/de5fce24f8362f0996697e03587df135e02bf9f5?source=rss",
           "translationStatus": "translated",
-          "titleJa": "2027年度障害福祉報酬改定案がまとまる 物価対応を新設",
+          "titleJa": "三重県熊野市で住宅火災、住人の高齢女性2人と連絡取れず",
           "summaryJa": [
-            "厚生労働省の検討チームが、2027年度の障害福祉報酬改定に向けた基本的な方向性をまとめました。",
-            "物価変動を報酬に柔軟に反映させるための新たな加算が創設されることになりました。",
-            "また、賃金上昇に対応するため、処遇改善加算の区分が再編される予定です。"
+            "三重県熊野市で、建物が燃えていると119番通報がありました。",
+            "警察や消防によると、火災が発生したのは住宅とみられます。",
+            "この火事により、住人の高齢女性2人と現在連絡が取れなくなっています。",
+            "警察と消防が現場の状況確認と安否の確認を急いでいます。"
           ]
         },
         {
-          "title": "知人男性に食べかけのカップ麺をかけた疑い 31歳女が自ら通報、現行犯逮捕 静岡市(テレビ朝日系（ANN）)",
+          "title": "道路横断中の女性（84）が車にはねられ意識不明の重体 愛知・一宮市(メ〜テレ（名古屋テレビ）)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2026-12-28T01:00:22Z",
-          "excerpt": "暴行の疑いで現行犯逮捕されたのは、静岡市に住む飲食店従業員の31歳の女です。 女は27日午前8時ごろ、自宅で一緒にいた知人の男性（29）と口論になり、食べかけのカップラーメンをかけた疑いが持たれていま",
-          "link": "https://news.yahoo.co.jp/articles/ed011ca796abb95139840e2b62e297f17ca35cb6?source=rss",
+          "publishedAt": "2026-12-28T15:29:02Z",
+          "excerpt": "愛知県一宮市で、軽自動車が歩行者をはねる事故があり、歩いていた高齢女性が意識不明の重体です。 警察によりますと、28日午後0時半ごろ、一宮市北小渕の市道で84歳の女性が道路を横断していたところ、近くに",
+          "link": "https://news.yahoo.co.jp/articles/51baf7b643565fe3234280fe7400e85984ef1f07?source=rss",
           "translationStatus": "translated",
-          "titleJa": "知人に食べかけのカップ麺かけた疑い 31歳女を現行犯逮捕",
+          "titleJa": "愛知・一宮市で道路横断中の84歳女性が車にはねられ意識不明の重体",
           "summaryJa": [
-            "静岡市内で、知人の男性に暴行を加えたとして31歳の女が現行犯逮捕されました。",
-            "女は自宅で男性と口論になり、食べかけのカップラーメンをかけた疑いが持たれています。",
-            "事件後、容疑者本人が自ら警察に通報したと報じられています。"
+            "愛知県一宮市の市道で、歩行者が車にはねられる交通事故が発生しました。",
+            "事故に遭ったのは道路を横断していた84歳の女性です。",
+            "女性は車にはねられ、意識不明の重体として病院で手当てを受けています。",
+            "警察は事故当時の詳しい状況などを調べています。"
           ]
         }
       ]
@@ -238,144 +284,90 @@
       "name": "投資ニュース",
       "items": [
         {
-          "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-28T01:02:00Z",
-          "excerpt": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-          "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-          "translationStatus": "translated",
-          "titleJa": "不動産売却後の収入確保、250万ドルで売却し年15万ドルの家賃収入をどう補うか",
-          "summaryJa": [
-            "不動産を250万ドルで売却したものの、年15万ドルの家賃収入をどのように代替すべきかという悩みが寄せられています。",
-            "相談者の収入源は62歳から受給している社会保障給付のみとなっています。",
-            "ウォーレン・バフェット氏のような投資手法は取れないという不安があります。"
-          ]
-        },
-        {
-          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-28T00:30:00Z",
-          "excerpt": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-          "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "translationStatus": "translated",
-          "titleJa": "「夜も眠れない」悪質なAIエージェントが預金や全財産を奪う恐れはあるか",
-          "summaryJa": [
-            "AIが自己を改善する能力により、現在のセキュリティ防御が圧倒される可能性があると国家安全保障局が警告しました。",
-            "個人の銀行口座や生涯の貯蓄が標的になるのではないかという懸念が生じています。",
-            "AI技術の急速な進化に対するセキュリティ面での危機感が示されています。"
-          ]
-        },
-        {
-          "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-28T00:15:00Z",
-          "excerpt": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
-          "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-          "translationStatus": "translated",
-          "titleJa": "SUV購入で保険料が倍増の危機、保険料据置の優遇が外れる事態にどう対処すべきか",
-          "summaryJa": [
-            "大手自動車保険会社との間で数年間続いてきた保険料据置の契約が破られる懸念があります。",
-            "SUVの購入によって現在の状況が変わり、保険料が1700ドルから倍増する可能性があります。",
-            "予期せぬコスト増大に直面した際の対応策が模索されています。"
-          ]
-        },
-        {
-          "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+          "title": "The housing market is still struggling, but prices keep rising. Here's why",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-27T23:54:57Z",
-          "excerpt": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
-          "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+          "publishedAt": "2026-12-28T19:56:55Z",
+          "excerpt": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+          "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
           "translationStatus": "translated",
-          "titleJa": "2026年のアジア回顧：勝者と敗者は誰だったのか",
+          "titleJa": "住宅市場は低迷が続く一方で価格が上昇する理由",
           "summaryJa": [
-            "2026年におけるアジアの動向を振り返り、明暗が分かれた人々を検証しています。",
-            "農業従事者にとって困難な一年であったことが指摘されています。",
-            "K-POPスーパースターのリサにとっては素晴らしい一年となりました。"
+            "住宅の売上減少や住宅ローン需要の低下が見られます。",
+            "金利の上昇も本来であれば価格下落の要因となります。",
+            "しかし、市場では依然として価格が上昇し続けています。"
           ]
         },
         {
-          "title": "Trump says he will let export-control bill become law without his signature",
+          "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-27T22:58:31Z",
-          "excerpt": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-          "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-          "translationStatus": "translated",
-          "titleJa": "トランプ氏、半導体輸出管理法案に署名せず成立させる意向を表明",
-          "summaryJa": [
-            "トランプ氏が半導体輸出管理法案について、署名せずにそのまま法律として成立させる方針を示しました。",
-            "法案を受け取ってから10日以内に署名も拒否もしない場合、自動的に法律となります。",
-            "今後の動向に注目が集まっています。"
-          ]
+          "publishedAt": "2026-12-28T19:49:20Z",
+          "excerpt": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
+          "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+          "translationStatus": "failed"
         },
         {
-          "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+          "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-27T22:56:00Z",
-          "excerpt": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-          "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-          "translationStatus": "translated",
-          "titleJa": "リタイアの準備は万全か、退職後の生活を充実させるための5つの質問",
-          "summaryJa": [
-            "長年給与を得るために起き続けてきた生活から、新たな目的を見つける必要性について述べています。",
-            "退職後の生活が幸福なものになるよう、事前に5つの質問に答えることが推奨されています。",
-            "リタイア後の心構えに焦点を当てています。"
-          ]
+          "publishedAt": "2026-12-28T19:31:00Z",
+          "excerpt": "When picking dividend stocks, look beyond simply the yield",
+          "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+          "translationStatus": "failed"
         },
         {
-          "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+          "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-28T19:15:00Z",
+          "excerpt": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+          "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-27T22:45:36Z",
-          "excerpt": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
-          "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-          "translationStatus": "translated",
-          "titleJa": "トランプ氏のキューバへの脅威強まる中、議員らは開戦の可能性に反発",
-          "summaryJa": [
-            "来週から上下両院で権力を握る民主党が、新たな軍事衝突に対して強力に押し返す姿勢を示しています。",
-            "トランプ氏によるキューバへの威嚇が強まる中で議員らが警戒感を示しています。",
-            "今後の政治的対立の行方が注目されています。"
-          ]
+          "publishedAt": "2026-12-28T19:13:57Z",
+          "excerpt": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+          "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+          "translationStatus": "failed"
         },
         {
-          "title": "2 big things we're watching in the stock market in the week ahead",
+          "title": "This map shows why the strike on Cuba is rattling the natural-gas market",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-28T19:10:00Z",
+          "excerpt": "Oil and liquefied natural gas that are shipped from the Gulf of Mexico, also known as the Gulf of America, have to run past Cuba to reach t...",
+          "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-28T19:00:00Z",
+          "excerpt": "“He has given them until March 2027 to move out.”",
+          "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-28T18:13:00Z",
+          "excerpt": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark re...",
+          "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
           "source": "CNBC Markets",
-          "publishedAt": "2026-12-27T22:30:10Z",
-          "excerpt": "The Federal Reserve's December meeting minutes are the main event.",
-          "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-          "translationStatus": "translated",
-          "titleJa": "来週の株式市場で注目すべき2つの重大イベント",
-          "summaryJa": [
-            "次週の株式市場において、市場関係者が注目すべき2つの大きなポイントが挙げられています。",
-            "米連邦準備制度理事会（FRB）の12月会合の議事録公表が最大のイベントとなります。",
-            "市場の動向を左右する重要な指標として注視されています。"
-          ]
+          "publishedAt": "2026-12-28T18:11:48Z",
+          "excerpt": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+          "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+          "translationStatus": "failed"
         },
         {
-          "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+          "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-27T21:54:00Z",
-          "excerpt": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-          "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-          "translationStatus": "translated",
-          "titleJa": "「高齢期に家が居心地悪く感じる」終の棲家の安全性向上に3万5000ドルを投資",
-          "summaryJa": [
-            "30年暮らした自宅のままでの高齢化生活への対応が難しいと感じられています。",
-            "引越し費用が捻出できないため、自宅を安全にするために3万5000ドルを費やしました。",
-            "高齢化に伴う住環境の課題が浮き彫りになっています。"
-          ]
-        },
-        {
-          "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-27T18:29:00Z",
-          "excerpt": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-          "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-          "translationStatus": "translated",
-          "titleJa": "株式市場はまだ底値ではない、それでも私が株を買い続ける理由",
-          "summaryJa": [
-            "さらなる下落リスクを示す警告サインがあるにもかかわらず、株を買い続ける理由が語られています。",
-            "VIX指数が30を超えて急上昇した際に株式を購入する投資戦略が説明されています。",
-            "市場の底打ち前であっても投資を行う判断の背景に触れています。"
-          ]
+          "publishedAt": "2026-12-28T17:45:00Z",
+          "excerpt": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+          "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+          "translationStatus": "failed"
         }
       ]
     },
@@ -383,6 +375,22 @@
       "id": "ai",
       "name": "AIニュース",
       "items": [
+        {
+          "title": "I’m ready to hand my inbox over to AI",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-28T16:33:04Z",
+          "excerpt": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe fr...",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "translationStatus": "failed"
+        },
+        {
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "source": "The Verge AI",
+          "publishedAt": "2026-12-28T15:13:10Z",
+          "excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become...",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "translationStatus": "failed"
+        },
         {
           "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
           "source": "TechCrunch AI",
@@ -411,7 +419,7 @@
           "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
           "source": "TechCrunch AI",
           "publishedAt": "2026-12-26T21:30:32Z",
-          "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compr...",
+          "excerpt": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compr...",
           "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
           "translationStatus": "failed"
         },
@@ -446,22 +454,6 @@
           "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their pri...",
           "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
           "translationStatus": "failed"
-        },
-        {
-          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-          "source": "The Verge AI",
-          "publishedAt": "2026-12-24T16:13:17Z",
-          "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poo...",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Why tech made us feel insane this year",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-24T16:01:28Z",
-          "excerpt": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-          "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-          "translationStatus": "failed"
         }
       ]
     },
@@ -470,12 +462,60 @@
       "name": "教育ニュース",
       "items": [
         {
+          "title": "Agency Is the Word of the Year. So Why Don’t Young Children Have More of It?",
+          "source": "The 74",
+          "publishedAt": "2026-12-28T17:30:00Z",
+          "excerpt": "Agency, according to Merriam-Webster, is defined as “the ability and freedom to exert one’s own will.” It is also, per that dictionary, the...",
+          "link": "https://www.the74million.org/zero2eight/agency-is-the-word-of-the-year-so-why-dont-young-children-have-more-of-it/",
+          "translationStatus": "translated",
+          "titleJa": "「主体性」が今年の言葉に選ばれるも、幼い子どもにはなぜそれがもっと認められないのか",
+          "summaryJa": [
+            "「主体性」とは自分の意志を行使する能力と自由を指す言葉である。",
+            "メリアム＝ウェブスター辞典によると、この言葉は今年を象徴するものとなっている。",
+            "しかし、幼い子どもたちが日常生活でより多くの主体性を持てていないという疑問が提起されている。"
+          ]
+        },
+        {
+          "title": "Opinion: Teaching Reading Takes More Than Knowing the Science. How Congress Can Help",
+          "source": "The 74",
+          "publishedAt": "2026-12-28T11:30:00Z",
+          "excerpt": "During a recent coaching session, an undergraduate student in my reading methods teacher preparation course asked whether she should reteac...",
+          "link": "https://www.the74million.org/article/teaching-reading-takes-more-than-knowing-the-science-how-congress-can-help/",
+          "translationStatus": "translated",
+          "titleJa": "読書指導には科学の知識以上のものが必要、議会はどう支援できるか",
+          "summaryJa": [
+            "読書指導法の教員養成コースでのコーチングセッション中の出来事が語られている。",
+            "大学生の受講生から、指導方法に関する切実な質問が投げかけられた。",
+            "読解の科学を知るだけではなく、実践的な指導にはさらなる支援やアプローチが求められている。"
+          ]
+        },
+        {
+          "title": "Rising health care costs are breaking school budgets",
+          "source": "The Hechinger Report",
+          "publishedAt": "2026-12-28T05:01:00Z",
+          "excerpt": "Last year, Jessica Crow-Tucker paid $475 a month for health insurance through the Abilene Independent School District in Texas. When the mi...",
+          "link": "https://hechingerreport.org/rising-health-care-costs-are-breaking-school-budgets/",
+          "translationStatus": "translated",
+          "titleJa": "高騰する医療費が学校予算を圧迫",
+          "summaryJa": [
+            "テキサス州の学校区で健康保険料を支払う教職員の負担が増加している。",
+            "昨年は月額475ドルだった保険料に変化が生じている。",
+            "医療費の上昇が学校の財政運営を揺るがす深刻な問題となっている。"
+          ]
+        },
+        {
           "title": "NYC’s 2-K Is Expanding. Here’s What You Need to Know About Applying",
           "source": "The 74",
           "publishedAt": "2026-12-27T17:30:00Z",
           "excerpt": "An additional 10,000 New York City toddlers will have access to Mayor Zohran Mamdani’s free childcare program for 2-year-olds next school y...",
           "link": "https://www.the74million.org/zero2eight/nycs-2-k-is-expanding-heres-what-you-need-to-know-about-applying/",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "ニューヨーク市の2歳児向け無償保育が拡大、申請について知るべきこと",
+          "summaryJa": [
+            "ニューヨーク市で2歳児向けの無償保育プログラムが拡大される。",
+            "来年度からはさらに1万人の幼児が対象となる予定である。",
+            "プログラムの利用を希望する保護者に向けて申請に関する情報が提供されている。"
+          ]
         },
         {
           "title": "Dads Are Still Waiting for Baby Changing Tables in Men’s Restrooms",
@@ -483,7 +523,13 @@
           "publishedAt": "2026-12-27T11:30:00Z",
           "excerpt": "The photo of Donte Palmer squatting on the floor of a Texas Roadhouse restroom as he wrestled a diaper onto the toddler balanced across his...",
           "link": "https://www.the74million.org/zero2eight/dads-are-still-waiting-for-baby-changing-tables-in-mens-restrooms/",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "男性用トイレのおむつ交換台、父親たちは今も設置を待ち望んでいる",
+          "summaryJa": [
+            "テキサス・ロードハウスのトイレの床で幼児のおむつを替える父親の姿が注目された。",
+            "男性用トイレへの設置は未だ不十分な現状がある。",
+            "父親たちが育児しやすい環境整備を今も待ち望んでいる。"
+          ]
         },
         {
           "title": "Mississippi Teacher Vacancies Plummet: Retention and Recruitment Efforts Pay Off",
@@ -491,7 +537,13 @@
           "publishedAt": "2026-12-26T17:30:00Z",
           "excerpt": "Fewer than 2,000 teaching positions are vacant in Mississippi — a dramatic decline from last year, when twice as many jobs were unfilled. T...",
           "link": "https://www.the74million.org/article/mississippi-teacher-vacancies-plummet-retention-and-recruitment-efforts-pay-off/",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "ミシシッピ州の教員不足が激減、人材確保と定着の取り組みが成果",
+          "summaryJa": [
+            "ミシシッピ州における未充足の教員ポジションが2000未満へと急減した。",
+            "昨年の空席数は現在の2倍にものぼっていた。",
+            "教員の採用と定着に向けた取り組みが確かな成果を上げている。"
+          ]
         },
         {
           "title": "These Meriden Moms Want CT to Do Better on Special Education",
@@ -499,7 +551,13 @@
           "publishedAt": "2026-12-26T11:30:00Z",
           "excerpt": "When her son was in third grade, Jess LaMay decided she’d had enough. LaMay’s son was diagnosed with autism when he was 1. From age 3 onwar...",
           "link": "https://www.the74million.org/article/these-meriden-moms-want-ct-to-do-better-on-special-education/",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "コネチカット州の特別支援教育の改善を求める母親たち",
+          "summaryJa": [
+            "自閉症と診断された息子の母親であるジェス・ラメイらが声を上げている。",
+            "3歳以降の支援体制に疑問を持ち、現状に満足していない。",
+            "コネチカット州に対し、特別支援教育の質向上を強く求めている。"
+          ]
         },
         {
           "title": "California Teacher of the Year Inspires Confidence in Fifth Graders",
@@ -507,7 +565,13 @@
           "publishedAt": "2026-12-25T11:30:00Z",
           "excerpt": "Katie Andan, one of California’s 2027 Teachers of the Year, insists there is no better year to teach than fifth grade. “It’s just this perf...",
           "link": "https://www.the74million.org/article/california-teacher-of-the-year-inspires-confidence-fifth-graders/",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "カリフォルニア州年間最優秀教師が5年生に自信を与える",
+          "summaryJa": [
+            "カリフォルニア州の2027年年間最優秀教師の一人であるケイティ・アンダンが語る。",
+            "彼女は5年生を教えることの素晴らしさと絶妙な年齢の魅力を強調している。",
+            "子どもたちが自信を持てるよう、日々熱心な指導を行っている。"
+          ]
         },
         {
           "title": "Screen Time, Phone Bans & Mental Health: Students Take On ‘The Anxious Generation’",
@@ -515,7 +579,13 @@
           "publishedAt": "2026-12-24T17:30:00Z",
           "excerpt": "The pages are highlighted and flagged with sticky notes, the desks arranged in a circle. And the students get right into it. The students a...",
           "link": "https://www.the74million.org/article/screen-time-phone-bans-mental-health-students-take-on-the-anxious-generation/",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "スクリーンタイムやスマホ禁止令、メンタルヘルス：生徒たちが議論",
+          "summaryJa": [
+            "生徒たちが机を円形に配置し、熱心に議論を行っている。",
+            "書籍にハイライトや付箋が貼られ、現代の若者を取り巻く課題に向き合っている。",
+            "スクリーン時間やスマートフォンの使用禁止、メンタルヘルスについて生徒自身が語り合う。"
+          ]
         },
         {
           "title": "Elf on the Shelf, Moms and the Never-Ending Labor of the Holidays",
@@ -523,31 +593,13 @@
           "publishedAt": "2026-12-24T11:30:00Z",
           "excerpt": "Pom Pom is a sensible elf. She went to community college, got an associate’s degree in dental hygiene and drives an SUV. She worked an offi...",
           "link": "https://www.the74million.org/article/elf-on-the-shelf-moms-and-the-never-ending-labor-of-the-holidays/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "ED Restricts APA Accreditation Arm",
-          "source": "Inside Higher Ed",
-          "publishedAt": "2026-12-23T22:00:00Z",
-          "excerpt": "ED Restricts APA Accreditation Arm Josh Moody Wed, 12/23/2026 - 05:00 PM Citing concerns about antisemitism, the Education Department barre...",
-          "link": "https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "After months of controversy, Pennsylvania will try again to change cut scores for state tests",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-23T20:28:58Z",
-          "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
-          "link": "https://www.chalkbeat.org/philadelphia/2026/12/23/pennsylvania-will-revisit-proposal-to-change-cut-scores-in-january/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "A Bronx mom trusted NYC schools with her autistic daughter. Instead, she got 911 calls.",
-          "source": "Chalkbeat",
-          "publishedAt": "2026-12-23T20:20:38Z",
-          "excerpt": "This is the third story in a three-part series. Read parts one and two here. And keep Chalkbeat’s valuable education coverage at the top of...",
-          "link": "https://www.chalkbeat.org/newyork/2026/12/23/district-75-schools-concentrate-students-with-emotional-disabilities/",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "エルフ・オン・ザ・シェルフと母親たち、終わりのない休日の負担",
+          "summaryJa": [
+            "現実的な感覚を持つエルフの「ポン・ポン」についての話題が取り上げられている。",
+            "歯科衛生士の準学士号を持ちSUVを運転するユニークな設定のエルフである。",
+            "クリスマスの時期における母親たちの終わりのない労働や負担が背景にある。"
+          ]
         }
       ]
     }
@@ -572,14 +624,7 @@
     "enabled": true,
     "limitPerCategory": 10,
     "delaySeconds": 70,
-    "translatedItems": 20,
-    "failedBatches": [
-      {
-        "category": "AIニュース",
-        "start": 0,
-        "count": 10,
-        "error": "Expecting ',' delimiter: line 1 column 980 (char 979)"
-      }
-    ]
+    "translatedItems": 27,
+    "failedBatches": []
   }
 }
