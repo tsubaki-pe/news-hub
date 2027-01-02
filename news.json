@@ -1,89 +1,149 @@
 {
-  "generatedAt": "2027-01-02T01:59:52.415017Z",
+  "generatedAt": "2027-01-02T16:24:53.429340Z",
   "categories": [
     {
       "id": "world",
       "name": "世界ニュース",
       "items": [
         {
-          "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-          "source": "Al Jazeera",
-          "publishedAt": "2027-01-02T01:30:16Z",
-          "excerpt": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-          "source": "Al Jazeera",
-          "publishedAt": "2027-01-02T01:29:08Z",
-          "excerpt": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "California hit by flash floods on New Year’s Day",
-          "source": "Al Jazeera",
-          "publishedAt": "2027-01-02T01:07:09Z",
-          "excerpt": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Uganda’s Mount Elgon families fight to keep their land",
-          "source": "Al Jazeera",
-          "publishedAt": "2027-01-02T00:55:24Z",
-          "excerpt": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
-          "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Explosions reported in Tel Aviv and Jerusalem",
-          "source": "Al Jazeera",
-          "publishedAt": "2027-01-02T00:24:43Z",
-          "excerpt": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
-          "source": "Al Jazeera",
-          "publishedAt": "2027-01-02T00:00:00Z",
-          "excerpt": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
-          "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "The U.S. and Israel have launched new strikes against Iran",
-          "source": "NPR World",
-          "publishedAt": "2027-01-01T23:48:46Z",
-          "excerpt": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
-          "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "title": "What we know about US and Israel's latest strikes on Iran",
           "source": "BBC News",
-          "publishedAt": "2027-01-01T23:42:46Z",
-          "excerpt": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-          "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2027-01-02T16:21:30Z",
+          "excerpt": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "translationStatus": "translated",
+          "titleJa": "米国とイスラエルによる対イラン最新攻撃の全貌",
+          "summaryJa": [
+            "米国はイランに対し、非核兵器としては最強とされる「モザー・オブ・オール・ボムズ（すべての爆弾の母）」を投下したと発表した。",
+            "この兵器の使用状況や最新の攻撃に関する事実関係が報じられている。",
+            "現時点で判明している詳細な情報が整理されている。"
+          ]
         },
         {
-          "title": "Trump says US and Israel have resumed strikes on Iran",
+          "title": "Why has Trump reignited the war on Iran now?",
           "source": "Al Jazeera",
-          "publishedAt": "2027-01-01T23:42:40Z",
-          "excerpt": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2027-01-02T16:06:00Z",
+          "excerpt": "Researcher Ali Akbar Dareini breaks down the four reasons behind the timing of the renewed US-Israeli strikes on Iran.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-has-trump-reignited-the-war-on-iran-now?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "トランプ氏が今イランとの戦争を再燃させた理由",
+          "summaryJa": [
+            "研究者のアリ・アクバル・ダレイニ氏が、米・イスラエルによるイランへの攻撃再開のタイミングの背後にある4つの理由を分析している。",
+            "なぜこの時期に紛争が激化したのか、その背景に迫る。",
+            "専門家の視点から状況の要因が解説されている。"
+          ]
         },
         {
-          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "title": "Rubio says US resumed strikes after Iran rejected diplomacy",
           "source": "Al Jazeera",
-          "publishedAt": "2027-01-01T23:37:25Z",
-          "excerpt": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
-          "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-          "translationStatus": "failed"
+          "publishedAt": "2027-01-02T15:53:22Z",
+          "excerpt": "US Secretary of State Marco Rubio says the US launched strikes after Iran rejected repeated diplomatic efforts.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/rubio-says-us-resumed-strikes-after-iran-rejected-diplomacy?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "ルビオ氏「イランが外交を拒否したため米国は攻撃を再開した」",
+          "summaryJa": [
+            "米国のマクロ・ルビオ国務長官は、米国が度重なる外交努力を尽くしたにもかかわらずイランがそれを拒絶したため、攻撃に踏み切ったと述べた。",
+            "外交的解決の模索が不調に終わったことが背景にあるとしている。",
+            "米政府高官による公式な見解が伝えられている。"
+          ]
+        },
+        {
+          "title": "Deadly strikes hit Iraq amid renewed US-Israeli attacks on Iran",
+          "source": "Al Jazeera",
+          "publishedAt": "2027-01-02T15:40:39Z",
+          "excerpt": "Strikes hit PMF positions and civilian areas across 10 Iraqi provinces, killing at least 42 people and wounding 165.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/deadly-strikes-hit-iraq-amid-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "イランへの米・イスラエル攻撃の最中、イラク各地で致命的な空爆が発生",
+          "summaryJa": [
+            "イラクの10州にわたり、治安部隊PMFの拠点や民間人居住区が空爆を受けた。",
+            "この攻撃により少なくとも42人が死亡し、165人が負傷した。",
+            "周辺国への影響と被害の拡大が報じられている。"
+          ]
+        },
+        {
+          "title": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
+          "source": "Al Jazeera",
+          "publishedAt": "2027-01-02T15:32:11Z",
+          "excerpt": "Trump has announced an expanded US offensive against Iran, involving an unprecedented concentration of military assets",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "トランプ氏、イランへの大規模攻撃は脅威の「粉砕」が目的と表明",
+          "summaryJa": [
+            "トランプ米大統領は、イランに対する大規模な攻勢の拡大を宣言した。",
+            "今回の作戦には前例のない規模の軍事資産が集中している。",
+            "イランからの脅威を徹底的に排除する狙いがあるとされている。"
+          ]
+        },
+        {
+          "title": "Manchester City vs Tottenham: Premier League – teams, prediction, lineups",
+          "source": "Al Jazeera",
+          "publishedAt": "2027-01-02T15:31:53Z",
+          "excerpt": "Premier League title challengers Man City face midtable Tottenham in Sunday's fixture. Here's what to know.",
+          "link": "https://www.aljazeera.com/sports/2027/1/2/manchester-city-tottenham-hotspur-premier-league-predictions-teams?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "マンチェスター・シティ対トッテナム：プレミアリーグのチーム状況と予想布陣",
+          "summaryJa": [
+            "プレミアリーグのタイトルを争うマンチェスター・シティが、中位のトッテナムと日曜日の試合で対戦する。",
+            "試合に向けたチームの状況や予想ラインナップなどの見どころが伝えられている。",
+            "一戦の概要が事実に則して紹介されている。"
+          ]
+        },
+        {
+          "title": "Brighton beat Manchester United 4-2 to move second in Premier League",
+          "source": "Al Jazeera",
+          "publishedAt": "2027-01-02T15:29:46Z",
+          "excerpt": "Brighton overcome an improved United, but defensive woes haunt relegation-threatened giants once again.",
+          "link": "https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "ブライトンがマンチェスター・ユナイテッドを4-2で破りプレミアリーグ2位に浮上",
+          "summaryJa": [
+            "ブライトンが持ち直したユナイテッドを下し、順位を2位に上げた。",
+            "一方で、降格の危機に瀕するユナイテッドは再び守備の脆弱性に悩まされている。",
+            "試合結果と両チームの現状が報じられている。"
+          ]
+        },
+        {
+          "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+          "source": "BBC News",
+          "publishedAt": "2027-01-02T15:20:32Z",
+          "excerpt": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+          "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+          "translationStatus": "translated",
+          "titleJa": "「すべての爆弾の母」とは何か、その米国の兵器の威力",
+          "summaryJa": [
+            "米国はファルシ島への攻撃で、保有する中で最も強力な非核兵器の一つとされる爆弾を使用したと発表した。",
+            "この兵器の特徴やその強大な威力について説明されている。",
+            "使用された爆弾の概要が伝えられている。"
+          ]
+        },
+        {
+          "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+          "source": "Al Jazeera",
+          "publishedAt": "2027-01-02T15:14:25Z",
+          "excerpt": "Qatar’s foreign ministry says attack on school for students with learning difficulties 'violation of international law'.",
+          "link": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "カタール、ドーハの学習障害児向け学校へのイランのドローン攻撃を非難",
+          "summaryJa": [
+            "カタール外務省は、学習障害を持つ生徒のための学校への攻撃が国際法違反であると表明した。",
+            "イランによるドローン攻撃が学校施設を標的にしたことが非難されている。",
+            "中東地域における被害と外交的反応が伝えられている。"
+          ]
+        },
+        {
+          "title": "Falling Iranian missile debris kills several across the Middle East",
+          "source": "Al Jazeera",
+          "publishedAt": "2027-01-02T15:08:54Z",
+          "excerpt": "Missile wreckage has been found from Syria to the occupied West Bank as Iran retaliates against US-Israeli strikes.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
+          "translationStatus": "translated",
+          "titleJa": "イランのミサイル残骸の落下により中東各地で死者多数",
+          "summaryJa": [
+            "米国とイスラエルの攻撃に対するイランの報復に伴い、ミサイルの残骸がシリアから占領下ウェストバンクにかけて発見された。",
+            "落下した残骸によって中東各地で複数の死傷者が出ている。",
+            "紛争の拡大による周辺地域への影響が報じられている。"
+          ]
         }
       ]
     },
@@ -92,107 +152,143 @@
       "name": "日本ニュース",
       "items": [
         {
-          "title": "米のイラン攻撃受け、官邸に情報連絡室設置(共同通信)",
+          "title": "羽田発着を中心に49便欠航 日本航空のシステム不具合(テレビ朝日系（ANN）)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2027-01-02T01:56:26Z",
-          "excerpt": "政府は2日、米国によるイラン攻撃を受け、官邸の危機管理センターに情報連絡室を設置した。",
-          "link": "https://news.yahoo.co.jp/articles/dfbbfa34649b4806daa05b7bb5bfe840a16d6f99?source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "「捜査進め真相解明する」 3尉死亡で長野県警本部長(共同通信)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2027-01-02T01:55:12Z",
-          "excerpt": "陸上自衛隊の3等陸尉が長野県松本市の山中での私的「訓練」に参加後、死亡した事件で、県警の阿部文彦本部長は2日、捜査本部のある松本署を訪問した。報道陣の取材に「法と証拠に基づき、慎重かつ着実に捜査を進め",
-          "link": "https://news.yahoo.co.jp/articles/7d200a54523c5d6cd84d4e3e328dcf656ca0d55d?source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "3尉死亡で長野県警本部長「真相解明する」(共同通信)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2027-01-02T01:49:56Z",
-          "excerpt": "陸上自衛隊の3等陸尉死亡事件で、長野県警の阿部文彦本部長は2日、捜査本部のある松本署を訪問し、報道陣の取材に「慎重かつ着実に捜査を進め、真相を解明していきたい」と語った。",
-          "link": "https://news.yahoo.co.jp/articles/bc4caedb888b82c37dfece909d0e85df4f44c27e?source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "政府 情報連絡室を設置 イラン情勢で 省庁が連携して対応へ(テレビ朝日系（ANN）)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2027-01-02T01:48:07Z",
-          "excerpt": "政府は2日午前8時半すぎ、イランや中東地域の情勢に関する情報連絡室を設置しました。 関係省庁が連携して対応にあたることにしています。",
-          "link": "https://news.yahoo.co.jp/articles/16245d68ddabd22f3c9ba11ac8778bdb16a748a5?source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "皇居で新年一般参賀 天皇陛下がお言葉 上皇ご夫妻は体調を考慮し出席見合わせ(Yahoo!ニュース オリジナル THE PAGE)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2027-01-02T01:43:36Z",
-          "excerpt": "新年一般参賀が2日、皇居で行われた。天皇、皇后両陛下は、長女の愛子さまや秋篠宮ご夫妻、佳子さま、悠仁さま、常陸宮妃華子さまら皇族方とともに長和殿のベランダに立たれ、集まった人々の祝賀に手を振って応えら",
-          "link": "https://news.yahoo.co.jp/articles/752153fbfd0d934ca9f51c673ab164d8be3cf755?source=rss",
+          "publishedAt": "2027-01-02T15:26:21Z",
+          "excerpt": "東京・羽田空港で日本航空の手荷物預けシステムに一時不具合が発生しました。そのため、49便が欠航し、1万200人以上に影響が出ました。利用客「きのうディズニーシーに行って、こっちの方が混んでる。入ってき",
+          "link": "https://news.yahoo.co.jp/articles/a84c92e875abcd06a93d6f476d5b3d9e3fa7bf29?source=rss",
           "translationStatus": "translated",
-          "titleJa": "皇居で新年一般参賀、天皇陛下がお言葉",
+          "titleJa": "日本航空のシステム不具合、羽田発着を中心に49便欠航",
           "summaryJa": [
-            "皇居で2日、新年一般参賀が開催された。",
-            "天皇、皇后両陛下や皇族方が長和殿のベランダに立ち、集まった人々の祝賀に手を振って応えられた。",
-            "なお、上皇ご夫妻は体調を考慮して出席を見合わされた。"
+            "東京・羽田空港で日本航空の手荷物預けシステムに一時不具合が発生しました。",
+            "この影響で49便が欠航し、1万200人以上に影響が出ました。",
+            "現場の利用客からは混雑を不安視する声などが聞かれました。"
           ]
         },
         {
-          "title": "新婚旅行中、31歳夫が高度約800mの全日空機から飛び降り 機内に19歳妻とダイナマイト27本残し 動機は今も不明、68年前正月の爆破未遂事件の謎(弁護士JPニュース)",
+          "title": "凍結でスリップか…東海北陸道で車がガードレールに衝突 後部座席の66歳女性が死亡 岐阜は3日夕方にかけ大雪に警戒(東海テレビ)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2027-01-02T01:42:00Z",
-          "excerpt": "今から68年前の1959年1月2日、大分県に住む19歳のCさんは、31歳の夫Hと新婚旅行に出かけた。【地図】爆破未遂事件を起こした男が暮らしていた玖珠郡・九重町（大分県）",
-          "link": "https://news.yahoo.co.jp/articles/21013218a4da0f9e0e5d96108aa0d32b51c70a8a?source=rss",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
-          "source": "The Japan Times",
-          "publishedAt": "2027-01-02T01:40:00Z",
-          "excerpt": "Mojtaba Khamenei has not appeared in public since he was injured in a strike that killed his father on the first day of the war.",
-          "link": "https://www.japantimes.co.jp/news/2027/01/02/world/us-israel-attacks-iran-supreme-leader/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "【大雪情報】3日にかけ北日本から東日本で「警報級の大雪」の見込み 関東甲信で24時間降雪量「90センチ」予想 列島大しけ 4日以降も日本海側を中心に警報級の大雪となるおそれ(BSS山陰放送)",
-          "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2027-01-02T01:32:12Z",
-          "excerpt": "日本付近は3日にかけて、強い冬型の気圧配置となる見込みです。このため、北日本から東日本では3日にかけて、大荒れや大しけとなる所があるでしょう。西日本でも2日は、大しけとなる所がある見込みです。また、北",
-          "link": "https://news.yahoo.co.jp/articles/ecadd0c90d38446fd2764399575f5fdbfa3150a7?source=rss",
+          "publishedAt": "2027-01-02T15:12:11Z",
+          "excerpt": "岐阜県では山地を中心に大雪となっていて、3日夕方にかけて警戒が必要です。 強い冬型の気圧配置の影響で、岐阜県では2日から山地を中心に既に大雪となっていて、3日午前0時現在、高山市・郡上市・飛騨市・白川",
+          "link": "https://news.yahoo.co.jp/articles/ea9078f6baeb319e5083c4d1a2f13af2cde68cb1?source=rss",
           "translationStatus": "translated",
-          "titleJa": "北日本から東日本で警報級の大雪のおそれ",
+          "titleJa": "東海北陸道で車がガードレールに衝突、66歳女性死亡 岐阜で大雪警戒",
           "summaryJa": [
-            "日本付近は3日にかけて強い冬型の気圧配置となる見込みである。",
-            "北日本から東日本では大荒れや大しけとなり、関東甲信では24時間の降雪量が90センチに達する予想が出ている。",
-            "4日以降も日本海側を中心に警報級の大雪となるおそれがある。"
+            "岐阜県では強い冬型の気圧配置の影響により、山地を中心に大雪となっています。",
+            "凍結によるスリップが原因とみられ、東海北陸自動車道で車がガードレールに衝突しました。",
+            "後部座席に乗っていた66歳女性が死亡し、岐阜県内では3日夕方にかけて大雪への警戒が呼びかけられています。"
           ]
         },
         {
-          "title": "北海道・函館で市電脱線、けが人なし(共同通信)",
+          "title": "高市総理「国際法の尊重を」イラン再攻撃受け(ABEMA TIMES)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2027-01-02T01:31:42Z",
-          "excerpt": "北海道函館市によると、2日午前7時45分ごろ、1両編成の市電が市内を走行中に脱線した。乗客はおらず、乗員にもけがはなかった。積雪で線路のポイントが見えにくい状態だったという。",
-          "link": "https://news.yahoo.co.jp/articles/4b18ea704d90ec4fafac15f136bda348b6584ad5?source=rss",
+          "publishedAt": "2027-01-02T14:57:16Z",
+          "excerpt": "アメリカとイスラエルによるイランへの大規模攻撃を受けて、高市総理大臣は「すべての当事者が国際法を尊重するよう求める」と述べました。【映像】高市総理「すべての当事者が国際法を尊重するよう求める」 高市総",
+          "link": "https://news.yahoo.co.jp/articles/c4129e68d4e63f2b223be213748949d9743ab388?source=rss",
           "translationStatus": "translated",
-          "titleJa": "北海道函館市で市電が脱線、けが人なし",
+          "titleJa": "米・イスラエルのイラン攻撃受け、高市総理が「国際法の尊重を」",
           "summaryJa": [
-            "2日午前7時45分ごろ、北海道函館市で1両編成の市電が走行中に脱線した。",
-            "乗客はおらず、乗員にもけが人は確認されていない。",
-            "当時は積雪により線路のポイントが見えにくい状態であったという。"
+            "アメリカとイスラエルによるイランへの大規模攻撃が行われました。",
+            "これを受けて高市総理大臣は、すべての当事者に対して国際法を尊重するよう求めました。",
+            "政府としても今後の動向を注視する姿勢を示しています。"
           ]
         },
         {
-          "title": "福島で短時間大雪、交通障害発生の恐れ(共同通信)",
+          "title": "【大雪情報】「警報級大雪・大荒れ・大しけ」おそれ Uターンに影響か【3時間ごと雪雨シミュレーション7日㊍まで / 全国の11日㊗まで天気予報】気象庁「暴風雪・高波・大雪に関する気象情報」(MBC南日本放送)",
           "source": "Yahoo!ニュース 国内",
-          "publishedAt": "2027-01-02T01:22:57Z",
-          "excerpt": "気象庁は2日、福島県に「短時間大雪」の気象防災速報を発表した。午前9時までの6時間に西会津町で37センチ、金山町で39センチの降雪が観測され、大規模な交通障害が起きる恐れが高まっているとしている。",
-          "link": "https://news.yahoo.co.jp/articles/23231547674a04c699148e23341bd1a7bc238424?source=rss",
+          "publishedAt": "2027-01-02T14:30:36Z",
+          "excerpt": "■【強い冬型の気圧配置】大荒れ大しけ のおそれ日本付近は3日（日）にかけて、強い冬型の気圧配置が続く見込みです。このため、北日本から西日本では3日（日）にかけて、大荒れや大しけとなる所がある見込みです",
+          "link": "https://news.yahoo.co.jp/articles/b7a2f5995a8f7b1406636a0e5475eb20f81f07ac?source=rss",
           "translationStatus": "translated",
-          "titleJa": "福島県で短時間大雪、交通障害の恐れ",
+          "titleJa": "強い冬型の気圧配置続く、警報級大雪や大荒れの恐れ Uターンへの影響も",
           "summaryJa": [
-            "気象庁は福島県に対して「短時間大雪」の気象防災速報を発表した。",
-            "午前9時までの6時間に西会津町で37センチ、金山町で39センチの降雪が観測された。",
-            "大規模な交通障害が発生する恐れが高まっているとして警戒が呼びかけられている。"
+            "日本付近は強い冬型の気圧配置が続いています。",
+            "北日本から西日本にかけて、3日にかけて大荒れや大しけとなる所がある見込みです。",
+            "気象庁は暴風雪や高波、大雪に関する情報を発表しており、Uターンラッシュへの影響が懸念されています。"
+          ]
+        },
+        {
+          "title": "高市総理「国際法の尊重を」 イラン周辺国が渡航自粛勧告の対象に(テレビ朝日系（ANN）)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2027-01-02T14:11:31Z",
+          "excerpt": "アメリカとイスラエルによるイランへの大規模攻撃を受けて、高市総理大臣は「すべての当事者が国際法を尊重するよう求める」と述べました。高市総理大臣「米国、イスラエル、イランを含むすべての当事者が国連憲章を",
+          "link": "https://news.yahoo.co.jp/articles/e490f9f0da8bfa181eb2a0a44387e869b7f3f691?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "高市総理が国際法尊重を要請、イラン周辺国は渡航自粛勧告の対象に",
+          "summaryJa": [
+            "アメリカとイスラエルによるイランへの大規模攻撃が再開されました。",
+            "高市総理大臣は、米国やイスラエル、イランを含むすべての当事者が国連憲章などを遵守するよう求めました。",
+            "情勢の悪化に伴い、外務省は周辺国への対応を進めています。"
+          ]
+        },
+        {
+          "title": "外務省、イラン周辺国の危険情報を引き上げ 8カ国が渡航中止勧告以上の危険レベルに(産経新聞)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2027-01-02T13:10:36Z",
+          "excerpt": "外務省は2日、米軍とイスラエル軍によるイランへの大規模攻撃再開を受け、周辺国の危険情報を引き上げた。イスラエル、サウジアラビア、アラブ首長国連邦（UAE）など8カ国が「レベル3」の渡航中止勧告以上の危",
+          "link": "https://news.yahoo.co.jp/articles/697c6b79d6a874964ad909085d2c84425ad0a5cb?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "外務省、イラン周辺国の危険情報を引き上げ 8カ国が渡航中止勧告以上に",
+          "summaryJa": [
+            "米軍とイスラエル軍によるイランへの大規模攻撃の再開を受けました。",
+            "外務省はこれに伴い、周辺国の危険情報を引き上げることを決定しました。",
+            "イスラエルやサウジアラビア、UAEなど8カ国が「レベル3」の渡航中止勧告以上の危険レベルとなっています。"
+          ]
+        },
+        {
+          "title": "外務省、イラン周辺の危険情報引き上げ(共同通信)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2027-01-02T12:38:37Z",
+          "excerpt": "外務省は2日、米国とイスラエルによるイラン攻撃を受けて周辺国の危険情報を引き上げた。イスラエルやサウジアラビアなど8カ国が「レベル3」の渡航中止勧告以上の危険レベルになった。",
+          "link": "https://news.yahoo.co.jp/articles/dac887fcc24d950665cd1f6b1755e553a7f48aea?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "外務省がイラン周辺の危険情報を引き上げ、8カ国が渡航中止勧告以上に",
+          "summaryJa": [
+            "米国とイスラエルによるイラン攻撃を受け、外務省が安全対策を強化しました。",
+            "周辺国の危険情報が引き上げられ、対象地域が拡大しています。",
+            "イスラエルやサウジアラビアなど8カ国が「レベル3」の渡航中止勧告以上の危険レベルに指定されました。"
+          ]
+        },
+        {
+          "title": "「敦賀ムゼウム」にポーランド出身スタッフ ムジゴドさん「平和の大切さ発信したい」(共同通信)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2027-01-02T12:14:04Z",
+          "excerpt": "ロシア革命によりシベリアで家族を失ったポーランド孤児や、ナチス・ドイツの迫害を受けたユダヤ難民が上陸した福井県敦賀市にある資料館「人道の港敦賀ムゼウム」で、ポーランド出身の国際交流員マグダレナ・ムジゴ",
+          "link": "https://news.yahoo.co.jp/articles/ed3f5240f19fd1991dbe1e2fb8b5fc426b35bfb7?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "敦賀ムゼウムのポーランド出身スタッフ「平和の大切さ発信したい」",
+          "summaryJa": [
+            "福井県敦賀市の資料館「人道の港敦賀ムゼウム」に、ポーランド出身の国際交流員が着任しました。",
+            "同施設には歴史的経緯から、ポーランド孤児やユダヤ難民が上陸した過去があります。",
+            "スタッフのムジゴドさんは平和の大切さを広く発信していきたいと語っています。"
+          ]
+        },
+        {
+          "title": "雪で立ち往生か、男性死亡 北海道稚内市の国道(共同通信)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2027-01-02T11:21:15Z",
+          "excerpt": "2日午後0時5分ごろ、北海道稚内市声問4丁目の国道238号で「車の中で人が死んでいるようだ」と除雪業者から110番があった。稚内署と地元消防によると、立ち往生したとみられるワゴン車が雪に埋まっており、",
+          "link": "https://news.yahoo.co.jp/articles/5e9c0f53b3af821a83d46647141ee0cf3cc35a94?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "北海道稚内市の国道で車が雪に埋まる、立ち往生か男性が死亡",
+          "summaryJa": [
+            "北海道稚内市の国道238号で、除雪業者から警察に通報がありました。",
+            "立ち往生したとみられるワゴン車が雪に埋まっているのが発見されました。車内から男性の死亡が確認されています。",
+            "警察と消防が当時の状況や詳しい原因を調べています。"
+          ]
+        },
+        {
+          "title": "“私的訓練” 3尉が死亡「真相を解明していきたい」 1月2日、長野県警本部長が松本警察署を訪れ、捜査員から状況聞き取る 陸自OBら5人が傷害容疑で逮捕・送検 今後の捜査は「課された責務果たしたい」(FNNプライムオンライン)",
+          "source": "Yahoo!ニュース 国内",
+          "publishedAt": "2027-01-02T11:06:24Z",
+          "excerpt": "「私的な訓練」に参加した自衛官が死亡した事件で、長野県警の阿部文彦本部長が取材に応じ「真相を解明していきたい」と述べた。【写真で見る】移送される陸自OBの阿部亮容疑者 事件現場の山中",
+          "link": "https://news.yahoo.co.jp/articles/81e8b471ff9ba1aa021bfc428d001518f2045a9f?source=rss",
+          "translationStatus": "translated",
+          "titleJa": "“私的訓練”での自衛隊員死亡事件、長野県警本部長が松本署で状況聴取",
+          "summaryJa": [
+            "私的な訓練に参加した自衛官が死亡した事件をめぐり、長野県警の阿部文彦本部長が松本警察署を訪れました。",
+            "捜査員から直接状況を聞き取り、真相を解明していく意向を示しています。",
+            "これまでに陸自OBら5人が傷害容疑で逮捕・送検されており、警察は引き続き捜査を進めています。"
           ]
         }
       ]
@@ -202,84 +298,144 @@
       "name": "投資ニュース",
       "items": [
         {
-          "title": "Trump says the U.S. has launched airstrikes against Iran",
+          "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
           "source": "CNBC Markets",
-          "publishedAt": "2027-01-02T01:47:44Z",
-          "excerpt": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy ass...",
-          "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-          "translationStatus": "failed"
+          "publishedAt": "2027-01-02T16:18:39Z",
+          "excerpt": "In Greg Abel's first year as CEO, Berkshire Hathaway's Class A shares outperformed the S&P 500 index, with dividends included, by 9.1 perce...",
+          "link": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+          "translationStatus": "translated",
+          "titleJa": "バークシャー、2026年は過去4年で最大の差でS&P500を上回る",
+          "summaryJa": [
+            "グレッグ・アベルがCEOに就任した初年度、バークシャー・ハサウェイのクラスA株がS&P500を上回った。",
+            "配当込みのパフォーマンスで9.1パーセントの差をつけて勝率を上げた。",
+            "同社の好調な運用実績が際立つ結果となった。"
+          ]
         },
         {
-          "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+          "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
           "source": "MarketWatch",
-          "publishedAt": "2027-01-02T01:16:00Z",
-          "excerpt": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
-          "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-          "translationStatus": "failed"
+          "publishedAt": "2027-01-02T16:16:00Z",
+          "excerpt": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+          "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "「年齢を重ねると家が敵対的に感じる」：3万5000ドルを投じて老後への安全対策を実施",
+          "summaryJa": [
+            "30年間住み続けた家は高齢期の生活に対応していないことが判明した。",
+            "しかし、経済的な理由から転居することができない状況にある。",
+            "そのため、安全性を高めるための改装費用として3万5000ドルを投じた。"
+          ]
         },
         {
-          "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
-          "source": "MarketWatch",
-          "publishedAt": "2027-01-01T20:30:00Z",
-          "excerpt": "“After we married, we both started saving for retirement.”",
-          "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-          "source": "MarketWatch",
-          "publishedAt": "2027-01-01T18:04:00Z",
-          "excerpt": "January can be a good time for investors to get healthy discounts on quality stocks",
-          "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-          "source": "MarketWatch",
-          "publishedAt": "2027-01-01T18:00:00Z",
-          "excerpt": "“She had unmonitored access to their entire estate but denied taking anything.”",
-          "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-          "source": "MarketWatch",
-          "publishedAt": "2027-01-01T17:45:00Z",
-          "excerpt": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-          "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "title": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
           "source": "CNBC Markets",
-          "publishedAt": "2027-01-01T17:22:10Z",
-          "excerpt": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting...",
-          "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-          "translationStatus": "failed"
+          "publishedAt": "2027-01-02T15:51:44Z",
+          "excerpt": "\"We will keep going until all military objectives are completed,\" Trump said at a press conference at his Florida home Mar-a-Lago.",
+          "link": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+          "translationStatus": "translated",
+          "titleJa": "トランプ氏、米国が「完全な勝利」を収めるまでイラン戦争は継続すると発言",
+          "summaryJa": [
+            "トランプ氏はフロリダ州の自宅マール・ア・ラゴでの記者会見で発言した。",
+            "すべての軍事目標が達成されるまで攻撃を継続すると述べた。",
+            "戦争の早期終結に対する不透明感が続いている。"
+          ]
         },
         {
-          "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
-          "source": "MarketWatch",
-          "publishedAt": "2027-01-01T17:22:00Z",
-          "excerpt": "“This is a luxury problem, I know.”",
-          "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-          "translationStatus": "failed"
+          "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+          "source": "CNBC Markets",
+          "publishedAt": "2027-01-02T15:22:08Z",
+          "excerpt": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Mus...",
+          "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+          "translationStatus": "translated",
+          "titleJa": "米国とイスラエルのイラン空爆再開を受け、中東全域でフライトに混乱",
+          "summaryJa": [
+            "両国によるイランへの攻撃再開が中東の航空網に影響を与えた。",
+            "エミレーツ航空はドバイ発のフライトのチェックインを一時停止した。",
+            "UAE行きの複数の便が隣国のマスカットなどに着陸する事態となった。"
+          ]
         },
         {
-          "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+          "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
           "source": "MarketWatch",
-          "publishedAt": "2027-01-01T17:15:00Z",
-          "excerpt": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-          "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-          "translationStatus": "failed"
+          "publishedAt": "2027-01-02T15:15:00Z",
+          "excerpt": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more ser...",
+          "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "インターネットは生活の必須ツールだが、高額な費用が高齢者をオフラインに追いやる",
+          "summaryJa": [
+            "手頃な価格で利用できないことが、インターネット接続の最大の障害となっている。",
+            "高齢者の3人に1人がネット環境を持たない状況にある。",
+            "多くのサービスがデジタル化する中で、高齢者がリスクにさらされている。"
+          ]
         },
         {
-          "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+          "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
           "source": "MarketWatch",
-          "publishedAt": "2027-01-01T17:00:00Z",
-          "excerpt": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-          "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-          "translationStatus": "failed"
+          "publishedAt": "2027-01-02T15:15:00Z",
+          "excerpt": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
+          "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "2026年は株価が下落せずに割安に、だが過度な楽観は禁物",
+          "summaryJa": [
+            "株式市場は今年、堅実な上昇を記録した。",
+            "それにもかかわらず、驚くべきことに株価はより割高な状態になった。",
+            "市場の動向については依然として慎重な見方が求められている。"
+          ]
+        },
+        {
+          "title": "Highly successful people achieve more by ‘doing less,’ says Harvard-trained psychologist",
+          "source": "CNBC Markets",
+          "publishedAt": "2027-01-02T15:00:01Z",
+          "excerpt": "\"January creates a false sense of urgency,\" writes psychologist Sabrina Romanoff. To really make a change in the new year, she says that th...",
+          "link": "https://www.cnbc.com/make-it/2027/01/02/new-years-resolutions-how-to-stick-with-them.html",
+          "translationStatus": "translated",
+          "titleJa": "ハーバードで訓練を受けた心理学者によると、成功者は「何もしないこと」でより多くを達成する",
+          "summaryJa": [
+            "サブリナ・ロマノフ心理学者は1月が偽りの切迫感を生み出すと指摘する。",
+            "新年において真の変化をもたらすためのアプローチについて言及している。",
+            "過度な行動を抑えることが成果につながるという。"
+          ]
+        },
+        {
+          "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+          "source": "CNBC Markets",
+          "publishedAt": "2027-01-02T14:44:45Z",
+          "excerpt": "Tesla's stock is coming off its first annual drop since 2022 as EV competition continues to intensify, particularly in China.",
+          "link": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+          "translationStatus": "translated",
+          "titleJa": "テスラ、第4四半期の納車台数は51万1000台、2026年通期では184万台と発表",
+          "summaryJa": [
+            "中国を中心に電気自動車（EV）の競争が激化している。",
+            "テスラの株価は2022年以来となる初の年間下落からの回復途上にある。",
+            "年間を通じて一定の納車実績を確保した。"
+          ]
+        },
+        {
+          "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: These were the most popular retirement stories of 2026",
+          "source": "MarketWatch",
+          "publishedAt": "2027-01-02T14:32:00Z",
+          "excerpt": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
+          "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "社会保障の将来やドリー・パートンの遺産など、2026年の注目された退職関連の話題",
+          "summaryJa": [
+            "読者は税金の申告手続きに関心を持っていた。",
+            "メディケア・アドバンテージや社会保障制度に関する問題も浮上している。",
+            "高齢者コミュニティに移り住む大学生の話題なども人気を集めた。"
+          ]
+        },
+        {
+          "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+          "source": "MarketWatch",
+          "publishedAt": "2027-01-02T14:15:00Z",
+          "excerpt": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+          "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+          "translationStatus": "translated",
+          "titleJa": "亡くなった兄が遺産の70%をお気に入りの慈善団体に残した、これを覆す方法は？",
+          "summaryJa": [
+            "相談者の兄弟は長年、精神疾患に苦しんで生活していたという。",
+            "遺産の大部分が特定の慈善団体に寄付される遺言となっていた。",
+            "遺言の内容を変更または取り消す方法についての相談が寄せられている。"
+          ]
         }
       ]
     },
@@ -293,13 +449,7 @@
           "publishedAt": "2027-01-01T21:55:18Z",
           "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and...",
           "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-          "translationStatus": "translated",
-          "titleJa": "Plaud、ハッカーがプライベートな録音や会話にアクセスした可能性を発表",
-          "summaryJa": [
-            "PlaudのAIボイスレコーダーで録音されたデータが流出した恐れがある。",
-            "ハッカーによって完全な録音データや文字起こしが取得された可能性があるという。",
-            "プライバシーの安全性が懸念される事態となっている。"
-          ]
+          "translationStatus": "failed"
         },
         {
           "title": "How to regain control of your feed if you’re sticking with social media",
@@ -307,13 +457,7 @@
           "publishedAt": "2027-01-01T18:00:00Z",
           "excerpt": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you...",
           "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-          "translationStatus": "translated",
-          "titleJa": "SNSをやめずにフィードのコントロールを取り戻す方法",
-          "summaryJa": [
-            "ソーシャルメディアの利用をやめることは簡単ではない。",
-            "しかし、現在のフィード表示に疲れを感じているユーザー向けに対処法がある。",
-            "SNSを完全に手放すことなく環境を改善する手段が解説されている。"
-          ]
+          "translationStatus": "failed"
         },
         {
           "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -321,13 +465,7 @@
           "publishedAt": "2027-01-01T16:56:47Z",
           "excerpt": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more...",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-          "translationStatus": "translated",
-          "titleJa": "Anthropic、チャットおよび位置データを「意図せず」第三者に送信したと発表",
-          "summaryJa": [
-            "AnthropicはClaudeのチャットタイトルと位置データを誤って送信した。",
-            "送信先は不正防止プラットフォームのSiftであったという。",
-            "意図しないデータ共有が行われていたことが明らかになった。"
-          ]
+          "translationStatus": "failed"
         },
         {
           "title": "2026’s biggest power play",
@@ -335,13 +473,7 @@
           "publishedAt": "2026-12-31T22:50:12Z",
           "excerpt": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually th...",
           "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-          "translationStatus": "translated",
-          "titleJa": "2026年の最大のパワーゲーム",
-          "summaryJa": [
-            "ルイジアナ州の田舎にあるMetaの新しいAIデータセンターが注目されている。",
-            "当初の予測では、年間電力消費量が通常の3倍に達すると見込まれていた。",
-            "大規模なAIインフラによる電力需要が大きな課題となっている。"
-          ]
+          "translationStatus": "failed"
         },
         {
           "title": "AI is coming up with math that even experts find strange",
@@ -349,13 +481,7 @@
           "publishedAt": "2026-12-31T19:27:58Z",
           "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
           "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-          "translationStatus": "translated",
-          "titleJa": "専門家をも驚かせる、AIが生み出す奇妙な数学",
-          "summaryJa": [
-            "AIが独自のアイデアを生み出すようになりつつある。",
-            "その中には、専門家にとっても非常に奇妙に見える新しい数学が含まれている。",
-            "AIの発展に伴い、未知の概念やアプローチが登場している。"
-          ]
+          "translationStatus": "failed"
         },
         {
           "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -363,13 +489,7 @@
           "publishedAt": "2026-12-31T18:30:00Z",
           "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed exp...",
           "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-          "translationStatus": "translated",
-          "titleJa": "AIの墓場：消えていったプロジェクトやスタートアップのリスト",
-          "summaryJa": [
-            "Appleの度重なる延期となったSiri AIなどが含まれている。",
-            "OpenAIの混乱したスーパーアプリの発表なども挙げられている。",
-            "終了したり期待外れに終わったりしたAIプロジェクトの動向がまとめられている。"
-          ]
+          "translationStatus": "failed"
         },
         {
           "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -377,13 +497,7 @@
           "publishedAt": "2026-12-30T15:27:00Z",
           "excerpt": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
           "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-          "translationStatus": "translated",
-          "titleJa": "Googleドキュメントに表示されるAIポップアップを非表示にする方法",
-          "summaryJa": [
-            "Googleドキュメントにしつこく表示されるAI機能のポップアップがある。",
-            "「Geminiで執筆」などの案内が画面に現れる仕様になっている。",
-            "これらを消去して非表示にするための手順が紹介されている。"
-          ]
+          "translationStatus": "failed"
         },
         {
           "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -391,13 +505,7 @@
           "publishedAt": "2026-12-30T14:28:47Z",
           "excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI...",
           "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-          "translationStatus": "translated",
-          "titleJa": "GoogleのGemini AIコード流出事件、FBIが捜査に着手",
-          "summaryJa": [
-            "Googleに対するサイバー攻撃についてFBIが捜査を進めていると報じられた。",
-            "この攻撃により、最近リリースされたGemini AIのコードが盗み出された。",
-            "ハッカーによる不正アクセス事件の全容解明が急がれている。"
-          ]
+          "translationStatus": "failed"
         },
         {
           "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
@@ -405,13 +513,7 @@
           "publishedAt": "2026-12-30T11:00:48Z",
           "excerpt": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better...",
           "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-          "translationStatus": "translated",
-          "titleJa": "Google、発表時に宣伝していたPixelのAI機能をまたもや削除",
-          "summaryJa": [
-            "昨年にPixel 10で初登場した機能が削除されることになった。",
-            "削除対象となったのは、より良い撮影を支援するカメラコーチ機能である。",
-            "Googleは発売時に大々的に宣伝した機能を再び撤回した。"
-          ]
+          "translationStatus": "failed"
         },
         {
           "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -428,6 +530,20 @@
       "name": "教育ニュース",
       "items": [
         {
+          "title": "In Philadelphia, Intensive Tutoring Shows Promise in Boosting Literacy Rates",
+          "source": "The 74",
+          "publishedAt": "2027-01-02T11:30:00Z",
+          "excerpt": "Philadelphia teacher Megan Zor frequently references one statistic: About 95% of all children can learn to read proficiently. But reading w...",
+          "link": "https://www.the74million.org/article/in-philadelphia-intensive-tutoring-shows-promise-in-boosting-literacy-rates/",
+          "translationStatus": "translated",
+          "titleJa": "フィラデルフィアで集中的な個別指導が識字率向上に成果",
+          "summaryJa": [
+            "ほぼ全ての子どもが読解力を身につけられるという統計がある。",
+            "フィラデルフィアの教師であるメーガン・ゾア氏がこの統計をよく引用している。",
+            "集中的な個別指導が生徒の識字率向上に有望な効果を示している。"
+          ]
+        },
+        {
           "title": "Opinion: Democracy Doesn’t Begin at 18",
           "source": "The 74",
           "publishedAt": "2027-01-01T11:30:00Z",
@@ -441,7 +557,13 @@
           "publishedAt": "2026-12-31T17:30:00Z",
           "excerpt": "Fourth grade was the school year Jheryn Brew — once an upbeat child — turned depressed, anxious and angry. That was the year her bully bega...",
           "link": "https://www.the74million.org/article/bullying-drove-these-families-to-homeschool-leaving-public-school-came-at-a-cost/",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "いじめが原因で家庭教育に移行、しかし公立学校を去る代償も",
+          "summaryJa": [
+            "明るかったジェリン・ブリューさんの4年生の時期に状況が一変した。",
+            "いじめが始まったことで、彼女は抑うつ的になり、不安や怒りを抱えるようになった。",
+            "いじめが引き金となって家庭教育を選んだものの、公立学校を離れることには代償が伴った。"
+          ]
         },
         {
           "title": "School Screen Time Laws Are Evolving From ‘How Much?’ to ‘What Kind of Content?’",
@@ -449,7 +571,13 @@
           "publishedAt": "2026-12-31T11:30:00Z",
           "excerpt": "Is there a difference between a 30-minute video of Sesame Street and a Mr. Beast video on YouTube? Limits on how long students can look at...",
           "link": "https://www.the74million.org/article/school-screen-time-laws-are-evolving-from-how-much-to-what-kind-of-content/",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "学校のスクリーンタイム規制、「時間数」から「コンテンツの種類」へ進化",
+          "summaryJa": [
+            "「セサミストリート」の動画と「ミスター・ビースト」の動画には違いがあるのかという疑問が生じている。",
+            "生徒が画面を見る時間に対する制限のあり方が見直されている。",
+            "規制の焦点が単なる時間制限から、どのようなコンテンツを見せるかへと移行しつつある。"
+          ]
         },
         {
           "title": "Opinion: Schools Can Be Measles Hotspots. With Disease Resurgent, They Need Cleaner Air",
@@ -457,7 +585,13 @@
           "publishedAt": "2026-12-30T17:30:00Z",
           "excerpt": "Vaccination defeated measles, a potentially deadly childhood disease, in the United States during the second half of the 20th century. But...",
           "link": "https://www.the74million.org/article/schools-can-be-measles-hotspots-with-disease-resurgent-they-need-cleaner-air/",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "【オピニオン】学校は麻疹の温床に、病気の再流行でよりきれいな空気が必要",
+          "summaryJa": [
+            "20世紀後半にはワクチン接種により米国で麻疹が制圧された。",
+            "しかし、致死的な小児の病気である麻疹が再流行している。",
+            "学校における感染を防ぐため、よりクリーンな空気環境の整備が求められている。"
+          ]
         },
         {
           "title": "The Year in Education: Our Standout Stories of 2026",
@@ -473,7 +607,13 @@
           "publishedAt": "2026-12-30T06:00:00Z",
           "excerpt": "A few months after a little boy started attending Starla Bailey’s Head Start program in Atlanta, his teachers noticed something concerning:...",
           "link": "https://hechingerreport.org/head-start-faces-trump-administration-overhaul/",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "ヘッドスタート計画がトランプ政権下で大規模な見直しに直面",
+          "summaryJa": [
+            "アトランタのスターラ・ベイリー氏が運営するプログラムに男児が通い始めて数ヶ月が経った。",
+            "その中で、教師たちが懸念すべき兆候に気づく事態となった。",
+            "幼児教育プログラムであるヘッドスタートがトランプ政権による見直しに直面している。"
+          ]
         },
         {
           "title": "Whitmer opts Michigan into federal scholarship tax credit program",
@@ -481,7 +621,13 @@
           "publishedAt": "2026-12-29T23:09:44Z",
           "excerpt": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your...",
           "link": "https://www.chalkbeat.org/detroit/2026/12/29/michigan-governor-gretchen-whitmer-opts-into-federal-scholarship-tax-credit/",
-          "translationStatus": "failed"
+          "translationStatus": "translated",
+          "titleJa": "ホイットマー知事、ミシガン州を連邦の奨学金税額控除プログラムに参加させる",
+          "summaryJa": [
+            "検索エンジンがニュースの表示方法を変えている現状がある。",
+            "チャックビートの重要な教育報道を上位に維持するための取り組みが行われている。",
+            "ミシガン州のホイットマー知事が連邦の奨学金税額控除プログラムへの参加を決定した。"
+          ]
         },
         {
           "title": "California Still Relies Heavily on Underprepared Teachers Despite $1.7B Investment",
@@ -497,14 +643,6 @@
           "publishedAt": "2026-12-29T11:30:00Z",
           "excerpt": "For early care and education, 2026 brought historic momentum and deep uncertainty. States and cities from New Mexico to New York City laid...",
           "link": "https://www.the74million.org/zero2eight/2026-research-roundup-5-big-questions-shaping-the-push-for-affordable-childcare/",
-          "translationStatus": "failed"
-        },
-        {
-          "title": "ED Restores Law School Accreditor’s Recognition—for Now",
-          "source": "Inside Higher Ed",
-          "publishedAt": "2026-12-28T19:50:00Z",
-          "excerpt": "ED Restores Law School Accreditor’s Recognition—for Now kathryn.palmer… Mon, 12/28/2026 - 02:50 PM Byline(s) Kathryn Palmer",
-          "link": "https://www.insidehighered.com/news/quick-takes/2026/12/28/ed-restores-law-school-accreditors-recognition-now",
           "translationStatus": "failed"
         }
       ]
@@ -530,13 +668,13 @@
     "enabled": true,
     "limitPerCategory": 10,
     "delaySeconds": 70,
-    "translatedItems": 13,
+    "translatedItems": 36,
     "failedBatches": [
       {
-        "category": "投資ニュース",
+        "category": "AIニュース",
         "start": 0,
         "count": 10,
-        "error": "Expecting ':' delimiter: line 1 column 1465 (char 1464)"
+        "error": "Expecting ':' delimiter: line 68 column 42 (char 1680)"
       }
     ]
   }
